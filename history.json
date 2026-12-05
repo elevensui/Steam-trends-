@@ -44804,6 +44804,34 @@
    "released": null,
    "type": "game"
   },
+  "4839490": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "That love tastes like a sweet lie. A young man who hates lies. A girl who lives by them. A short visual novel about a classic summer boy-meets-girl romance.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure"
+   ],
+   "name": "Sugar Lies",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4839520": {
    "adult": false,
    "categories": [
@@ -59212,6 +59240,36 @@
    "name": "SIGNOS: AI Robot Builder",
    "price": "£3.90",
    "released": "2026-11-09",
+   "type": "game"
+  },
+  "5098280": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": true,
+   "demo_ids": [
+    "5174760"
+   ],
+   "desc": "A tactical shooter where running out of bullets sets off a bomb strapped to your chest. Sneak through levels, take out enemies, and use the environment to your gain the advantage. Take your time and make every bullet count.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "RIGGED2EXPLODE",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5100140": {
@@ -74607,6 +74665,38 @@
    "released": "2026-11-13",
    "type": "game"
   },
+  "5365780": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Steam Achievements",
+    "Full controller support",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Summoned to a world ruled by the Demon Lord, your only power is your deck. Dodge bullet-hell attacks in real time, fight with a 4-card hand, and loot a permanent card collection from procedural dungeons. Teleport home before you lose it all. Solo or 2-4 player co-op.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG",
+    "Free To Play"
+   ],
+   "name": "Deckbound",
+   "price": "",
+   "released": "2026-12-05",
+   "type": "game"
+  },
   "5365790": {
    "adult": false,
    "categories": [
@@ -85749,6 +85839,32 @@
    "released": "2026-11-20",
    "type": "game"
   },
+  "5470960": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": false,
+   "demo_ids": [
+    "5473970"
+   ],
+   "desc": "Sixty days, three women, and no clean way to leave without breaking something you didn’t know you still wanted. Branch into Marriage of Convenience, Hostile Reunion, or Second Chance, each resolving Kabir’s sixty days in a fundamentally different way.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Simulation"
+   ],
+   "name": "H-1B, Be Mine",
+   "price": "£3.41",
+   "released": "2026-12-05",
+   "type": "game"
+  },
   "5471210": {
    "adult": false,
    "categories": [
@@ -93543,6 +93659,30 @@
    "released": null,
    "type": "game"
   },
+  "5528530": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "“One more room, then we’re out.” You’ve got the package. The loot next door might cover the bill. Get to the elevator and hold off the horde until the doors open. Pay To Die is a third-person survival extraction game for up to four players in online co-op.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual"
+   ],
+   "name": "Pay To Die",
+   "price": "£7.37",
+   "released": "2026-12-05",
+   "type": "game"
+  },
   "5528590": {
    "adult": false,
    "categories": [
@@ -95664,6 +95804,33 @@
    "price": "",
    "released": null,
    "type": "demo"
+  },
+  "5546050": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Twelve players. One prison. Prisoners craft, stash and lie their way to freedom while guards search cells, cuff suspects and count heads. Break out of the Greybar Hotel through the vents, a tunnel, the garbage truck or a chopper ticket. Not everyone is on your side.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "name": "CellMates",
+   "price": "£2.93",
+   "released": "2026-12-05",
+   "type": "game"
   },
   "5546110": {
    "adult": false,
@@ -98010,6 +98177,32 @@
    "released": null,
    "type": "game"
   },
+  "5576730": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A party game of secret choices for 2–8 friends. Every round, take the item in plain sight or gamble on the mystery box. Bid with coins, use secret roles to steal, sabotage and deceive, then vote on who played best. Nobody knows what you picked until the end!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Blind Box Party",
+   "price": "£1.69",
+   "released": "2026-12-05",
+   "type": "game"
+  },
   "5576790": {
    "adult": false,
    "categories": [
@@ -100023,6 +100216,31 @@
    "released": "2026-12-04",
    "type": "game"
   },
+  "5615060": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Build a delivery empire in a single-player open-world simulation. Deliver parcels, negotiate with residents, expand your fleet, build a home and manage your own cargo branch. Buy properties, collect rent and defend your business from the Patron’s men.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Cartel Cargo Simulator: Open World Tycoon",
+   "price": "£4.91",
+   "released": "2026-12-05",
+   "type": "game"
+  },
   "5616240": {
    "adult": true,
    "categories": [
@@ -100285,6 +100503,31 @@
    "released": null,
    "type": "demo"
   },
+  "5642410": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-05",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A dark, third-person psychological horror experience. Explore an isolated property surrounded by hilltop ruins, an abandoned cemetery maze and a unsettling swamp. Discover the secrets hidden within each location, but beware of who waits among the trees.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "name": "The Willing",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5658850": {
    "adult": true,
    "categories": [
@@ -100338,6 +100581,25 @@
    "price": "",
    "released": null,
    "type": "demo"
+  },
+  "5677630": {
+   "adult": false,
+   "categories": [],
+   "checked": "2026-12-05",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Encrypted voice chat for playing games with friends. Open a room, share the invite code and talk. Push-to-talk works system-wide, noise suppression keeps the keyboard out, and twelve small games fill the wait for a match. No account needed to join.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Free To Play",
+    "Utilities"
+   ],
+   "name": "RookTalk",
+   "price": "",
+   "released": null,
+   "type": "game"
   },
   "5679030": {
    "adult": false,
@@ -101860,7 +102122,7 @@
    ],
    [
     "2026-12-05",
-    32043
+    30141
    ]
   ],
   "1211600": [
@@ -101980,7 +102242,7 @@
   "1752080": [
    [
     "2026-12-05",
-    15007
+    16292
    ]
   ],
   "1763280": [
@@ -102044,7 +102306,7 @@
    ],
    [
     "2026-12-05",
-    38
+    31
    ]
   ],
   "1859550": [
@@ -102184,7 +102446,7 @@
    ],
    [
     "2026-12-05",
-    2
+    3
    ]
   ],
   "2173850": [
@@ -102236,7 +102498,7 @@
   "2272360": [
    [
     "2026-12-05",
-    64218
+    63206
    ]
   ],
   "2292800": [
@@ -102400,7 +102662,7 @@
    ],
    [
     "2026-12-05",
-    10
+    17
    ]
   ],
   "2471390": [
@@ -103106,7 +103368,7 @@
    ],
    [
     "2026-12-05",
-    52
+    26
    ]
   ],
   "3075360": [
@@ -103164,7 +103426,7 @@
    ],
    [
     "2026-12-05",
-    18
+    11
    ]
   ],
   "3148090": [
@@ -103232,7 +103494,7 @@
    ],
    [
     "2026-12-05",
-    7
+    6
    ]
   ],
   "3208040": [
@@ -103694,7 +103956,7 @@
    ],
    [
     "2026-12-05",
-    3
+    1
    ]
   ],
   "3571940": [
@@ -104156,7 +104418,7 @@
    ],
    [
     "2026-12-05",
-    7
+    6
    ]
   ],
   "3891660": [
@@ -104454,7 +104716,7 @@
   "4004340": [
    [
     "2026-12-05",
-    118
+    48
    ]
   ],
   "4010820": [
@@ -104798,7 +105060,7 @@
    ],
    [
     "2026-12-05",
-    52881
+    16314
    ]
   ],
   "4118000": [
@@ -104988,7 +105250,7 @@
    ],
    [
     "2026-12-05",
-    9
+    11
    ]
   ],
   "4163460": [
@@ -105272,7 +105534,7 @@
    ],
    [
     "2026-12-05",
-    363867
+    405617
    ]
   ],
   "4268090": [
@@ -105508,7 +105770,7 @@
    ],
    [
     "2026-12-05",
-    169
+    214
    ]
   ],
   "4308270": [
@@ -105778,7 +106040,7 @@
    ],
    [
     "2026-12-05",
-    37619
+    15556
    ]
   ],
   "4350100": [
@@ -105978,7 +106240,7 @@
    ],
    [
     "2026-12-05",
-    19
+    3
    ]
   ],
   "4379950": [
@@ -106260,7 +106522,7 @@
    ],
    [
     "2026-12-05",
-    742
+    618
    ]
   ],
   "4426410": [
@@ -106546,7 +106808,7 @@
    ],
    [
     "2026-12-05",
-    19
+    15
    ]
   ],
   "4474700": [
@@ -106830,7 +107092,7 @@
    ],
    [
     "2026-12-05",
-    5
+    9
    ]
   ],
   "4525890": [
@@ -106916,7 +107178,7 @@
    ],
    [
     "2026-12-05",
-    57435
+    46417
    ]
   ],
   "4530570": [
@@ -107214,7 +107476,7 @@
   "4572670": [
    [
     "2026-12-05",
-    5
+    2
    ]
   ],
   "4576270": [
@@ -107326,7 +107588,7 @@
    ],
    [
     "2026-12-05",
-    23
+    6
    ]
   ],
   "4589130": [
@@ -107348,7 +107610,7 @@
   "4591820": [
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "4592050": [
@@ -107640,7 +107902,7 @@
   "4618810": [
    [
     "2026-12-05",
-    25
+    18
    ]
   ],
   "4620120": [
@@ -107814,7 +108076,7 @@
    ],
    [
     "2026-12-05",
-    162
+    125
    ]
   ],
   "4637430": [
@@ -108086,13 +108348,13 @@
    ],
    [
     "2026-12-05",
-    20
+    11
    ]
   ],
   "4665710": [
    [
     "2026-12-05",
-    3
+    1
    ]
   ],
   "4666520": [
@@ -108258,7 +108520,7 @@
   "4676660": [
    [
     "2026-12-05",
-    52
+    16
    ]
   ],
   "4678170": [
@@ -108850,7 +109112,7 @@
    ],
    [
     "2026-12-05",
-    401
+    222
    ]
   ],
   "4737320": [
@@ -109284,7 +109546,7 @@
    ],
    [
     "2026-12-05",
-    2
+    8
    ]
   ],
   "4788140": [
@@ -109380,7 +109642,7 @@
    ],
    [
     "2026-12-05",
-    20
+    32
    ]
   ],
   "4792690": [
@@ -110896,7 +111158,7 @@
   "4960870": [
    [
     "2026-12-05",
-    8
+    15
    ]
   ],
   "4961250": [
@@ -111400,7 +111662,7 @@
    ],
    [
     "2026-12-05",
-    134
+    42
    ]
   ],
   "4992410": [
@@ -111960,7 +112222,7 @@
    ],
    [
     "2026-12-05",
-    242
+    286
    ]
   ],
   "5043020": [
@@ -113552,7 +113814,7 @@
    ],
    [
     "2026-12-05",
-    70
+    71
    ]
   ],
   "5165360": [
@@ -113650,7 +113912,7 @@
   "5170690": [
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "5172410": [
@@ -113800,6 +114062,12 @@
    ],
    [
     "2026-11-09",
+    0
+   ]
+  ],
+  "5174760": [
+   [
+    "2026-12-05",
     0
    ]
   ],
@@ -114438,7 +114706,7 @@
    ],
    [
     "2026-12-05",
-    50
+    34
    ]
   ],
   "5201500": [
@@ -114516,7 +114784,7 @@
    ],
    [
     "2026-12-05",
-    47
+    15
    ]
   ],
   "5207450": [
@@ -114600,7 +114868,7 @@
    ],
    [
     "2026-12-05",
-    1481
+    886
    ]
   ],
   "5208650": [
@@ -114690,7 +114958,7 @@
    ],
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "5214670": [
@@ -115124,7 +115392,7 @@
    ],
    [
     "2026-12-05",
-    7
+    11
    ]
   ],
   "5238090": [
@@ -115378,7 +115646,7 @@
    ],
    [
     "2026-12-05",
-    105
+    77
    ]
   ],
   "5261400": [
@@ -115408,7 +115676,7 @@
   "5265530": [
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "5266780": [
@@ -116270,7 +116538,7 @@
    ],
    [
     "2026-12-05",
-    133
+    82
    ]
   ],
   "5307630": [
@@ -116722,7 +116990,7 @@
   "5329780": [
    [
     "2026-12-05",
-    2
+    0
    ]
   ],
   "5329860": [
@@ -116850,7 +117118,7 @@
   "5335240": [
    [
     "2026-12-05",
-    131
+    148
    ]
   ],
   "5335510": [
@@ -117160,13 +117428,13 @@
    ],
    [
     "2026-12-05",
-    6
+    8
    ]
   ],
   "5343570": [
    [
     "2026-12-05",
-    74
+    90
    ]
   ],
   "5344130": [
@@ -117430,7 +117698,7 @@
    ],
    [
     "2026-12-05",
-    24
+    20
    ]
   ],
   "5355990": [
@@ -117530,13 +117798,13 @@
    ],
    [
     "2026-12-05",
-    24
+    42
    ]
   ],
   "5358420": [
    [
     "2026-12-05",
-    15
+    21
    ]
   ],
   "5358480": [
@@ -117677,6 +117945,12 @@
    [
     "2026-11-14",
     279
+   ]
+  ],
+  "5365780": [
+   [
+    "2026-12-05",
+    4
    ]
   ],
   "5366290": [
@@ -118086,7 +118360,7 @@
   "5380780": [
    [
     "2026-12-05",
-    4
+    3
    ]
   ],
   "5381000": [
@@ -118098,7 +118372,7 @@
   "5381120": [
    [
     "2026-12-05",
-    19
+    48
    ]
   ],
   "5381260": [
@@ -119194,7 +119468,7 @@
    ],
    [
     "2026-12-05",
-    651
+    644
    ]
   ],
   "5426290": [
@@ -119282,7 +119556,7 @@
   "5429470": [
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "5429830": [
@@ -119818,7 +120092,7 @@
   "5458960": [
    [
     "2026-12-05",
-    85
+    123
    ]
   ],
   "5459210": [
@@ -120061,6 +120335,12 @@
     0
    ]
   ],
+  "5470960": [
+   [
+    "2026-12-05",
+    0
+   ]
+  ],
   "5471210": [
    [
     "2026-11-20",
@@ -120122,7 +120402,7 @@
    ],
    [
     "2026-12-05",
-    2386
+    2097
    ]
   ],
   "5471970": [
@@ -121136,7 +121416,7 @@
    ],
    [
     "2026-12-05",
-    133
+    98
    ]
   ],
   "5510730": [
@@ -121424,7 +121704,7 @@
   "5523110": [
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "5523300": [
@@ -121513,6 +121793,12 @@
    [
     "2026-11-22",
     0
+   ]
+  ],
+  "5528530": [
+   [
+    "2026-12-05",
+    1
    ]
   ],
   "5528680": [
@@ -121630,7 +121916,7 @@
   "5533980": [
    [
     "2026-12-05",
-    0
+    1
    ]
   ],
   "5533990": [
@@ -121869,6 +122155,12 @@
     1
    ]
   ],
+  "5546050": [
+   [
+    "2026-12-05",
+    2
+   ]
+  ],
   "5546110": [
    [
     "2026-12-01",
@@ -121970,7 +122262,7 @@
   "5551490": [
    [
     "2026-12-05",
-    18
+    12
    ]
   ],
   "5552070": [
@@ -121994,7 +122286,7 @@
   "5553910": [
    [
     "2026-12-05",
-    1
+    2
    ]
   ],
   "5555150": [
@@ -122006,7 +122298,7 @@
   "5556050": [
    [
     "2026-12-05",
-    1
+    0
    ]
   ],
   "5556660": [
@@ -122070,7 +122362,7 @@
    ],
    [
     "2026-12-05",
-    79
+    65
    ]
   ],
   "5558520": [
@@ -122194,7 +122486,7 @@
   "5572450": [
    [
     "2026-12-05",
-    2
+    0
    ]
   ],
   "5572500": [
@@ -122212,7 +122504,13 @@
   "5573960": [
    [
     "2026-12-05",
-    267
+    400
+   ]
+  ],
+  "5576730": [
+   [
+    "2026-12-05",
+    0
    ]
   ],
   "5577110": [
@@ -122298,7 +122596,7 @@
    ],
    [
     "2026-12-05",
-    11
+    12
    ]
   ],
   "5579960": [
@@ -122392,7 +122690,7 @@
   "5586770": [
    [
     "2026-12-05",
-    5
+    1
    ]
   ],
   "5587750": [
@@ -122430,7 +122728,7 @@
   "5592220": [
    [
     "2026-12-05",
-    7433
+    4997
    ]
   ],
   "5594590": [
@@ -122543,6 +122841,12 @@
     0
    ]
   ],
+  "5615060": [
+   [
+    "2026-12-05",
+    0
+   ]
+  ],
   "5619710": [
    [
     "2026-11-21",
@@ -122568,7 +122872,7 @@
   "5624840": [
    [
     "2026-12-05",
-    127
+    86
    ]
   ],
   "5649970": [
@@ -125764,7 +126068,7 @@
    ],
    [
     "2026-12-05",
-    72
+    73
    ]
   ],
   "2855590": [
@@ -126250,7 +126554,7 @@
    ],
    [
     "2026-12-05",
-    93
+    91
    ]
   ],
   "3126410": [
@@ -127568,7 +127872,7 @@
    ],
    [
     "2026-12-05",
-    25
+    24
    ]
   ],
   "4199910": [
@@ -127974,7 +128278,7 @@
    ],
    [
     "2026-12-05",
-    91
+    92
    ]
   ],
   "4534960": [
@@ -128090,7 +128394,7 @@
    ],
    [
     "2026-12-05",
-    92
+    93
    ]
   ],
   "4743930": [
@@ -128206,7 +128510,7 @@
    ],
    [
     "2026-12-05",
-    73
+    74
    ]
   ],
   "4814120": [
@@ -128438,7 +128742,7 @@
    ],
    [
     "2026-12-05",
-    24
+    25
    ]
   ],
   "5246700": [
@@ -128452,7 +128756,7 @@
    ],
    [
     "2026-12-05",
-    74
+    72
    ]
   ]
  }
