@@ -2711,6 +2711,30 @@
    "released": "2024-04-18",
    "type": "game"
   },
+  "1372870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "d",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Free To Play"
+   ],
+   "name": "game",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "1373910": {
    "adult": false,
    "categories": [
@@ -3989,7 +4013,7 @@
     "Steam Cloud",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
    "demo_ids": [],
    "desc": "A procedural open-world survival craft game for 1-10 players. Explore a primitive but dangerous place with a different evolutionary path; here, wildlife is oversized, Neanderthals still exist, and curses are real.",
@@ -7747,7 +7771,7 @@
     "Save Anytime",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
    "demo_ids": [
     "3147000"
@@ -10836,6 +10860,29 @@
    "released": "2015-01-12",
    "type": "game"
   },
+  "2668510": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "HDR available"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Experience the story of former outlaw John Marston as he tracks down the last remaining members of the notorious Van der Linde Gang in the PC debut of the critically acclaimed predecessor to Red Dead Redemption 2.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action"
+   ],
+   "name": "Red Dead Redemption",
+   "price": "£15.99",
+   "released": "2024-10-29",
+   "type": "game"
+  },
   "2669450": {
    "adult": false,
    "categories": [
@@ -12822,7 +12869,7 @@
     "Surround Sound",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
    "demo_ids": [],
    "desc": "Step into a story-driven action RPG set in a grounded low-fantasy world inspired by the Holy Roman Empire. Rise from a nobody to a respected knight through hard-earned, immersive progression. Master HEMA-inspired combat and explore forests, villages, castles, and the living town of Eranthold!",
@@ -15004,6 +15051,34 @@
    "released": "2026-11-10",
    "type": "game"
   },
+  "3042270": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "4012240"
+   ],
+   "desc": "The RPG where you fight enemies by drawing and coloring them.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "RPG"
+   ],
+   "name": "Alex's Sketchbook World",
+   "price": "£13.29",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "304390": {
    "adult": false,
    "categories": [
@@ -16408,6 +16483,39 @@
    "name": "Isekai Survivors",
    "price": "£4.29",
    "released": "2026-11-09",
+   "type": "game"
+  },
+  "3216520": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "4894830"
+   ],
+   "desc": "On a sun-warmed tropical shore, quietly craft a mighty sandcastle. Carve moats, raise towers and walls, then embellish with driftwood, pebbles, shells and seaweed. Gentle tides, soft surf and a calming color palette turn every build into a peaceful, relaxing moment.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Sandcastle",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "3218350": {
@@ -18441,6 +18549,31 @@
    "released": null,
    "type": "game"
   },
+  "3440770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "4421020"
+   ],
+   "desc": "The peg doll faces from your childhood bedroom reappear at every turn. Struggle to find a path forward through your own personal hell in this bleak visual novel with light puzzles and point-and-click elements.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "The Glued",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "3441590": {
    "adult": false,
    "categories": [
@@ -18601,6 +18734,40 @@
    "released": "2026-11-15",
    "type": "game"
   },
+  "3474890": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5295650"
+   ],
+   "desc": "A city builder with a retro-inspired look and the freedom to shape your world. Build roads, railways and entire neighborhoods in a creative sandbox. Customize buildings, vehicles and more with SCC Studio, the in-game voxel editor, and share your creations through Steam Workshop.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Early Access"
+   ],
+   "name": "SuperCitycon",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "3475680": {
    "adult": false,
    "categories": [
@@ -18626,6 +18793,34 @@
    "name": "Shared RC",
    "price": "£4.59",
    "released": "2026-11-10",
+   "type": "game"
+  },
+  "3476610": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5255520"
+   ],
+   "desc": "Click glowing 1s for Bits and hire a fleet of AI cursors to clear the grid. Tune their speed, double down in the binary arcade and choose the permanent upgrades that shape your next run.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "AI Clicker",
+   "price": "£2.63",
+   "released": "2026-12-07",
    "type": "game"
   },
   "3479310": {
@@ -21863,6 +22058,45 @@
    "released": null,
    "type": "game"
   },
+  "3753100": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Steam Workshop",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Drift.Wav II - a synth-wave inspired drifting game that does not attempt to emulate actual drifting mechanics. But more serve as a fun game to slide around in single-player or multiplayer with over 200 car options, work your way to the top of our many leader-board's.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Racing"
+   ],
+   "name": "Drift.Wav II",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "3755770": {
    "adult": false,
    "categories": [
@@ -22865,6 +23099,42 @@
    "name": "Shrike",
    "price": "£3.67",
    "released": "2026-11-19",
+   "type": "game"
+  },
+  "3850090": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "3901690"
+   ],
+   "desc": "Seize back the crown in Coup de Koala, a cute bullet hell roguelite of furious rebellion. As an exiled koala king, unleash spells and steel against relentless undead legions to reclaim your throne. Build your deck of cards, die, upgrade your character, repeat.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Coup de Koala",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "3850230": {
@@ -25965,6 +26235,42 @@
    "released": "2026-10-06",
    "type": "game"
   },
+  "4080200": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A relaxing survival experience where you camp, fish, and forage along a pixel art coastline. You will face a realistic simulated coastal bush environment, hear the sounds of the real Australian bush, and discover what lies at the end of your journey.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation"
+   ],
+   "name": "Once Upon a Swagman",
+   "price": "£9.91",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "4080220": {
    "checked": "2026-11-07",
    "desc": "Welcome to The World’s Game in EA SPORTS FC™ 27. Step into The Grounds to experience a football playground where the streets meet the stadium, and feel greater control in every mode as community-driven innovations deliver more true-to-football gameplay.",
@@ -26178,6 +26484,46 @@
    "name": "AlterMage",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "4087510": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Full controller support",
+    "Captions available",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards",
+    "Family Sharing",
+    "Steam Timeline"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A blood-soaked horde shooter in a fully destructible voxel North Pole. Grab your guns, call in sleigh strikes and dig through the walls as you and up to three friends defend Christmas against endless waves of undead elves, Krampus, and worse.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action"
+   ],
+   "name": "North Pole Defense",
+   "price": "£3.35",
+   "released": "2026-12-07",
    "type": "game"
   },
   "4087550": {
@@ -28499,6 +28845,34 @@
    "released": null,
    "type": "game"
   },
+  "4207890": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Full controller support",
+    "Adjustable Difficulty",
+    "Gamepad Recommended",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "4505370"
+   ],
+   "desc": "Experience the ultimate Giri-Jump! Looks impossible, but can you make the jump? Escape all kinds of close calls with a single jump! Master Giri-Jump in this extreme side-scrolling action game! Meticulously crafted Giri-Jump points, tuned down to the pixel, await your challenge.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "Giri-Jump Star Rush",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4207920": {
    "adult": false,
    "categories": [
@@ -28538,6 +28912,37 @@
    "released": null,
    "skip": true,
    "type": "dlc"
+  },
+  "4210100": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Touch Only Option",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Set in the year 4XXX, humanity lives disconnected inside underground megastructures to escape the threat of the ever-expanding silicon-based lifeforms.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "name": "AENIGMA",
+   "price": "£7.65",
+   "released": "2026-12-07",
+   "type": "game"
   },
   "4210250": {
    "adult": false,
@@ -29495,6 +29900,28 @@
    "name": "The Gardener",
    "price": "£4.77",
    "released": "2026-11-09",
+   "type": "game"
+  },
+  "4258930": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Modified Girl Eurie is dispatched to Tengetsu Town. Her mission is to rescue those who are powerless to fight and wipe out the monsters near the town.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "RPG"
+   ],
+   "name": "Modified Girl Eurie!",
+   "price": "£11.03",
+   "released": "2026-12-07",
    "type": "game"
   },
   "4258970": {
@@ -31119,6 +31546,42 @@
    "released": "2018-02-28",
    "type": "game"
   },
+  "4340180": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Subtitle Options",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A fast-paced action roguelike where every divine blessing has a price. Fight 15 depths of undead and demons, trade with five gods, and shape one of four endings. Solo or online co-op.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Ash of the Covenant",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4343470": {
    "adult": false,
    "categories": [
@@ -32627,6 +33090,28 @@
    "released": null,
    "type": "game"
   },
+  "4415050": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Discover tram driving on routes inspired by Eastern and Central Europe of the 2000s. Realistic physics, demanding weather and operating conditions, and a richly detailed city turn every trip into a true driver’s challenge.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "The Tram",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4416070": {
    "adult": false,
    "categories": [
@@ -32848,7 +33333,7 @@
     "Steam Cloud",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
    "demo_ids": [
     "5201340"
@@ -32980,6 +33465,32 @@
     "Free To Play"
    ],
    "name": "Pirate Royalty",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4426010": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5196970"
+   ],
+   "desc": "&quot;This Love, This Curse — Only 7 Days Left&quot; Live together with a flashy ghost girl for seven days—and survive her over-the-top love attacks. A stylish, slightly dark, yet heartfelt horror romance about youth, fear, and self-control.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Seven Nights Ghost 2",
    "price": "",
    "released": null,
    "type": "game"
@@ -33728,6 +34239,28 @@
    "name": "STAGE TOUR",
    "price": "£31.49",
    "released": null,
+   "type": "game"
+  },
+  "4452870": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A Certain Situation. Of course, even if I put it that way there’s no way I can explain the situation I’m in… Thus is the start of a story unlike any other about a guy and 4 girls and the daily life they find themselves in.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual"
+   ],
+   "name": "Harukuru. - Spring has come true?",
+   "price": "£7.67",
+   "released": "2026-12-07",
    "type": "game"
   },
   "4453700": {
@@ -34584,6 +35117,53 @@
    "name": "The Cinder Throne",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "4492690": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Shared/Split Screen PvP",
+    "Co-op",
+    "Online Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Arcade football with real physics, online with your friends: from 1v1 duels to 11v11 derbies through Steam lobbies. Two controls, no fouls, no offside. Take a club to the top in an offline Career, give orders in real time as Head Coach, or take on bots with a friend on one PC.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Sports"
+   ],
+   "name": "Rikogol",
+   "price": "£12.39",
+   "released": "2026-12-07",
    "type": "game"
   },
   "4493130": {
@@ -35601,6 +36181,42 @@
     "Early Access"
    ],
    "name": "Sol One",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4528660": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "4650540"
+   ],
+   "desc": "《Dino Epoch Fantasy Tale》A boy who chases mythical beasts in ring-toss adventures explores a brand-new world of fantasy creatures, awakens dormant unknown powers, captures companions across the uncharted realm, uncovers the technological secrets of this fantasy world, builds an ideal homeland.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Dino Epoch: Fantasy Tale",
    "price": "",
    "released": null,
    "type": "game"
@@ -39047,6 +39663,38 @@
    "released": null,
    "type": "game"
   },
+  "4636160": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5233160"
+   ],
+   "desc": "[NO AI] A whimsical incremental game with a colorful cast of critters. Help the greedy crow Rowan gather more shinies with the help of the local wildlife. Discover how to craft strange potions and empower your new friends. All so that you can gather EVEN MORE SHINIES!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "Rowan Needs Shinies!",
+   "price": "£3.67",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "4637430": {
    "adult": false,
    "categories": [
@@ -39584,6 +40232,32 @@
     "Indie"
    ],
    "name": "Graveyard Orbit",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4654240": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5218120"
+   ],
+   "desc": "A short first person, 2.5d incremental dungeon-crawler where you loot, upgrade, and grow stronger on the quest to find and defeat the source of the blight.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Beyond The Blight",
    "price": "",
    "released": null,
    "type": "game"
@@ -40213,6 +40887,47 @@
    "name": "Mop Royale",
    "price": "£7.37",
    "released": "2026-11-25",
+   "type": "game"
+  },
+  "4676120": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Subtitle Options",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5313420"
+   ],
+   "desc": "Break the world, then build your own. Vestalborne is an unlimited open-world survival crafting RPG: mine, farm, build and destroy across procedural dimensions, and fight the rising danger. Collect Embers, grow stronger, and keep the Eternal Flame burning solo, with friends, or against them.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Vestalborne",
+   "price": "£7.37",
+   "released": "2026-12-07",
    "type": "game"
   },
   "4676440": {
@@ -42326,6 +43041,43 @@
     "RPG"
    ],
    "name": "Guild Wars 3™",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4745300": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Workshop",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5103340"
+   ],
+   "desc": "Flightline is an airline management sim about building an airline that has to make sense. Set routes, choose aircraft, price seats, and shape a network where passengers route themselves through real markets. Expansion succeeds only when the entire operation holds together.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Early Access"
+   ],
+   "name": "Flightline: Airline Sim",
    "price": "",
    "released": null,
    "type": "game"
@@ -44750,6 +45502,30 @@
     "Early Access"
    ],
    "name": "WBS26 Wrestling Booker Simulator",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4818880": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5167480"
+   ],
+   "desc": "SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short—and of those who walk on.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure"
+   ],
+   "name": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
    "price": "",
    "released": null,
    "type": "game"
@@ -47888,6 +48664,33 @@
    "released": "2026-11-19",
    "type": "game"
   },
+  "4889220": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "4894480"
+   ],
+   "desc": "Run, jump, and THINK your way through a series of grisly obstacles and diabolical puzzles. 20 Levels across 5 hubs with wonderfully hand drawn environments and characters.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure"
+   ],
+   "name": "Speff",
+   "price": "£6.49",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "4889730": {
    "adult": true,
    "categories": [
@@ -49525,7 +50328,7 @@
     "Online PvP",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
    "demo_ids": [
     "5425260"
@@ -54497,6 +55300,37 @@
    "released": "2026-11-13",
    "type": "game"
   },
+  "5004930": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Gamepad Recommended",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5293900"
+   ],
+   "desc": "Aim for 100 million fish! Catch fish, earn money, and unlock skills as your hauls grow and your fishing speeds up. Recruit divers, drones, and UFOs in this short pixel-art incremental fishing game, and reel in the very last fish in 5–6 hours.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Fish Them All!",
+   "price": "£3.83",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5005030": {
    "adult": false,
    "categories": [
@@ -54761,6 +55595,37 @@
    "name": "ShootyCraft",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5008360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A cozy organizing game in a little shop buried under 3,500 cute monsters. Scoop up 175 kinds of cute Mons, learn their 17 types with your pocket Mon Guide, fill every shelf, earn coins and unlock handy powers until the whole shop is perfectly sorted.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Sort The Mons",
+   "price": "£2.46",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5009060": {
@@ -55758,8 +56623,8 @@
     "Partial Controller Support",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
-   "coming_soon": true,
+   "checked": "2026-12-08",
+   "coming_soon": false,
    "demo_ids": [],
    "desc": "Sister Novitiates stand ready to smite all who oppose the God-Emperor! Warriors of unwavering faith, sacred purpose and zeal, they bring his wrath to the unfaithful. Though not yet full Sisters of the Adepta Sororitas, their station is no measure of their might.",
    "free": false,
@@ -55771,8 +56636,8 @@
     "RPG"
    ],
    "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
-   "price": "",
-   "released": null,
+   "price": "£14.99",
+   "released": "2026-12-07",
    "skip": true,
    "type": "dlc"
   },
@@ -57300,6 +58165,35 @@
     "Indie"
    ],
    "name": "Sexception: The Dark Seeds",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5053270": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5063090"
+   ],
+   "desc": "Explore and mine in procedural caves. Master using struts to delve deeper and support the ceiling before it falls. Build automation chains to process ores. Then manipulate lava and trigger Dormancy to crystallise new ore where lava once flowed. Same world. New cave. New dangers. The world remembers.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Mithril",
    "price": "",
    "released": null,
    "type": "game"
@@ -61476,11 +62370,9 @@
     "Family Sharing",
     "Steam Timeline"
    ],
-   "checked": "2026-12-01",
-   "coming_soon": true,
-   "demo_ids": [
-    "5208630"
-   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
    "desc": "Fart Together is a physics-based co-op obstacle course game where you steer a shared raft using fart power. Tackle obstacles with 2–4 players in Classic Mode or race rival teams with up to 16 players in Team Race.",
    "free": false,
    "fullgame": "",
@@ -61493,8 +62385,8 @@
     "Racing"
    ],
    "name": "Fart Together",
-   "price": "",
-   "released": null,
+   "price": "£3.56",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5118500": {
@@ -62178,6 +63070,39 @@
     "Strategy"
    ],
    "name": "BRAINFREEZE",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5127690": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Little Bettas is a cozy aquarium simulation and creature-collecting game where you breed, care for, decorate, and discover beautiful betta fish. Unlock unique colors, patterns, mutations, rare legendary Bettas, and build your own peaceful underwater collection.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Little Bettas",
    "price": "",
    "released": null,
    "type": "game"
@@ -62982,6 +63907,38 @@
    "name": "DELIVERX",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5149550": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5332410"
+   ],
+   "desc": "Explore a flooded post-apocalyptic world, battle your enemies, and upgrade your ship with the loot you find. But watch out for pirates!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Keep to the Blue",
+   "price": "£12.79",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5150150": {
@@ -63973,11 +64930,9 @@
     "Steam Cloud",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
-   "demo_ids": [
-    "5307540"
-   ],
+   "demo_ids": [],
    "desc": "Millions of monsters are escaping the hole. Stop them with a unique arsenal of towers, nukes, and deep upgrades in this incremental tower defense game.",
    "free": false,
    "fullgame": "",
@@ -65479,7 +66434,7 @@
     "Steam Cloud",
     "Family Sharing"
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "coming_soon": true,
    "demo_ids": [],
    "desc": "Gooner Theft Auto Sex is a chaotic third-person crime shooter set in Vile City - a place filled with gangs, guns, dangerous women, and extremely bad decisions.",
@@ -68950,6 +69905,35 @@
    "released": "2026-11-24",
    "type": "game"
   },
+  "5252360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Thomas &amp; Friends™: Wonders of Sodor welcomes Henry, North Western Railway’s Number 3 engine! Join Sodor’s strong and dependable green engine on three additional adventures, where things may not always go according to plan!",
+   "free": false,
+   "fullgame": "3743790",
+   "fullgame_name": "Thomas & Friends™: Wonders of Sodor",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Thomas & Friends™: Wonders of Sodor – Henry Add-On",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "5252540": {
    "adult": false,
    "categories": [
@@ -69475,6 +70459,30 @@
    "name": "Reign of Hollow",
    "price": "£13.31",
    "released": "2026-12-05",
+   "type": "game"
+  },
+  "5265560": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5376030"
+   ],
+   "desc": "Work in computer repair shop: build, fix, and benchmark PCs for demanding customers. Hustle your way out of debt and protect your storefront from theft.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "PC SHOP SIMULATOR",
+   "price": "£4.59",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5266090": {
@@ -70326,6 +71334,36 @@
    "name": "Mad Dvizhuha: Benzovoz",
    "price": "£3.39",
    "released": "2026-11-17",
+   "type": "game"
+  },
+  "5281050": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5283760"
+   ],
+   "desc": "Remember waiting for the DVD logo to hit the exact corner of the TV screen? Now you don't have to wait. Upgrade speed, efficiency, and special effects to maximize your bounces in this relaxing incremental idle game. Will it hit the corner?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Just A DVD Incremental",
+   "price": "£3.35",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5281600": {
@@ -71308,6 +72346,31 @@
    "released": "2026-11-13",
    "type": "game"
   },
+  "5298270": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Wake up or run! The Crash is a high tension 5-minute horror game where you are trapped inside a dream maze. Navigate the panic, avoid the monsters and find the way out.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "The Crash",
+   "price": "£2.65",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5298300": {
    "adult": false,
    "categories": [
@@ -72179,6 +73242,39 @@
     "Simulation"
    ],
    "name": "Fuck Everything 👉👌💦",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5307680": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Global pickle domination starts with a sink, a watering can and a 400-zloty debt to Rysiek, due Friday. Grow cucumbers, pickle them and sell jars to tourists from Warsaw, then run a factory and export by TIR truck. A first-person business sim from rural Poland, solo or in online co-op.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Pickle Factory",
    "price": "",
    "released": null,
    "type": "game"
@@ -73209,6 +74305,82 @@
    "price": "£4.55",
    "released": "2026-11-10",
    "type": "game"
+  },
+  "5323840": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Downloadable Content",
+    "Steam Achievements",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Support the game and it's development and get loads of customization, animated skins, exclusive rewards and more!",
+   "free": false,
+   "fullgame": "3753100",
+   "fullgame_name": "Drift.Wav II",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Racing"
+   ],
+   "name": "Drift.Wav II - Supporter Pack",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
+  "5323850": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Downloadable Content",
+    "Steam Achievements",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Fully unlock Flood Race and get access to a whole bunch of customization options and special vehicles!!",
+   "free": false,
+   "fullgame": "3753100",
+   "fullgame_name": "Drift.Wav II",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Racing"
+   ],
+   "name": "Drift.Wav II - Flood Race",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5324880": {
    "adult": false,
@@ -78844,6 +80016,29 @@
    "released": "2026-11-12",
    "type": "game"
   },
+  "5394340": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Throw soft, squishy jelly shapes into a glass tank and watch two of a kind pop together. Merges chain up eighteen shapes, from a tiny Triangle to the Orb. Keep the tank from spilling, or let it play in a mini window on your desktop while you work.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "JelliPop",
+   "price": "£0.89",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5394410": {
    "adult": false,
    "categories": [
@@ -82182,6 +83377,42 @@
    "released": "2026-11-16",
    "type": "game"
   },
+  "5419920": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Two houses, one crown, and one road to each keep. Shape a maze of siege engines to hold your approach, then muster horse, rams, and siege towers to break your rival's. Every coin spent on walls starves your march. A real-time duel against five bot tiers or live rivals online.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Pyreroad",
+   "price": "£6.96",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5419970": {
    "adult": false,
    "categories": [
@@ -83854,6 +85085,32 @@
    "name": "GomokuZero",
    "price": "",
    "released": "2026-11-07",
+   "type": "game"
+  },
+  "5436190": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5587170"
+   ],
+   "desc": "How strong can you get with nothing but suplexes? At first, you can only throw one enemy. Keep upgrading, and you'll be able to lift heavier foes and slam entire crowds at once. An incremental game where you keep choosing who to throw next.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "name": "バックドロッパーいずな",
+   "price": "£2.15",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5436360": {
@@ -86043,6 +87300,45 @@
    "price": "£2.51",
    "released": "2026-11-25",
    "type": "game"
+  },
+  "5455540": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Full controller support",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Gamepad Recommended",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Venture into a new area, the Bright Wetlands, where aquatic creatures dart Below the Ice. There, you'll meet a grizzled angler eager to teach you the art of fishing while pursuing the catch of a lifetime.",
+   "free": false,
+   "fullgame": "3008740",
+   "fullgame_name": "Winter Burrow",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Winter Burrow - Below the Ice",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5455560": {
    "adult": false,
@@ -90237,6 +91533,36 @@
    "released": null,
    "type": "game"
   },
+  "5484940": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A football management game across 158 countries, 298 leagues, and 4,393 clubs. Shape tactics with live 2D analysis and coach before flare-lit stands. Live every side of football with shifting TV rights, academies abroad, office talks, social media, and TV punditry between jobs.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "World League Football",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5485170": {
    "adult": false,
    "categories": [
@@ -91842,6 +93168,37 @@
    "name": "SJM - Ski Jumping Manager",
    "price": "£15.19",
    "released": "2026-11-26",
+   "type": "game"
+  },
+  "5497770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Trading Cards",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [
+    "5511820"
+   ],
+   "desc": "Click, build, craft, and defend! Lead a colony of cute slimes in this cozy city-builder clicker. Arm your slimes with munitions to stop the Overlord's thief goblins from plundering your vaults!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "Slimetopia",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5497850": {
@@ -94124,12 +95481,10 @@
     "MMO",
     "PvP",
     "Online PvP",
-    "Full controller support",
-    "Steam Input API Support",
     "Family Sharing"
    ],
-   "checked": "2026-11-27",
-   "coming_soon": true,
+   "checked": "2026-12-08",
+   "coming_soon": false,
    "demo_ids": [],
    "desc": "Newborn is a 3D online fantasy RPG for Windows where every journey begwins at the very start of a life. Create a character, step into the medieval town of Rokento, and set out across a living continent of desert dunes, frozen glaciers, misty marshlands, open seas and far-off islands.",
    "free": true,
@@ -94142,7 +95497,7 @@
    ],
    "name": "Newborn",
    "price": "",
-   "released": null,
+   "released": "2026-12-07",
    "type": "game"
   },
   "5514250": {
@@ -98929,6 +100284,35 @@
    "released": "2026-12-05",
    "type": "game"
   },
+  "5554310": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "In-App Purchases",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Dare YOU enter Castle Heydrich? Face bloodthirsty vampires, undead horrors and sinister secrets in this classic Fighting Fantasy adventure by Keith Martin. Explore a gothic nightmare, confront the evil Count Reiner Heydrich, and survive the night... if you can!",
+   "free": false,
+   "fullgame": "856880",
+   "fullgame_name": "Fighting Fantasy Classics",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Free To Play"
+   ],
+   "name": "Vault of the Vampire (Fighting Fantasy Classics)",
+   "price": "£3.59",
+   "released": "2026-12-07",
+   "skip": true,
+   "type": "dlc"
+  },
   "5555150": {
    "adult": false,
    "categories": [
@@ -99118,6 +100502,40 @@
    "released": null,
    "type": "game"
   },
+  "5556650": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Bring order to Santa's messy workshop in this cozy Christmas sorting game! Organize toys, decorations, and festive goodies, decorate the Christmas tree, and discover little surprises along the way. Every item has its place!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "A Very Tidy Christmas",
+   "price": "£3.35",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5556770": {
    "adult": false,
    "categories": [
@@ -99289,6 +100707,32 @@
    "released": "2026-11-22",
    "type": "game"
   },
+  "5557960": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Eat the entire world. All 100 billion voxels of it. Start with a shovel and a backpack, work your way up to bombs, giant machines, robots and factories, and don't stop until nothing is left. First-person co-op for up to 8 players.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ],
+   "name": "WORLD EATER",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5557980": {
    "adult": false,
    "categories": [
@@ -99452,6 +100896,31 @@
    "released": "2026-11-27",
    "type": "game"
   },
+  "5559550": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [
+    "5567840"
+   ],
+   "desc": "A dark fantasy action RPG and dungeon crawler. Fight through 8 dungeons and 200 floors, chase five-star loot, enchant and upgrade your gear, earn your promotion, hunt bounties and battle in the arena. In combat, every word you spell is a weapon. Hardcore: one life.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "RPG"
+   ],
+   "name": "Tome of Ruin: The Word Dungeon",
+   "price": "£11.59",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5559930": {
    "adult": false,
    "categories": [
@@ -99537,6 +101006,41 @@
    "name": "Analog Bench",
    "price": "£10.53",
    "released": "2026-11-27",
+   "type": "game"
+  },
+  "5562550": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Cross-Platform Multiplayer",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Touch Only Option",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Raise a farm, work wood, stone and metal, and hold your barn against the wild — then take the fight to the dens. Campaign, 1v1 PvP, invasion, co-op and rush.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Strategy"
+   ],
+   "name": "Barnhold Acrelords",
+   "price": "",
+   "released": "2026-12-07",
    "type": "game"
   },
   "5563130": {
@@ -100418,6 +101922,41 @@
    "name": "Tinsel Tumble",
    "price": "£6.39",
    "released": "2026-11-27",
+   "type": "game"
+  },
+  "5573180": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Steam Input API Support",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Enter a dark fantasy bullet hell where six heroes wield unique powers against relentless enemies. Dodge deadly barrages, unleash devastating abilities, and defy your fate.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Acheris : Bell of the Forsaken",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5573930": {
@@ -101759,6 +103298,41 @@
    "released": null,
    "type": "game"
   },
+  "5590380": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Cross-Platform Multiplayer",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Full controller support",
+    "In-App Purchases",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Stats"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Crowned with curved horns, the guile of the bellwether courses through your veins.",
+   "free": false,
+   "fullgame": "1808500",
+   "fullgame_name": "ARC Raiders",
+   "genres": [
+    "Action"
+   ],
+   "name": "ARC Raiders - The Shepherd Set",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "5590510": {
    "adult": false,
    "categories": [
@@ -101870,6 +103444,44 @@
    "price": "£0.53",
    "released": "2026-12-05",
    "type": "game"
+  },
+  "5591160": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Full controller support",
+    "Steam Trading Cards",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Surround Sound",
+    "Steam Cloud",
+    "HDR available",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Discover seven engineering marvels, each showcasing bold innovation, ingenious design, and unforgettable ride experiences.",
+   "free": false,
+   "fullgame": "2688950",
+   "fullgame_name": "Planet Coaster 2",
+   "genres": [
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "Planet Coaster 2: Mechanical Marvels",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5591320": {
    "adult": false,
@@ -102277,6 +103889,32 @@
    "released": "2026-11-29",
    "type": "game"
   },
+  "5598520": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A watercolor gothic idle RPG. Build a five-member party from 42 flower-named companions, enjoy automatic battles and offline rewards, and explore a 15-chapter story. Japanese and Chinese character voices. No microtransactions.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "The Garden of Forgotten Blooms",
+   "price": "£5.84",
+   "released": "2026-12-07",
+   "type": "game"
+  },
   "5598600": {
    "adult": false,
    "categories": [
@@ -102488,6 +104126,35 @@
    "price": "£1.43",
    "released": "2026-12-03",
    "type": "game"
+  },
+  "5603320": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Play as Qin Shi Huang, the Dark Lord, and Mycelius the Mushroom King, three legendary rulers with radically different playstyles. Forge elite armies through alchemy, conquer through fear and corruption, or overwhelm your enemies with mushroom towers and reborn warriors.",
+   "free": false,
+   "fullgame": "2753900",
+   "fullgame_name": "The King is Watching",
+   "genres": [
+    "Indie",
+    "Strategy"
+   ],
+   "name": "The King is Watching: Crowns of Legends",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5603920": {
    "adult": false,
@@ -103372,6 +105039,33 @@
    "price": "",
    "released": null,
    "type": "game"
+  },
+  "5643150": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-08",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "This DLC gives you access to &quot;ZJ the Ball Challenge (Level 1C)&quot;",
+   "free": false,
+   "fullgame": "2889200",
+   "fullgame_name": "ZJ the Ball",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Racing"
+   ],
+   "name": "ZJ the Ball Challenge (Level 1C)",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5648290": {
    "adult": false,
@@ -104970,12 +106664,6 @@
     8
    ]
   ],
-  "1103140": [
-   [
-    "2026-11-07",
-    0
-   ]
-  ],
   "1123990": [
    [
     "2026-11-18",
@@ -104989,10 +106677,6 @@
    ]
   ],
   "1203620": [
-   [
-    "2026-11-24",
-    23860
-   ],
    [
     "2026-11-25",
     21513
@@ -105044,6 +106728,10 @@
    [
     "2026-12-07",
     13971
+   ],
+   [
+    "2026-12-08",
+    18054
    ]
   ],
   "1211600": [
@@ -105186,13 +106874,13 @@
    [
     "2026-12-07",
     4652
+   ],
+   [
+    "2026-12-08",
+    6779
    ]
   ],
   "1811180": [
-   [
-    "2026-11-24",
-    39
-   ],
    [
     "2026-11-25",
     20
@@ -105244,6 +106932,10 @@
    [
     "2026-12-07",
     27
+   ],
+   [
+    "2026-12-08",
+    30
    ]
   ],
   "1859550": [
@@ -105392,6 +107084,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    2
    ]
   ],
   "2173850": [
@@ -105452,6 +107148,10 @@
    [
     "2026-12-07",
     32295
+   ],
+   [
+    "2026-12-08",
+    34467
    ]
   ],
   "2292800": [
@@ -105568,10 +107268,6 @@
   ],
   "2443020": [
    [
-    "2026-11-24",
-    0
-   ],
-   [
     "2026-11-25",
     0
    ],
@@ -105622,6 +107318,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    15
    ]
   ],
   "2471390": [
@@ -106112,12 +107812,6 @@
     3
    ]
   ],
-  "2967590": [
-   [
-    "2026-11-07",
-    0
-   ]
-  ],
   "2974540": [
    [
     "2026-12-02",
@@ -106268,6 +107962,12 @@
     2
    ]
   ],
+  "3042270": [
+   [
+    "2026-12-08",
+    1
+   ]
+  ],
   "3065490": [
    [
     "2026-11-25",
@@ -106342,6 +108042,10 @@
    [
     "2026-12-07",
     46
+   ],
+   [
+    "2026-12-08",
+    31
    ]
   ],
   "3075360": [
@@ -106408,6 +108112,10 @@
    [
     "2026-12-07",
     12
+   ],
+   [
+    "2026-12-08",
+    17
    ]
   ],
   "3148090": [
@@ -106484,6 +108192,10 @@
    [
     "2026-12-07",
     5
+   ],
+   [
+    "2026-12-08",
+    4
    ]
   ],
   "3208040": [
@@ -106818,12 +108530,6 @@
     34
    ]
   ],
-  "3435580": [
-   [
-    "2026-11-07",
-    0
-   ]
-  ],
   "3441590": [
    [
     "2026-11-24",
@@ -106846,6 +108552,12 @@
    [
     "2026-11-10",
     0
+   ]
+  ],
+  "3476610": [
+   [
+    "2026-12-08",
+    2
    ]
   ],
   "3477210": [
@@ -106969,6 +108681,10 @@
    ],
    [
     "2026-12-07",
+    4
+   ],
+   [
+    "2026-12-08",
     4
    ]
   ],
@@ -107196,6 +108912,10 @@
    [
     "2026-12-07",
     2
+   ],
+   [
+    "2026-12-08",
+    1
    ]
   ],
   "3737610": [
@@ -107458,6 +109178,10 @@
    [
     "2026-12-07",
     6
+   ],
+   [
+    "2026-12-08",
+    18
    ]
   ],
   "3891660": [
@@ -107470,6 +109194,12 @@
    [
     "2026-11-20",
     0
+   ]
+  ],
+  "3901690": [
+   [
+    "2026-12-08",
+    3
    ]
   ],
   "3908970": [
@@ -107770,6 +109500,10 @@
    [
     "2026-12-07",
     77
+   ],
+   [
+    "2026-12-08",
+    48
    ]
   ],
   "4010820": [
@@ -107964,6 +109698,12 @@
     1549
    ]
   ],
+  "4080200": [
+   [
+    "2026-12-08",
+    2
+   ]
+  ],
   "4080220": [
    [
     "2026-11-10",
@@ -108040,6 +109780,12 @@
     0
    ]
   ],
+  "4087510": [
+   [
+    "2026-12-08",
+    1
+   ]
+  ],
   "4094490": [
    [
     "2026-12-06",
@@ -108071,10 +109817,6 @@
    ]
   ],
   "4115450": [
-   [
-    "2026-11-24",
-    19184
-   ],
    [
     "2026-11-25",
     17646
@@ -108126,6 +109868,10 @@
    [
     "2026-12-07",
     59198
+   ],
+   [
+    "2026-12-08",
+    15842
    ]
   ],
   "4118000": [
@@ -108222,6 +109968,10 @@
    [
     "2026-12-07",
     5
+   ],
+   [
+    "2026-12-08",
+    6
    ]
   ],
   "4135380": [
@@ -108434,6 +110184,12 @@
     0
    ]
   ],
+  "4210100": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "4210360": [
    [
     "2026-11-24",
@@ -108554,6 +110310,12 @@
     7
    ]
   ],
+  "4258930": [
+   [
+    "2026-12-08",
+    5
+   ]
+  ],
   "4258970": [
    [
     "2026-11-09",
@@ -108561,10 +110323,6 @@
    ]
   ],
   "4262460": [
-   [
-    "2026-11-24",
-    0
-   ],
    [
     "2026-11-25",
     297304
@@ -108616,6 +110374,10 @@
    [
     "2026-12-07",
     208521
+   ],
+   [
+    "2026-12-08",
+    256639
    ]
   ],
   "4268090": [
@@ -108798,10 +110560,6 @@
   ],
   "4307740": [
    [
-    "2026-11-24",
-    114
-   ],
-   [
     "2026-11-25",
     137
    ],
@@ -108852,6 +110610,10 @@
    [
     "2026-12-07",
     74
+   ],
+   [
+    "2026-12-08",
+    123
    ]
   ],
   "4308270": [
@@ -109078,10 +110840,6 @@
   ],
   "4348910": [
    [
-    "2026-11-24",
-    9940
-   ],
-   [
     "2026-11-25",
     17158
    ],
@@ -109132,6 +110890,10 @@
    [
     "2026-12-07",
     40827
+   ],
+   [
+    "2026-12-08",
+    16317
    ]
   ],
   "4350100": [
@@ -109370,12 +111132,6 @@
     0
    ]
   ],
-  "4391570": [
-   [
-    "2026-11-07",
-    0
-   ]
-  ],
   "4395610": [
    [
     "2026-11-23",
@@ -109518,6 +111274,12 @@
     0
    ]
   ],
+  "4421020": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "4422420": [
    [
     "2026-11-07",
@@ -109574,10 +111336,6 @@
   ],
   "4425970": [
    [
-    "2026-11-24",
-    743
-   ],
-   [
     "2026-11-25",
     610
    ],
@@ -109628,6 +111386,10 @@
    [
     "2026-12-07",
     528
+   ],
+   [
+    "2026-12-08",
+    576
    ]
   ],
   "4426410": [
@@ -109832,6 +111594,12 @@
     8
    ]
   ],
+  "4452870": [
+   [
+    "2026-12-08",
+    5
+   ]
+  ],
   "4453570": [
    [
     "2026-11-16",
@@ -110020,6 +111788,12 @@
     1
    ]
   ],
+  "4492690": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "4498540": [
    [
     "2026-11-17",
@@ -110094,6 +111868,12 @@
     3
    ]
   ],
+  "4505370": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "4506330": [
    [
     "2026-11-25",
@@ -110146,6 +111926,10 @@
    [
     "2026-12-07",
     430
+   ],
+   [
+    "2026-12-08",
+    425
    ]
   ],
   "4518950": [
@@ -110159,10 +111943,6 @@
    ]
   ],
   "4520130": [
-   [
-    "2026-11-24",
-    7
-   ],
    [
     "2026-11-25",
     2
@@ -110214,6 +111994,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    5
    ]
   ],
   "4525890": [
@@ -110245,10 +112029,6 @@
    ]
   ],
   "4530370": [
-   [
-    "2026-11-24",
-    40520
-   ],
    [
     "2026-11-25",
     32609
@@ -110300,6 +112080,10 @@
    [
     "2026-12-07",
     43452
+   ],
+   [
+    "2026-12-08",
+    24463
    ]
   ],
   "4530570": [
@@ -111072,6 +112856,10 @@
    [
     "2026-12-07",
     12
+   ],
+   [
+    "2026-12-08",
+    7
    ]
   ],
   "4620120": [
@@ -111192,10 +112980,6 @@
   ],
   "4635640": [
    [
-    "2026-11-24",
-    141
-   ],
-   [
     "2026-11-25",
     80
    ],
@@ -111246,6 +113030,16 @@
    [
     "2026-12-07",
     97
+   ],
+   [
+    "2026-12-08",
+    63
+   ]
+  ],
+  "4636160": [
+   [
+    "2026-12-08",
+    0
    ]
   ],
   "4637430": [
@@ -111338,6 +113132,12 @@
    [
     "2026-12-04",
     1
+   ]
+  ],
+  "4650540": [
+   [
+    "2026-12-08",
+    13
    ]
   ],
   "4651330": [
@@ -111550,6 +113350,10 @@
    [
     "2026-12-07",
     2
+   ],
+   [
+    "2026-12-08",
+    5
    ]
   ],
   "4666520": [
@@ -111710,6 +113514,12 @@
    [
     "2026-11-25",
     0
+   ]
+  ],
+  "4676120": [
+   [
+    "2026-12-08",
+    3
    ]
   ],
   "4676660": [
@@ -112322,6 +114132,10 @@
    [
     "2026-12-07",
     657
+   ],
+   [
+    "2026-12-08",
+    385
    ]
   ],
   "4737320": [
@@ -112712,10 +114526,6 @@
   ],
   "4787870": [
    [
-    "2026-11-24",
-    3
-   ],
-   [
     "2026-11-25",
     4
    ],
@@ -112766,6 +114576,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    7
    ]
   ],
   "4788140": [
@@ -112811,10 +114625,6 @@
    ]
   ],
   "4791300": [
-   [
-    "2026-11-24",
-    29
-   ],
    [
     "2026-11-25",
     23
@@ -112866,6 +114676,10 @@
    [
     "2026-12-07",
     13
+   ],
+   [
+    "2026-12-08",
+    14
    ]
   ],
   "4792690": [
@@ -113660,6 +115474,12 @@
     1
    ]
   ],
+  "4889220": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "4890230": [
    [
     "2026-11-15",
@@ -113698,6 +115518,12 @@
    [
     "2026-11-13",
     0
+   ]
+  ],
+  "4894830": [
+   [
+    "2026-12-08",
+    87
    ]
   ],
   "4895870": [
@@ -113872,12 +115698,6 @@
    [
     "2026-11-23",
     5
-   ]
-  ],
-  "4907430": [
-   [
-    "2026-11-07",
-    0
    ]
   ],
   "4907870": [
@@ -114440,6 +116260,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    46
    ]
   ],
   "4961250": [
@@ -114628,12 +116452,6 @@
    [
     "2026-11-13",
     0
-   ]
-  ],
-  "4976270": [
-   [
-    "2026-11-07",
-    1
    ]
   ],
   "4976780": [
@@ -114890,10 +116708,6 @@
   ],
   "4992280": [
    [
-    "2026-11-24",
-    377
-   ],
-   [
     "2026-11-25",
     35
    ],
@@ -114944,6 +116758,10 @@
    [
     "2026-12-07",
     142
+   ],
+   [
+    "2026-12-08",
+    30
    ]
   ],
   "4992410": [
@@ -115074,6 +116892,12 @@
     2
    ]
   ],
+  "5004930": [
+   [
+    "2026-12-08",
+    37
+   ]
+  ],
   "5005110": [
    [
     "2026-11-07",
@@ -115124,6 +116948,12 @@
    [
     "2026-11-11",
     17
+   ]
+  ],
+  "5008360": [
+   [
+    "2026-12-08",
+    1
    ]
   ],
   "5009060": [
@@ -115524,6 +117354,10 @@
    [
     "2026-12-07",
     84
+   ],
+   [
+    "2026-12-08",
+    350
    ]
   ],
   "5043020": [
@@ -115828,6 +117662,12 @@
    [
     "2026-11-25",
     18
+   ]
+  ],
+  "5063090": [
+   [
+    "2026-12-08",
+    14
    ]
   ],
   "5064300": [
@@ -116274,6 +118114,12 @@
     0
    ]
   ],
+  "5103340": [
+   [
+    "2026-12-08",
+    38
+   ]
+  ],
   "5105000": [
    [
     "2026-11-07",
@@ -116328,6 +118174,10 @@
    [
     "2026-12-07",
     17
+   ],
+   [
+    "2026-12-08",
+    11
    ]
   ],
   "5109550": [
@@ -116456,6 +118306,12 @@
    [
     "2026-11-17",
     1
+   ]
+  ],
+  "5117550": [
+   [
+    "2026-12-08",
+    433
    ]
   ],
   "5119780": [
@@ -116592,10 +118448,6 @@
   ],
   "5130460": [
    [
-    "2026-11-24",
-    42
-   ],
-   [
     "2026-11-25",
     95
    ],
@@ -116646,6 +118498,10 @@
    [
     "2026-12-07",
     139
+   ],
+   [
+    "2026-12-08",
+    258
    ]
   ],
   "5131700": [
@@ -116846,10 +118702,10 @@
     5
    ]
   ],
-  "5150150": [
+  "5149550": [
    [
-    "2026-11-07",
-    0
+    "2026-12-08",
+    1
    ]
   ],
   "5150160": [
@@ -117092,6 +118948,10 @@
    [
     "2026-12-07",
     15
+   ],
+   [
+    "2026-12-08",
+    12
    ]
   ],
   "5164670": [
@@ -117204,6 +119064,12 @@
    [
     "2026-11-13",
     0
+   ]
+  ],
+  "5167480": [
+   [
+    "2026-12-08",
+    9
    ]
   ],
   "5167670": [
@@ -117952,6 +119818,12 @@
     91
    ]
   ],
+  "5196970": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "5197010": [
    [
     "2026-11-17",
@@ -118086,6 +119958,10 @@
    [
     "2026-12-07",
     51
+   ],
+   [
+    "2026-12-08",
+    36
    ]
   ],
   "5201500": [
@@ -118172,6 +120048,10 @@
    [
     "2026-12-07",
     27
+   ],
+   [
+    "2026-12-08",
+    25
    ]
   ],
   "5207450": [
@@ -118199,6 +120079,10 @@
    ],
    [
     "2026-12-07",
+    4
+   ],
+   [
+    "2026-12-08",
     4
    ]
   ],
@@ -118412,6 +120296,12 @@
    [
     "2026-11-13",
     1
+   ]
+  ],
+  "5218120": [
+   [
+    "2026-12-08",
+    19
    ]
   ],
   "5218360": [
@@ -118704,12 +120594,6 @@
     0
    ]
   ],
-  "5231690": [
-   [
-    "2026-11-07",
-    0
-   ]
-  ],
   "5232750": [
    [
     "2026-11-25",
@@ -118816,6 +120700,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    17
    ]
   ],
   "5238090": [
@@ -119078,6 +120966,10 @@
    [
     "2026-12-07",
     88
+   ],
+   [
+    "2026-12-08",
+    90
    ]
   ],
   "5261400": [
@@ -119111,6 +121003,12 @@
    ],
    [
     "2026-12-06",
+    0
+   ]
+  ],
+  "5265560": [
+   [
+    "2026-12-08",
     0
    ]
   ],
@@ -119446,6 +121344,12 @@
     28
    ]
   ],
+  "5281050": [
+   [
+    "2026-12-08",
+    12
+   ]
+  ],
   "5281600": [
    [
     "2026-11-20",
@@ -119776,6 +121680,12 @@
     2
    ]
   ],
+  "5295650": [
+   [
+    "2026-12-08",
+    5
+   ]
+  ],
   "5296870": [
    [
     "2026-11-19",
@@ -119786,6 +121696,12 @@
    [
     "2026-11-14",
     3
+   ]
+  ],
+  "5298270": [
+   [
+    "2026-12-08",
+    0
    ]
   ],
   "5298300": [
@@ -120592,6 +122508,10 @@
    [
     "2026-12-07",
     104
+   ],
+   [
+    "2026-12-08",
+    111
    ]
   ],
   "5335510": [
@@ -120930,6 +122850,10 @@
    [
     "2026-12-07",
     54
+   ],
+   [
+    "2026-12-08",
+    57
    ]
   ],
   "5344130": [
@@ -121140,10 +123064,6 @@
   ],
   "5355880": [
    [
-    "2026-11-24",
-    17
-   ],
-   [
     "2026-11-25",
     11
    ],
@@ -121194,6 +123114,10 @@
    [
     "2026-12-07",
     16
+   ],
+   [
+    "2026-12-08",
+    20
    ]
   ],
   "5355990": [
@@ -121906,6 +123830,10 @@
    [
     "2026-12-07",
     16
+   ],
+   [
+    "2026-12-08",
+    34
    ]
   ],
   "5381260": [
@@ -122168,6 +124096,12 @@
    [
     "2026-11-12",
     11
+   ]
+  ],
+  "5394340": [
+   [
+    "2026-12-08",
+    0
    ]
   ],
   "5394410": [
@@ -122816,6 +124750,12 @@
     0
    ]
   ],
+  "5419920": [
+   [
+    "2026-12-08",
+    0
+   ]
+  ],
   "5420230": [
    [
     "2026-11-28",
@@ -123046,6 +124986,10 @@
    [
     "2026-12-07",
     470
+   ],
+   [
+    "2026-12-08",
+    376
    ]
   ],
   "5426290": [
@@ -123210,6 +125154,12 @@
    [
     "2026-11-25",
     10
+   ]
+  ],
+  "5436190": [
+   [
+    "2026-12-08",
+    4
    ]
   ],
   "5436360": [
@@ -123690,6 +125640,10 @@
    [
     "2026-12-07",
     78
+   ],
+   [
+    "2026-12-08",
+    104
    ]
   ],
   "5459210": [
@@ -125066,6 +127020,10 @@
    [
     "2026-12-07",
     189
+   ],
+   [
+    "2026-12-08",
+    158
    ]
   ],
   "5510730": [
@@ -125094,6 +127052,12 @@
    [
     "2026-11-16",
     0
+   ]
+  ],
+  "5511820": [
+   [
+    "2026-12-08",
+    7
    ]
   ],
   "5511850": [
@@ -125168,6 +127132,12 @@
    [
     "2026-11-26",
     3
+   ]
+  ],
+  "5514200": [
+   [
+    "2026-12-08",
+    0
    ]
   ],
   "5514700": [
@@ -126000,6 +127970,12 @@
     0
    ]
   ],
+  "5556650": [
+   [
+    "2026-12-08",
+    3
+   ]
+  ],
   "5556660": [
    [
     "2026-12-02",
@@ -126094,6 +128070,12 @@
     0
    ]
   ],
+  "5559550": [
+   [
+    "2026-12-08",
+    1
+   ]
+  ],
   "5559930": [
    [
     "2026-11-27",
@@ -126103,6 +128085,12 @@
   "5562220": [
    [
     "2026-11-28",
+    0
+   ]
+  ],
+  "5562550": [
+   [
+    "2026-12-08",
     0
    ]
   ],
@@ -126344,6 +128332,10 @@
    [
     "2026-12-07",
     13
+   ],
+   [
+    "2026-12-08",
+    21
    ]
   ],
   "5579960": [
@@ -126446,6 +128438,10 @@
    [
     "2026-12-07",
     3
+   ],
+   [
+    "2026-12-08",
+    4
    ]
   ],
   "5587630": [
@@ -126520,6 +128516,10 @@
    [
     "2026-12-07",
     6748
+   ],
+   [
+    "2026-12-08",
+    3918
    ]
   ],
   "5594590": [
@@ -126587,6 +128587,12 @@
    ],
    [
     "2026-11-30",
+    0
+   ]
+  ],
+  "5598520": [
+   [
+    "2026-12-08",
     0
    ]
   ],
@@ -126756,6 +128762,10 @@
    [
     "2026-12-07",
     284
+   ],
+   [
+    "2026-12-08",
+    226
    ]
   ],
   "5649970": [
@@ -126826,7 +128836,6 @@
   ]
  },
  "rank_days": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
@@ -126839,14 +128848,11 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "ranks": {
   "1228610": [
-   [
-    "2026-11-24",
-    59
-   ],
    [
     "2026-11-25",
     59
@@ -126898,13 +128904,13 @@
    [
     "2026-12-07",
     58
+   ],
+   [
+    "2026-12-08",
+    58
    ]
   ],
   "1257610": [
-   [
-    "2026-11-24",
-    85
-   ],
    [
     "2026-11-25",
     85
@@ -126956,13 +128962,13 @@
    [
     "2026-12-07",
     80
+   ],
+   [
+    "2026-12-08",
+    80
    ]
   ],
   "1280190": [
-   [
-    "2026-11-24",
-    37
-   ],
    [
     "2026-11-25",
     37
@@ -127013,15 +129019,15 @@
    ],
    [
     "2026-12-07",
+    36
+   ],
+   [
+    "2026-12-08",
     36
    ]
   ],
   "1313230": [
    [
-    "2026-11-24",
-    41
-   ],
-   [
     "2026-11-25",
     41
    ],
@@ -127071,15 +129077,15 @@
    ],
    [
     "2026-12-07",
+    39
+   ],
+   [
+    "2026-12-08",
     39
    ]
   ],
   "1340720": [
    [
-    "2026-11-24",
-    23
-   ],
-   [
     "2026-11-25",
     23
    ],
@@ -127129,15 +129135,15 @@
    ],
    [
     "2026-12-07",
+    23
+   ],
+   [
+    "2026-12-08",
     23
    ]
   ],
   "1373910": [
    [
-    "2026-11-24",
-    64
-   ],
-   [
     "2026-11-25",
     64
    ],
@@ -127188,13 +129194,13 @@
    [
     "2026-12-07",
     64
+   ],
+   [
+    "2026-12-08",
+    65
    ]
   ],
   "1416070": [
-   [
-    "2026-11-24",
-    84
-   ],
    [
     "2026-11-25",
     84
@@ -127246,13 +129252,13 @@
    [
     "2026-12-07",
     83
+   ],
+   [
+    "2026-12-08",
+    83
    ]
   ],
   "1422450": [
-   [
-    "2026-11-24",
-    1
-   ],
    [
     "2026-11-25",
     1
@@ -127304,13 +129310,13 @@
    [
     "2026-12-07",
     1
+   ],
+   [
+    "2026-12-08",
+    1
    ]
   ],
   "1579420": [
-   [
-    "2026-11-24",
-    97
-   ],
    [
     "2026-11-25",
     97
@@ -127362,13 +129368,13 @@
    [
     "2026-12-07",
     96
+   ],
+   [
+    "2026-12-08",
+    96
    ]
   ],
   "1586260": [
-   [
-    "2026-11-24",
-    67
-   ],
    [
     "2026-11-25",
     67
@@ -127420,13 +129426,13 @@
    [
     "2026-12-07",
     66
+   ],
+   [
+    "2026-12-08",
+    67
    ]
   ],
   "1614330": [
-   [
-    "2026-11-24",
-    86
-   ],
    [
     "2026-11-25",
     86
@@ -127478,13 +129484,13 @@
    [
     "2026-12-07",
     85
+   ],
+   [
+    "2026-12-08",
+    85
    ]
   ],
   "1667040": [
-   [
-    "2026-11-24",
-    100
-   ],
    [
     "2026-11-25",
     100
@@ -127535,15 +129541,15 @@
    ],
    [
     "2026-12-07",
+    97
+   ],
+   [
+    "2026-12-08",
     97
    ]
   ],
   "1685960": [
    [
-    "2026-11-24",
-    46
-   ],
-   [
     "2026-11-25",
     46
    ],
@@ -127593,15 +129599,15 @@
    ],
    [
     "2026-12-07",
+    44
+   ],
+   [
+    "2026-12-08",
     44
    ]
   ],
   "1687540": [
    [
-    "2026-11-24",
-    34
-   ],
-   [
     "2026-11-25",
     35
    ],
@@ -127652,13 +129658,13 @@
    [
     "2026-12-07",
     34
+   ],
+   [
+    "2026-12-08",
+    34
    ]
   ],
   "1731290": [
-   [
-    "2026-11-24",
-    88
-   ],
    [
     "2026-11-25",
     88
@@ -127709,6 +129715,10 @@
    ],
    [
     "2026-12-07",
+    86
+   ],
+   [
+    "2026-12-08",
     86
    ]
   ],
@@ -127772,10 +129782,6 @@
   ],
   "1757350": [
    [
-    "2026-11-24",
-    10
-   ],
-   [
     "2026-11-25",
     10
    ],
@@ -127825,15 +129831,15 @@
    ],
    [
     "2026-12-07",
+    10
+   ],
+   [
+    "2026-12-08",
     10
    ]
   ],
   "1774880": [
    [
-    "2026-11-24",
-    5
-   ],
-   [
     "2026-11-25",
     5
    ],
@@ -127883,15 +129889,15 @@
    ],
    [
     "2026-12-07",
+    5
+   ],
+   [
+    "2026-12-08",
     5
    ]
   ],
   "1818140": [
    [
-    "2026-11-24",
-    78
-   ],
-   [
     "2026-11-25",
     78
    ],
@@ -127941,15 +129947,15 @@
    ],
    [
     "2026-12-07",
+    77
+   ],
+   [
+    "2026-12-08",
     77
    ]
   ],
   "1846700": [
    [
-    "2026-11-24",
-    9
-   ],
-   [
     "2026-11-25",
     9
    ],
@@ -127999,15 +130005,15 @@
    ],
    [
     "2026-12-07",
+    9
+   ],
+   [
+    "2026-12-08",
     9
    ]
   ],
   "1940080": [
    [
-    "2026-11-24",
-    29
-   ],
-   [
     "2026-11-25",
     29
    ],
@@ -128057,15 +130063,15 @@
    ],
    [
     "2026-12-07",
+    30
+   ],
+   [
+    "2026-12-08",
     30
    ]
   ],
   "1952620": [
    [
-    "2026-11-24",
-    58
-   ],
-   [
     "2026-11-25",
     58
    ],
@@ -128115,15 +130121,15 @@
    ],
    [
     "2026-12-07",
+    56
+   ],
+   [
+    "2026-12-08",
     56
    ]
   ],
   "2050420": [
    [
-    "2026-11-24",
-    12
-   ],
-   [
     "2026-11-25",
     12
    ],
@@ -128173,15 +130179,15 @@
    ],
    [
     "2026-12-07",
+    12
+   ],
+   [
+    "2026-12-08",
     12
    ]
   ],
   "2090210": [
    [
-    "2026-11-24",
-    68
-   ],
-   [
     "2026-11-25",
     69
    ],
@@ -128231,15 +130237,15 @@
    ],
    [
     "2026-12-07",
+    68
+   ],
+   [
+    "2026-12-08",
     68
    ]
   ],
   "2109770": [
    [
-    "2026-11-24",
-    8
-   ],
-   [
     "2026-11-25",
     8
    ],
@@ -128290,13 +130296,13 @@
    [
     "2026-12-07",
     8
+   ],
+   [
+    "2026-12-08",
+    8
    ]
   ],
   "2141130": [
-   [
-    "2026-11-24",
-    98
-   ],
    [
     "2026-11-25",
     98
@@ -128348,14 +130354,14 @@
    [
     "2026-12-07",
     95
+   ],
+   [
+    "2026-12-08",
+    95
    ]
   ],
   "2153760": [
    [
-    "2026-11-24",
-    62
-   ],
-   [
     "2026-11-25",
     62
    ],
@@ -128406,14 +130412,14 @@
    [
     "2026-12-07",
     59
+   ],
+   [
+    "2026-12-08",
+    60
    ]
   ],
   "2161710": [
    [
-    "2026-11-24",
-    42
-   ],
-   [
     "2026-11-25",
     43
    ],
@@ -128463,15 +130469,15 @@
    ],
    [
     "2026-12-07",
+    40
+   ],
+   [
+    "2026-12-08",
     40
    ]
   ],
   "2165810": [
    [
-    "2026-11-24",
-    83
-   ],
-   [
     "2026-11-25",
     83
    ],
@@ -128521,15 +130527,15 @@
    ],
    [
     "2026-12-07",
+    82
+   ],
+   [
+    "2026-12-08",
     82
    ]
   ],
   "2179480": [
    [
-    "2026-11-24",
-    36
-   ],
-   [
     "2026-11-25",
     36
    ],
@@ -128579,15 +130585,15 @@
    ],
    [
     "2026-12-07",
+    35
+   ],
+   [
+    "2026-12-08",
     35
    ]
   ],
   "2208810": [
    [
-    "2026-11-24",
-    90
-   ],
-   [
     "2026-11-25",
     89
    ],
@@ -128637,15 +130643,15 @@
    ],
    [
     "2026-12-07",
+    87
+   ],
+   [
+    "2026-12-08",
     87
    ]
   ],
   "2231020": [
    [
-    "2026-11-24",
-    26
-   ],
-   [
     "2026-11-25",
     26
    ],
@@ -128695,15 +130701,15 @@
    ],
    [
     "2026-12-07",
+    27
+   ],
+   [
+    "2026-12-08",
     27
    ]
   ],
   "2235430": [
    [
-    "2026-11-24",
-    79
-   ],
-   [
     "2026-11-25",
     79
    ],
@@ -128753,15 +130759,15 @@
    ],
    [
     "2026-12-07",
+    78
+   ],
+   [
+    "2026-12-08",
     78
    ]
   ],
   "2239770": [
    [
-    "2026-11-24",
-    65
-   ],
-   [
     "2026-11-25",
     65
    ],
@@ -128812,6 +130818,10 @@
    [
     "2026-12-07",
     63
+   ],
+   [
+    "2026-12-08",
+    64
    ]
   ],
   "2272360": [
@@ -128874,10 +130884,6 @@
   ],
   "2295170": [
    [
-    "2026-11-24",
-    33
-   ],
-   [
     "2026-11-25",
     33
    ],
@@ -128928,13 +130934,13 @@
    [
     "2026-12-07",
     33
+   ],
+   [
+    "2026-12-08",
+    33
    ]
   ],
   "2318330": [
-   [
-    "2026-11-24",
-    55
-   ],
    [
     "2026-11-25",
     55
@@ -128986,13 +130992,13 @@
    [
     "2026-12-07",
     53
+   ],
+   [
+    "2026-12-08",
+    53
    ]
   ],
   "2340970": [
-   [
-    "2026-11-24",
-    28
-   ],
    [
     "2026-11-25",
     28
@@ -129044,13 +131050,13 @@
    [
     "2026-12-07",
     28
+   ],
+   [
+    "2026-12-08",
+    28
    ]
   ],
   "2381520": [
-   [
-    "2026-11-24",
-    15
-   ],
    [
     "2026-11-25",
     16
@@ -129101,15 +131107,15 @@
    ],
    [
     "2026-12-07",
+    15
+   ],
+   [
+    "2026-12-08",
     15
    ]
   ],
   "2437390": [
    [
-    "2026-11-24",
-    96
-   ],
-   [
     "2026-11-25",
     96
    ],
@@ -129159,15 +131165,15 @@
    ],
    [
     "2026-12-07",
+    94
+   ],
+   [
+    "2026-12-08",
     94
    ]
   ],
   "2439280": [
    [
-    "2026-11-24",
-    54
-   ],
-   [
     "2026-11-25",
     54
    ],
@@ -129218,13 +131224,13 @@
    [
     "2026-12-07",
     51
+   ],
+   [
+    "2026-12-08",
+    51
    ]
   ],
   "2454980": [
-   [
-    "2026-11-24",
-    71
-   ],
    [
     "2026-11-25",
     71
@@ -129276,13 +131282,13 @@
    [
     "2026-12-07",
     71
+   ],
+   [
+    "2026-12-08",
+    71
    ]
   ],
   "2582960": [
-   [
-    "2026-11-24",
-    25
-   ],
    [
     "2026-11-25",
     25
@@ -129334,13 +131340,13 @@
    [
     "2026-12-07",
     26
+   ],
+   [
+    "2026-12-08",
+    26
    ]
   ],
   "2590240": [
-   [
-    "2026-11-24",
-    13
-   ],
    [
     "2026-11-25",
     13
@@ -129391,15 +131397,15 @@
    ],
    [
     "2026-12-07",
+    13
+   ],
+   [
+    "2026-12-08",
     13
    ]
   ],
   "2610770": [
    [
-    "2026-11-24",
-    53
-   ],
-   [
     "2026-11-25",
     53
    ],
@@ -129449,15 +131455,15 @@
    ],
    [
     "2026-12-07",
+    50
+   ],
+   [
+    "2026-12-08",
     50
    ]
   ],
   "2649560": [
    [
-    "2026-11-24",
-    31
-   ],
-   [
     "2026-11-25",
     31
    ],
@@ -129507,15 +131513,15 @@
    ],
    [
     "2026-12-07",
+    29
+   ],
+   [
+    "2026-12-08",
     29
    ]
   ],
   "2692660": [
    [
-    "2026-11-24",
-    51
-   ],
-   [
     "2026-11-25",
     51
    ],
@@ -129565,15 +131571,15 @@
    ],
    [
     "2026-12-07",
+    49
+   ],
+   [
+    "2026-12-08",
     49
    ]
   ],
   "2719590": [
    [
-    "2026-11-24",
-    3
-   ],
-   [
     "2026-11-25",
     3
    ],
@@ -129624,13 +131630,13 @@
    [
     "2026-12-07",
     3
+   ],
+   [
+    "2026-12-08",
+    3
    ]
   ],
   "2724650": [
-   [
-    "2026-11-24",
-    44
-   ],
    [
     "2026-11-25",
     44
@@ -129682,13 +131688,13 @@
    [
     "2026-12-07",
     42
+   ],
+   [
+    "2026-12-08",
+    42
    ]
   ],
   "2769570": [
-   [
-    "2026-11-24",
-    4
-   ],
    [
     "2026-11-25",
     4
@@ -129739,6 +131745,10 @@
    ],
    [
     "2026-12-07",
+    4
+   ],
+   [
+    "2026-12-08",
     4
    ]
   ],
@@ -129790,10 +131800,6 @@
   ],
   "2814860": [
    [
-    "2026-11-24",
-    24
-   ],
-   [
     "2026-11-25",
     24
    ],
@@ -129844,13 +131850,13 @@
    [
     "2026-12-07",
     25
+   ],
+   [
+    "2026-12-08",
+    25
    ]
   ],
   "2838950": [
-   [
-    "2026-11-24",
-    92
-   ],
    [
     "2026-11-25",
     92
@@ -129902,13 +131908,13 @@
    [
     "2026-12-07",
     89
+   ],
+   [
+    "2026-12-08",
+    89
    ]
   ],
   "2849490": [
-   [
-    "2026-11-24",
-    73
-   ],
    [
     "2026-11-25",
     73
@@ -129960,6 +131966,10 @@
    [
     "2026-12-07",
     73
+   ],
+   [
+    "2026-12-08",
+    73
    ]
   ],
   "2855590": [
@@ -129990,13 +132000,13 @@
    [
     "2026-12-07",
     100
+   ],
+   [
+    "2026-12-08",
+    100
    ]
   ],
   "2861080": [
-   [
-    "2026-11-24",
-    39
-   ],
    [
     "2026-11-25",
     40
@@ -130047,15 +132057,15 @@
    ],
    [
     "2026-12-07",
+    38
+   ],
+   [
+    "2026-12-08",
     38
    ]
   ],
   "2873440": [
    [
-    "2026-11-24",
-    22
-   ],
-   [
     "2026-11-25",
     22
    ],
@@ -130106,13 +132116,13 @@
    [
     "2026-12-07",
     22
+   ],
+   [
+    "2026-12-08",
+    22
    ]
   ],
   "2924520": [
-   [
-    "2026-11-24",
-    80
-   ],
    [
     "2026-11-25",
     81
@@ -130164,13 +132174,13 @@
    [
     "2026-12-07",
     79
+   ],
+   [
+    "2026-12-08",
+    79
    ]
   ],
   "2956040": [
-   [
-    "2026-11-24",
-    45
-   ],
    [
     "2026-11-25",
     45
@@ -130221,15 +132231,15 @@
    ],
    [
     "2026-12-07",
+    43
+   ],
+   [
+    "2026-12-08",
     43
    ]
   ],
   "2963950": [
    [
-    "2026-11-24",
-    17
-   ],
-   [
     "2026-11-25",
     17
    ],
@@ -130279,15 +132289,15 @@
    ],
    [
     "2026-12-07",
+    16
+   ],
+   [
+    "2026-12-08",
     16
    ]
   ],
   "3016620": [
    [
-    "2026-11-24",
-    30
-   ],
-   [
     "2026-11-25",
     30
    ],
@@ -130338,13 +132348,13 @@
    [
     "2026-12-07",
     31
+   ],
+   [
+    "2026-12-08",
+    31
    ]
   ],
   "3073940": [
-   [
-    "2026-11-24",
-    56
-   ],
    [
     "2026-11-25",
     56
@@ -130396,13 +132406,13 @@
    [
     "2026-12-07",
     52
+   ],
+   [
+    "2026-12-08",
+    52
    ]
   ],
   "3078150": [
-   [
-    "2026-11-24",
-    94
-   ],
    [
     "2026-11-25",
     95
@@ -130454,6 +132464,10 @@
    [
     "2026-12-07",
     91
+   ],
+   [
+    "2026-12-08",
+    91
    ]
   ],
   "3126410": [
@@ -130475,6 +132489,10 @@
    ],
    [
     "2026-12-07",
+    99
+   ],
+   [
+    "2026-12-08",
     99
    ]
   ],
@@ -130538,10 +132556,6 @@
   ],
   "3230960": [
    [
-    "2026-11-24",
-    49
-   ],
-   [
     "2026-11-25",
     49
    ],
@@ -130591,15 +132605,15 @@
    ],
    [
     "2026-12-07",
+    46
+   ],
+   [
+    "2026-12-08",
     46
    ]
   ],
   "3255110": [
    [
-    "2026-11-24",
-    48
-   ],
-   [
     "2026-11-25",
     48
    ],
@@ -130650,13 +132664,13 @@
    [
     "2026-12-07",
     45
+   ],
+   [
+    "2026-12-08",
+    45
    ]
   ],
   "3281420": [
-   [
-    "2026-11-24",
-    72
-   ],
    [
     "2026-11-25",
     72
@@ -130708,13 +132722,13 @@
    [
     "2026-12-07",
     72
+   ],
+   [
+    "2026-12-08",
+    72
    ]
   ],
   "3283240": [
-   [
-    "2026-11-24",
-    82
-   ],
    [
     "2026-11-25",
     82
@@ -130766,13 +132780,13 @@
    [
     "2026-12-07",
     81
+   ],
+   [
+    "2026-12-08",
+    81
    ]
   ],
   "3292470": [
-   [
-    "2026-11-24",
-    20
-   ],
    [
     "2026-11-25",
     20
@@ -130823,15 +132837,15 @@
    ],
    [
     "2026-12-07",
+    19
+   ],
+   [
+    "2026-12-08",
     19
    ]
   ],
   "3337850": [
    [
-    "2026-11-24",
-    61
-   ],
-   [
     "2026-11-25",
     61
    ],
@@ -130882,14 +132896,14 @@
    [
     "2026-12-07",
     61
+   ],
+   [
+    "2026-12-08",
+    62
    ]
   ],
   "3371050": [
    [
-    "2026-11-24",
-    66
-   ],
-   [
     "2026-11-25",
     66
    ],
@@ -130940,14 +132954,14 @@
    [
     "2026-12-07",
     60
+   ],
+   [
+    "2026-12-08",
+    61
    ]
   ],
   "3517740": [
    [
-    "2026-11-24",
-    57
-   ],
-   [
     "2026-11-25",
     57
    ],
@@ -130997,15 +133011,15 @@
    ],
    [
     "2026-12-07",
+    54
+   ],
+   [
+    "2026-12-08",
     54
    ]
   ],
   "3558670": [
    [
-    "2026-11-24",
-    19
-   ],
-   [
     "2026-11-25",
     19
    ],
@@ -131055,6 +133069,10 @@
    ],
    [
     "2026-12-07",
+    18
+   ],
+   [
+    "2026-12-08",
     18
    ]
   ],
@@ -131074,10 +133092,6 @@
   ],
   "3642910": [
    [
-    "2026-11-24",
-    60
-   ],
-   [
     "2026-11-25",
     60
    ],
@@ -131127,15 +133141,15 @@
    ],
    [
     "2026-12-07",
+    55
+   ],
+   [
+    "2026-12-08",
     55
    ]
   ],
   "3669200": [
    [
-    "2026-11-24",
-    91
-   ],
-   [
     "2026-11-25",
     91
    ],
@@ -131185,6 +133199,10 @@
    ],
    [
     "2026-12-07",
+    90
+   ],
+   [
+    "2026-12-08",
     90
    ]
   ],
@@ -131208,10 +133226,6 @@
   ],
   "3710600": [
    [
-    "2026-11-24",
-    21
-   ],
-   [
     "2026-11-25",
     21
    ],
@@ -131262,13 +133276,13 @@
    [
     "2026-12-07",
     20
+   ],
+   [
+    "2026-12-08",
+    21
    ]
   ],
   "3714800": [
-   [
-    "2026-11-24",
-    87
-   ],
    [
     "2026-11-25",
     87
@@ -131320,13 +133334,13 @@
    [
     "2026-12-07",
     84
+   ],
+   [
+    "2026-12-08",
+    84
    ]
   ],
   "3727390": [
-   [
-    "2026-11-24",
-    18
-   ],
    [
     "2026-11-25",
     18
@@ -131377,15 +133391,15 @@
    ],
    [
     "2026-12-07",
+    17
+   ],
+   [
+    "2026-12-08",
     17
    ]
   ],
   "3788800": [
    [
-    "2026-11-24",
-    77
-   ],
-   [
     "2026-11-25",
     77
    ],
@@ -131435,15 +133449,15 @@
    ],
    [
     "2026-12-07",
+    76
+   ],
+   [
+    "2026-12-08",
     76
    ]
   ],
   "3864580": [
    [
-    "2026-11-24",
-    50
-   ],
-   [
     "2026-11-25",
     50
    ],
@@ -131493,15 +133507,15 @@
    ],
    [
     "2026-12-07",
+    47
+   ],
+   [
+    "2026-12-08",
     47
    ]
   ],
   "3978820": [
    [
-    "2026-11-24",
-    32
-   ],
-   [
     "2026-11-25",
     32
    ],
@@ -131551,15 +133565,15 @@
    ],
    [
     "2026-12-07",
+    32
+   ],
+   [
+    "2026-12-08",
     32
    ]
   ],
   "4031890": [
    [
-    "2026-11-24",
-    76
-   ],
-   [
     "2026-11-25",
     76
    ],
@@ -131609,6 +133623,10 @@
    ],
    [
     "2026-12-07",
+    75
+   ],
+   [
+    "2026-12-08",
     75
    ]
   ],
@@ -131668,10 +133686,6 @@
   ],
   "4095380": [
    [
-    "2026-11-24",
-    11
-   ],
-   [
     "2026-11-25",
     11
    ],
@@ -131722,13 +133736,13 @@
    [
     "2026-12-07",
     11
+   ],
+   [
+    "2026-12-08",
+    11
    ]
   ],
   "4150720": [
-   [
-    "2026-11-24",
-    35
-   ],
    [
     "2026-11-25",
     34
@@ -131780,13 +133794,13 @@
    [
     "2026-12-07",
     21
+   ],
+   [
+    "2026-12-08",
+    20
    ]
   ],
   "4199910": [
-   [
-    "2026-11-24",
-    7
-   ],
    [
     "2026-11-25",
     7
@@ -131838,13 +133852,13 @@
    [
     "2026-12-07",
     7
+   ],
+   [
+    "2026-12-08",
+    7
    ]
   ],
   "4228810": [
-   [
-    "2026-11-24",
-    74
-   ],
    [
     "2026-11-25",
     74
@@ -131896,13 +133910,13 @@
    [
     "2026-12-07",
     67
+   ],
+   [
+    "2026-12-08",
+    66
    ]
   ],
   "4258290": [
-   [
-    "2026-11-24",
-    89
-   ],
    [
     "2026-11-25",
     90
@@ -131953,15 +133967,15 @@
    ],
    [
     "2026-12-07",
+    88
+   ],
+   [
+    "2026-12-08",
     88
    ]
   ],
   "4260840": [
    [
-    "2026-11-24",
-    52
-   ],
-   [
     "2026-11-25",
     52
    ],
@@ -132011,15 +134025,15 @@
    ],
    [
     "2026-12-07",
+    48
+   ],
+   [
+    "2026-12-08",
     48
    ]
   ],
   "4293910": [
    [
-    "2026-11-24",
-    99
-   ],
-   [
     "2026-11-25",
     99
    ],
@@ -132070,13 +134084,13 @@
    [
     "2026-12-07",
     98
+   ],
+   [
+    "2026-12-08",
+    98
    ]
   ],
   "4354570": [
-   [
-    "2026-11-24",
-    47
-   ],
    [
     "2026-11-25",
     47
@@ -132128,13 +134142,13 @@
    [
     "2026-12-07",
     41
+   ],
+   [
+    "2026-12-08",
+    41
    ]
   ],
   "4369620": [
-   [
-    "2026-11-24",
-    95
-   ],
    [
     "2026-11-25",
     94
@@ -132185,15 +134199,15 @@
    ],
    [
     "2026-12-07",
+    92
+   ],
+   [
+    "2026-12-08",
     92
    ]
   ],
   "4534960": [
    [
-    "2026-11-24",
-    2
-   ],
-   [
     "2026-11-25",
     2
    ],
@@ -132243,15 +134257,15 @@
    ],
    [
     "2026-12-07",
+    2
+   ],
+   [
+    "2026-12-08",
     2
    ]
   ],
   "4614080": [
    [
-    "2026-11-24",
-    93
-   ],
-   [
     "2026-11-25",
     93
    ],
@@ -132301,15 +134315,15 @@
    ],
    [
     "2026-12-07",
+    93
+   ],
+   [
+    "2026-12-08",
     93
    ]
   ],
   "4743930": [
    [
-    "2026-11-24",
-    38
-   ],
-   [
     "2026-11-25",
     38
    ],
@@ -132359,15 +134373,15 @@
    ],
    [
     "2026-12-07",
+    37
+   ],
+   [
+    "2026-12-08",
     37
    ]
   ],
   "4767480": [
    [
-    "2026-11-24",
-    75
-   ],
-   [
     "2026-11-25",
     75
    ],
@@ -132418,13 +134432,13 @@
    [
     "2026-12-07",
     74
+   ],
+   [
+    "2026-12-08",
+    74
    ]
   ],
   "4814120": [
-   [
-    "2026-11-24",
-    81
-   ],
    [
     "2026-11-25",
     80
@@ -132476,13 +134490,13 @@
    [
     "2026-12-07",
     70
+   ],
+   [
+    "2026-12-08",
+    69
    ]
   ],
   "4824610": [
-   [
-    "2026-11-24",
-    6
-   ],
    [
     "2026-11-25",
     6
@@ -132534,13 +134548,13 @@
    [
     "2026-12-07",
     6
+   ],
+   [
+    "2026-12-08",
+    6
    ]
   ],
   "4915700": [
-   [
-    "2026-11-24",
-    70
-   ],
    [
     "2026-11-25",
     68
@@ -132592,13 +134606,13 @@
    [
     "2026-12-07",
     62
+   ],
+   [
+    "2026-12-08",
+    63
    ]
   ],
   "5072600": [
-   [
-    "2026-11-24",
-    27
-   ],
    [
     "2026-11-25",
     27
@@ -132650,6 +134664,10 @@
    [
     "2026-12-07",
     24
+   ],
+   [
+    "2026-12-08",
+    24
    ]
   ],
   "5246700": [
@@ -132672,6 +134690,10 @@
    [
     "2026-12-07",
     65
+   ],
+   [
+    "2026-12-08",
+    59
    ]
   ]
  }
