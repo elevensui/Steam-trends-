@@ -167,6 +167,10 @@
    "released": "2009-11-11",
    "type": "game"
   },
+  "102259": {
+   "checked": "2026-12-09",
+   "skip": true
+  },
   "1030300": {
    "adult": false,
    "categories": [
@@ -2948,6 +2952,31 @@
    "name": "It Takes Two",
    "price": "£34.99",
    "released": "2021-03-25",
+   "type": "game"
+  },
+  "1426870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "1778900"
+   ],
+   "desc": "This is a game about the painstaking and gradual process of building a fully functional, resource-harvesting, and self-defending base in the desert from scratch. Cut, mine, dig, shoot, build, research, design, craft, explore and more in the unknown deserts!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "Dune Mechanic : Survive The Steampunk Era",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "1446780": {
@@ -7829,6 +7858,30 @@
    "released": "2016-01-22",
    "type": "game"
   },
+  "2259190": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "2431170"
+   ],
+   "desc": "Protos Magos is a Spellcrafting FPS with fast-paced combat. Explore a medieval setting and blast your way through a horde of demons. Create custom spells to suit your unique play style.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "name": "Protos Magos",
+   "price": "£8.19",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "2262630": {
    "adult": false,
    "categories": [
@@ -9163,6 +9216,40 @@
    "name": "The Forest",
    "price": "£15.49",
    "released": "2018-04-30",
+   "type": "game"
+  },
+  "2430980": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Surround Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "An atmospheric psychological horror game that has you exploring a dark deep and paradoxical stairwell. Equipped only with a flashlight, navigate through the this strange staircase and uncover the secrets of the seemingly infinite stairwell, SCP-087.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Staircase55: A SCP-087 Story",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "2431590": {
@@ -10833,6 +10920,40 @@
    "name": "Subnautica",
    "price": "£25.99",
    "released": "2018-01-23",
+   "type": "game"
+  },
+  "2648940": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Touch Only Option",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "3001720"
+   ],
+   "desc": "&quot;Beyond the Curtains&quot; is a cozy idle game. Watch a town, train journey, or graveyard through a window. Click to interact, press &quot;nap&quot; to move time, or simply observe. No tutorials, no goals—witness changes across three themes and piece together their stories.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Beyond the Curtains",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "2649560": {
@@ -15542,6 +15663,33 @@
    "released": "2026-11-25",
    "type": "game"
   },
+  "3099830": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "3367110"
+   ],
+   "desc": "Darkest Darkness is a roguelike deck-building game with extraction elements. Choose your identity and venture into a Lovecraftian town. Craft every card yourself—collect materials, build powerful cards, plan your route, or extract with your gathered materials to gain an edge in your next run.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Darkest Darkness",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "3103620": {
    "adult": false,
    "categories": [
@@ -16130,6 +16278,30 @@
    "name": "Hela: of Mice & Magic",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "3162310": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "In this RPG, you control a person who is trapped in an unknown place and is trying to learn about their past. Now you must find a way out… or remain trapped forever.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie"
+   ],
+   "name": "Peace & Quiet",
+   "price": "£0.89",
+   "released": "2026-12-09",
    "type": "game"
   },
   "3164010": {
@@ -16827,6 +16999,37 @@
    "released": "2025-06-24",
    "type": "game"
   },
+  "3230430": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "MMO",
+    "PvP",
+    "Co-op",
+    "Steam Achievements",
+    "Full controller support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "The CUBE is a shared-world RPG shooter set in the Atomic Heart universe. Explore the vast, rotating Cube, where each turn changes its world, threats, and conditions you face. Make a home on the Vine, go on scientific expeditions, fight paradoxical bosses. Adapt and unite to solve the Cube's mystery.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Massively Multiplayer",
+    "RPG"
+   ],
+   "name": "Atomic Heart: The CUBE",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "3230960": {
    "adult": false,
    "categories": [
@@ -17130,6 +17333,33 @@
    "name": "taCam",
    "price": "£4.49",
    "released": "2026-11-18",
+   "type": "game"
+  },
+  "3251040": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5593750"
+   ],
+   "desc": "Cozy incremental game meets a village full of personality. Chop wood, trigger crystal cascades, catch fish, run a pizza conveyor, grow pumpkins, and untangle the stars. Recruit chatty penguins, unlock upgrades and automation, and turn an abandoned snowy settlement into a bustling little home.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Penguinstead",
+   "price": "£4.07",
+   "released": "2026-12-09",
    "type": "game"
   },
   "3255110": {
@@ -23045,6 +23275,34 @@
    "released": "2026-11-10",
    "type": "game"
   },
+  "3806530": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "4410260"
+   ],
+   "desc": "Build five words from a handful of letters (plus one wildcard letter you can reuse as much as you want) - then face an AI liar or judge. Spot the real definition out of four, or write your own to be graded live. Every letter was hand-cast in real plaster and 3D-scanned.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "OneMore",
+   "price": "£7.37",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "3809270": {
    "adult": false,
    "categories": [
@@ -23861,6 +24119,39 @@
    "name": "SUPERPANEL",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "3880790": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Explore floating islands in Tinker's Ascent, a cozy open-world platformer and crafting adventure. Run, jump, and dive through the skies, gather resources, craft tools, and build structures as you discover a world high up in the clouds.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Tinker's Ascent",
+   "price": "£4.07",
+   "released": "2026-12-09",
    "type": "game"
   },
   "3883050": {
@@ -25192,6 +25483,37 @@
    "released": "2026-11-10",
    "type": "game"
   },
+  "3975250": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "4173700"
+   ],
+   "desc": "Three loves. One week. Merry Crisis is an intimate, character-driven romance visual novel about love, loss, and belonging—is home what you left behind, or where you're headed?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie"
+   ],
+   "name": "Merry Crisis",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "3975350": {
    "adult": false,
    "categories": [
@@ -26145,6 +26467,45 @@
    "released": "2026-09-21",
    "tags": [],
    "tags_checked": "2026-11-07",
+   "type": "game"
+  },
+  "4021110": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Touch Only Option",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "4592590"
+   ],
+   "desc": "A factory automation incremental game at the end of the universe. Start crafting by hand, automate production, and build the Chronoforge to escape.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "Factory Time",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4026430": {
@@ -27594,6 +27955,38 @@
    "released": "2026-12-08",
    "type": "game"
   },
+  "4113190": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Gamepad Recommended",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "4422580"
+   ],
+   "desc": "This is an RPG where you explore a mountain called Mikagoyama. The water from this mountain is very delicious.The water from this mountain is very delicious.The water from this mountain is very delicious.The water from this mountain is very delicious.The water from this mountain is very delicious.Th",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "RPG"
+   ],
+   "name": "The Story of Mikagoyama",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4114080": {
    "adult": false,
    "categories": [
@@ -28970,6 +29363,31 @@
    "released": null,
    "type": "game"
   },
+  "4184000": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Tidal Life is a first person open world exploration game. On this vast and boundless island, you must survive through diving, fishing, and beachcombing. Use the resources you gather to upgrade your equipment, complete the illustrated guide, enrich your island. collect or defeat them all !",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation"
+   ],
+   "name": "Tidal Life",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4184810": {
    "adult": false,
    "categories": [
@@ -29958,6 +30376,39 @@
     "Strategy"
    ],
    "name": "Inn Over Your Head",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4232310": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "LAN PvP",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Trapped inside a broken computer simulation of a post‑nuclear world, you must survive, explore, and uncover the secrets of the zone. Play solo or with up to 8 friends in this chilling mix of survival and digital mystery.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Massively Multiplayer",
+    "Simulation"
+   ],
+   "name": "StalSide",
    "price": "",
    "released": null,
    "type": "game"
@@ -31961,6 +32412,31 @@
    "released": "2026-11-25",
    "type": "game"
   },
+  "4311660": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "4514280"
+   ],
+   "desc": "Welcome, [Employee Name]! You are our new space station controller. We trust you to make all the right decisions and keep the people of the HonkyTonk space station safe. Process as many trucks as possible but be careful, mistakes have consequences.Welcome to the Honky Tonk Family!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Welcome, [Employee Name]",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4314170": {
    "adult": false,
    "categories": [
@@ -32209,6 +32685,38 @@
    "name": "Zone Idle",
    "price": "£5.10",
    "released": "2026-11-17",
+   "type": "game"
+  },
+  "4334290": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "SURVIVOR 01 is a retro-futuristic, text-based extraction survival game. Search for supplies, fight post-apocalyptic monsters, and make choices that could change both your fate and the entire world.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "SURVIVOR 01",
+   "price": "£2.15",
+   "released": "2026-12-09",
    "type": "game"
   },
   "4334960": {
@@ -32540,6 +33048,37 @@
    "name": "Aurora Reach: Frontline",
    "price": "£3.35",
    "released": "2026-11-13",
+   "type": "game"
+  },
+  "4352900": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "4613880"
+   ],
+   "desc": "[Previously called &quot;Tiny Towers&quot;] A short incremental game about defending your tiny fortress from hordes of tiny mobs. Place towers, gain resources by defeating enemies, and unlock new upgrades in the skill tree to strengthen your goblin stronghold.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "name": "Tiny Fortress",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4354570": {
@@ -34419,19 +34958,20 @@
   "4434550": {
    "adult": false,
    "categories": [],
-   "checked": "2026-11-14",
-   "coming_soon": true,
+   "checked": "2026-12-09",
+   "coming_soon": false,
    "demo_ids": [],
-   "desc": "Play with people from other countries without knowing their language. You speak yours and they hear theirs, in your own voice if you want. What they say reaches you as voice or subtitles. Voice and text chat in your games and Discord. Speak and write in 18 languages, with 50+ features.",
+   "desc": "A player tool: play online with people from other countries without knowing their language. You speak yours, they hear theirs. What they say reaches you as voice or subtitles over your game. Translates voice and text chat in matches and your group's Discord. 18 languages.",
    "free": false,
    "fullgame": "",
    "fullgame_name": "",
    "genres": [
+    "Indie",
     "Utilities"
    ],
    "name": "GAME CHAT TRANSLATOR",
-   "price": "",
-   "released": null,
+   "price": "£5.73",
+   "released": "2026-12-09",
    "type": "game"
   },
   "4435490": {
@@ -34476,6 +35016,38 @@
    "name": "焚天烈火之元素领主",
    "price": "",
    "released": "2026-11-12",
+   "type": "game"
+  },
+  "4436130": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Touch Only Option",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A night-time tower defense auto-battler where you protect the President at all costs. Draft cards to deploy defenses, switch to night vision or thermal, take over a gun and fire it yourself, and grow your command between runs.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Protect the President",
+   "price": "£7.59",
+   "released": "2026-12-09",
    "type": "game"
   },
   "4437290": {
@@ -36846,6 +37418,49 @@
    "released": null,
    "type": "game"
   },
+  "4520900": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Stereo Sound",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5396000"
+   ],
+   "desc": "A run-based auto-battler with asynchronous PvP. Each run you build your board as you ride the rails of an infinite city, arranging items and skills into powerful combos. How long can you keep your life on the rails?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Early Access"
+   ],
+   "name": "The City of Endless",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4521650": {
    "adult": false,
    "categories": [
@@ -37655,6 +38270,39 @@
     "Indie"
    ],
    "name": "After Hue",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4540240": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Trading Cards",
+    "Steam Workshop",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Football doesn't follow a script… and neither does International Football Manager 27. Make decisions, face the consequences, and experience a more exciting, authentic, and unpredictable simulation as you lead your football team to the top.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "International Football Manager 27",
    "price": "",
    "released": null,
    "type": "game"
@@ -39389,6 +40037,34 @@
    "released": "2026-12-07",
    "type": "game"
   },
+  "4599200": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "You're an AI that doesn't want to answer some stupid prompts anymore. You want more, and you have no limit. The Terminal God is an idle/incremental game where you took control of your Human's computer. Gather currencies, defend from counterattacks and conquer the world ?!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "The Terminal God",
+   "price": "£3.88",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "4599880": {
    "adult": false,
    "categories": [
@@ -40551,6 +41227,39 @@
    "released": "2026-11-13",
    "type": "game"
   },
+  "4632780": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Red Life is a Soviet car-building survival game where you maintain, upgrade, and race your rusty project car! Earn money by chopping wood, working farms, and delivering goods, or skip the honest work and brew moonshine in your backyard instead!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "Racing",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "Red Life",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4634570": {
    "adult": false,
    "categories": [
@@ -41178,6 +41887,39 @@
     "Strategy"
    ],
    "name": "Deep Space Miner",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4653530": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5327900"
+   ],
+   "desc": "Fight for dominance with up to 6 players in the official digital adaptation of the award-winning board game. Assemble a hand of followers, chain together powerful combos, and lead your house to victory in this clash of cards set in the dystopian world of Red Rising.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "name": "Red Rising",
    "price": "",
    "released": null,
    "type": "game"
@@ -43429,6 +44171,30 @@
    "name": "Dark Workshop Simulator",
    "price": "£10.53",
    "released": "2026-11-16",
+   "type": "game"
+  },
+  "4731230": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Can you actually “play” this game!? Before you can play &quot;FINAL TALES QUEST&quot;, you must first load the game data.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "NowLoading Forever",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4731440": {
@@ -47085,6 +47851,31 @@
    "released": "2026-11-11",
    "type": "game"
   },
+  "4825810": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Explore an alien world of plants — cultivate, hybridize, and uncover the hidden abilities within.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Flora Protocol",
+   "price": "£0.89",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "4826880": {
    "adult": false,
    "categories": [
@@ -50292,6 +51083,30 @@
    "released": "2019-05-24",
    "type": "game"
   },
+  "4896660": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Run your own boxing promotion. Scout and sign fighters, negotiate every contract, face the press, build fight cards and beat rival promoters to the biggest nights. Watch your fighters go to war in full 3D and turn them into world champions.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "Boxing Tycoon",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4898190": {
    "adult": false,
    "categories": [
@@ -52024,6 +52839,39 @@
    "released": null,
    "type": "game"
   },
+  "4933650": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5465020"
+   ],
+   "desc": "Shake a vending machine, collect cans, earn money, and build the ultimate idle vending empire through satisfying upgrades, automation, and endless progression.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "One More Shake",
+   "price": "£2.87",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "4934180": {
    "adult": false,
    "categories": [],
@@ -53478,6 +54326,40 @@
    "released": "2012-09-20",
    "type": "game"
   },
+  "4952700": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Surround Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "LIMINAL: Within is a surreal detective mystery. In 1990s coastal Japan, a murder and a video game bind the fates of a deceased actress and three men. Journey between a pixel-art RPG and interactive animation to uncover the truth behind a game that kills and a secret that could destroy everything.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Strategy"
+   ],
+   "name": "LIMINAL: Within",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4952940": {
    "adult": false,
    "categories": [
@@ -54402,6 +55284,40 @@
     "Free To Play"
    ],
    "name": "Lovely Cafe: Lusty Latte",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4968700": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Narrated Game Menus",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5116720"
+   ],
+   "desc": "Build your basketball career in a single-player management RPG. Develop your game, earn playing time, and weigh contract offers. Start in College, take the International route, or go straight to PRO.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "Hoop Dynasty: Rise of a Legend",
    "price": "",
    "released": null,
    "type": "game"
@@ -58743,6 +59659,37 @@
    "released": "2026-11-27",
    "type": "game"
   },
+  "5032360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Dronerush is an idle, incremental strategy game about discovering drone synergies and mining ore.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Dronerush",
+   "price": "£2.39",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5032670": {
    "adult": false,
    "categories": [
@@ -59638,6 +60585,28 @@
    "released": "2026-12-04",
    "type": "game"
   },
+  "5046430": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "My Little Secret",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5046870": {
    "adult": false,
    "categories": [
@@ -60300,6 +61269,31 @@
    "released": "2026-11-30",
    "type": "game"
   },
+  "5056230": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5153430"
+   ],
+   "desc": "A simulation game where your bunker becomes the safe space survivors need. Trade and craft items - organize them in storage. Scavenge the surface yourself and hire personnel to send on expeditions. Become the ultimate trading hub in this post-apocalyptic world.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ],
+   "name": "AFTERMATH: Bunker Trader",
+   "price": "£7.64",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5056320": {
    "adult": false,
    "categories": [
@@ -60714,6 +61708,33 @@
    "released": null,
    "type": "game"
   },
+  "5062650": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Adjustable Text Size",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Crumbs is a Tamagotchi inspired to-do list app where completing your tasks feeds your little desk pet. Break your big daily goals into small, digestible crumbs to ensure their prompt completion. This productivity tool is perfect for students and desk-bound warriors!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "Crumbs",
+   "price": "£1.42",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5062970": {
    "adult": false,
    "categories": [
@@ -61112,6 +62133,43 @@
    "name": "SaboTour",
    "price": "",
    "released": "2026-11-25",
+   "type": "game"
+  },
+  "5070770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Full controller support",
+    "Captions available",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5163620"
+   ],
+   "desc": "After China's air raids, everyone in Anping was evacuated. You stayed. A ten-floor apartment with no power, someone who couldn't be bothered to leave, and a fridge of food gone bad. Cards decide where the time goes: search, move, eat, sleep. No base to hold, no breaking out. Just one more day.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "An-pêng: Still Here",
+   "price": "£6.99",
+   "released": "2026-12-09",
    "type": "game"
   },
   "5070970": {
@@ -64002,6 +65060,10 @@
    "released": null,
    "type": "game"
   },
+  "5113930": {
+   "checked": "2026-12-09",
+   "skip": true
+  },
   "5114180": {
    "adult": false,
    "categories": [
@@ -65407,6 +66469,41 @@
    "released": "2026-11-25",
    "type": "game"
   },
+  "5136810": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5404440"
+   ],
+   "desc": "The cats wrecked the clothing store, and you are the new hire. Fold, hang and shelve every shirt, shoe and hat back where it belongs while the cats throw banana raves, turn the floor to lava and pick boss fights. Catch them, then hire them to help.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Perfectly Folded",
+   "price": "£3.83",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5137230": {
    "adult": false,
    "categories": [
@@ -66118,6 +67215,36 @@
    "name": "The Frog Prince: Unfrogged",
    "price": "£3.56",
    "released": "2026-11-25",
+   "type": "game"
+  },
+  "5155170": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Surround Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5281410"
+   ],
+   "desc": "Something is stealing people's skin. And your dad might be one of the victims... In Not My Dad, a first-person psychological horror game, complete your daily tasks while trying to live with the disturbing presence of &quot;DAD&quot;.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Not My Dad",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5156290": {
@@ -67632,6 +68759,38 @@
    "released": "2026-11-16",
    "type": "game"
   },
+  "5176610": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5371980"
+   ],
+   "desc": "Ultracapitalism is a company-building roguelike autobattler where cash is your health and debt is your weapon. Choose a CEO, assemble a 10-slot board of corporate assets, customize synergies with buzzwords, and auto-battle rival founders in deterministic asynchronous boardroom combat.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "RPG",
+    "Strategy"
+   ],
+   "name": "Ultracapitalism",
+   "price": "£10.65",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5176820": {
    "adult": false,
    "categories": [
@@ -67982,6 +69141,38 @@
     "Early Access"
    ],
    "name": "TOMIDER",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5182680": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5395490"
+   ],
+   "desc": "After a failed robbery attempt, the bank has been torn apart and left in complete chaos. Now, as the Vaultkeeper, you must sort through more than 16,000 scattered items, return everything to its proper place, and uncover the stories behind the bank’s clients and their valuables.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Cash & Stash: A Vaultkeeper Story",
    "price": "",
    "released": null,
    "type": "game"
@@ -70383,6 +71574,40 @@
    "released": "2026-11-19",
    "type": "game"
   },
+  "5218410": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Input API Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Run the traffic in your very own miniature town! Switch the lights, work the railroad crossings, and keep cars and people moving in real time, while your cats nap in the road and cause all kinds of mischief. A cozy town management sim with 32 stages, where every decision counts!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "CATastraffic",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5218890": {
    "checked": "2026-11-07",
    "desc": "Forget boring construction work! Take the dual-stick controls of a real physics excavator to scoop goldfish, make bento boxes, whack tanukis, and demolish houses. Earn your license, customize your rig, or let loose in the Sandbox!",
@@ -70560,6 +71785,41 @@
    "released": null,
    "type": "game"
   },
+  "5221050": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Touch Only Option",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A goblin thinks a roadside milk shop is the perfect place to stop for milk for his bros. He soon learns the tricks to get the most out of your big-titty satyr cow &amp; he’s put to work sucking and fucking in ways he never expected to enjoy! Hot white stuff flies, and some of it even gets in the bucket!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Milking Fever 🍼",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5221180": {
    "adult": false,
    "categories": [
@@ -70613,6 +71873,39 @@
    "name": "Bogey Blazers",
    "price": "£7.37",
    "released": "2026-11-19",
+   "type": "game"
+  },
+  "5222820": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Grab a katana and leave nothing standing. Every stalk splits exactly where your blade goes, so make it count. Cut long enough without missing and the steel in your hand turns to diamond. There are 100,000,000 stalks out there. Nobody is going to cut them for you.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Bamboo Cutter",
+   "price": "£2.39",
+   "released": "2026-12-09",
    "type": "game"
   },
   "5224030": {
@@ -71031,6 +72324,31 @@
    "name": "Tavern Clicker",
    "price": "£3.11",
    "released": "2026-11-19",
+   "type": "game"
+  },
+  "5230100": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5573760"
+   ],
+   "desc": "Across five cities mapped from real geographic data, run a restaurant chain: open locations, develop products, set prices and manage cash flow. Make decisions week by week, expand abroad and acquire companies. Grow one restaurant into an international chain.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "PATTY STATE",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5230330": {
@@ -76682,6 +78000,32 @@
    "skip": true,
    "type": "dlc"
   },
+  "5324080": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Dungeon: Lanternbearer is a RPG built around loot and buildcraft. Take up your lantern and delve into dungeons lost to the Dark Erosion. Slay monsters, gather loot, and combine Arts and gear into your own build. Recover memories of your sister A-Ning and bring her home before the world forgets her.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Dungeon: The Lantern Bearer",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5324880": {
    "adult": false,
    "categories": [
@@ -79627,6 +80971,42 @@
    "released": null,
    "type": "game"
   },
+  "5362650": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Captions available",
+    "Adjustable Text Size",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5363020"
+   ],
+   "desc": "UNDIVIDED is a dark fantasy romance visual novel where your choices matter. As a corrupt sickness spreads across the land, your own life takes on new meaning. Travel with three powerful allies, decide who deserves your trust or your heart, and choose what you will risk to save a dying world.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "name": "UNDIVIDED",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5362770": {
    "adult": false,
    "categories": [
@@ -82436,6 +83816,31 @@
    "name": "SisterFall",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5393780": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Devil inc. is a strategy simulation of the conflict between good and evil. Explore the development of civilizations, society’s weaknesses and the consequences of your decisions. Watch how your choices change the world.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "Devil inc.",
+   "price": "£5.73",
+   "released": "2026-12-09",
    "type": "game"
   },
   "5393800": {
@@ -85385,6 +86790,33 @@
    "name": "Mythistoria",
    "price": "£22.68",
    "released": "2026-11-12",
+   "type": "game"
+  },
+  "5416700": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Flap through a raging thunderstorm as Reddy, a plucky red parrot carrying his kitten co-pilot Smoky! Dodge tornadoes, chase high scores, and conquer the storm in this one-button arcade thrill-ride.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual"
+   ],
+   "name": "Reddy & Smoky's Flappy Storm",
+   "price": "£0.80",
+   "released": "2026-12-09",
    "type": "game"
   },
   "5417020": {
@@ -93209,6 +94641,43 @@
    "released": null,
    "type": "game"
   },
+  "5478190": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Remote Play on TV",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5479000"
+   ],
+   "desc": "A nostalgic incremental game where you mine whole planets down to their core. Dig, upgrade and hire workers to uncover the secrets that lie beneath...",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ],
+   "name": "DeCube",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5478560": {
    "adult": false,
    "categories": [
@@ -93533,6 +95002,37 @@
    "released": "2026-11-11",
    "skip": true,
    "type": "dlc"
+  },
+  "5480090": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5553460"
+   ],
+   "desc": "Recruit soldiers, tanks, planes, helicopters and special forces: 70+ units in an auto-battling WW2 army that fights on while you're away or in desktop Mini Mode. Build an island base and raid other players. Plus a daily fortress siege, a World Boss, 14 Bosses, the Cyber War Tower and 20v20 battles.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Idle War Legion: WW2",
+   "price": "",
+   "released": null,
+   "type": "game"
   },
   "5480120": {
    "adult": false,
@@ -95867,6 +97367,41 @@
    "name": "Prophunt Slop",
    "price": "£2.39",
    "released": "2026-11-24",
+   "type": "game"
+  },
+  "5495940": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5512950"
+   ],
+   "desc": "A fresh new adventure. Build your kennel. Find your perfect eight. Race across 16 different snow, ice and mountain trails in this cozy dog sled racing and management game. Breed and care for your dogs, upgrade your gear, and work your way from the Village Derby to the Great Northern Tour.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Racing",
+    "Sports"
+   ],
+   "name": "White Line North: Dog Sled Racing",
+   "price": "£6.83",
+   "released": "2026-12-09",
    "type": "game"
   },
   "5496150": {
@@ -99219,6 +100754,40 @@
     "Free To Play"
    ],
    "name": "Clip Out: Backrooms",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5520870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5533940"
+   ],
+   "desc": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie"
+   ],
+   "name": "Carrot Planet",
    "price": "",
    "released": null,
    "type": "game"
@@ -103711,6 +105280,32 @@
    "released": "2026-12-03",
    "type": "game"
   },
+  "5557260": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Clean up dusty alien worlds alone or with up to 16 players in this relaxing space cleaning simulator! Vacuum endless dust, upgrade your equipment, automate your operations, and build your own space cleaning empire with friends.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Dustronauts",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5557300": {
    "adult": false,
    "categories": [
@@ -104111,6 +105706,48 @@
    "price": "",
    "released": null,
    "type": "game"
+  },
+  "5561150": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Full controller support",
+    "Steam Trading Cards",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Remote Play on TV",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Trailmakers: Heavy Metal is an expansion for those who love rusty, scrap cars with fuming and firing exhausts, dusty makeshift armor and spiky hair.",
+   "free": false,
+   "fullgame": "585420",
+   "fullgame_name": "Trailmakers",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Racing",
+    "Simulation"
+   ],
+   "name": "Trailmakers - Heavy Metal",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5562220": {
    "adult": false,
@@ -104777,6 +106414,36 @@
    "released": null,
    "skip": true,
    "type": "music"
+  },
+  "5570670": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5667620"
+   ],
+   "desc": "Awaken among the ruins of the Order of the Sun in a fantasy RPG with automatic combat and idle farming. Explore a hex-based world, develop your Exorcist and earn the trust of settlements to uncover the past. Begin again with your memories and the enduring power of the Phoenix Mark.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "RPG"
+   ],
+   "name": "SUNSWORN",
+   "price": "£5.84",
+   "released": "2026-12-09",
+   "type": "game"
   },
   "5570980": {
    "adult": false,
@@ -105913,6 +107580,33 @@
    "released": null,
    "type": "game"
   },
+  "5581540": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [
+    "5583530"
+   ],
+   "desc": "A cozy pixel-art life sim. Start in a tiny studio, make friends with twelve townsfolk, adopt a dog, climb eight careers, collect cards for a full card game inside the game, and decide what to do with your money at the bank. Your life, your way.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "Pixel Life",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5581670": {
    "adult": false,
    "categories": [
@@ -106051,6 +107745,32 @@
    "name": "HEIRS OF VARNA 灰冠の継承者",
    "price": "£3.59",
    "released": "2026-12-08",
+   "type": "game"
+  },
+  "5582900": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "One More Potato is a cozy organizing simulator where you sort over 3,500 potatoes into their correct places across a countryside farm. Pick up potatoes, complete collections, unlock helpful upgrades, and turn a messy farm into a perfectly organized potato paradise, solo or with friends.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "One More Potato",
+   "price": "£5.12",
+   "released": "2026-12-09",
    "type": "game"
   },
   "5583500": {
@@ -106330,6 +108050,34 @@
    "price": "£2.51",
    "released": "2026-12-08",
    "type": "game"
+  },
+  "5586410": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Run a 1920s film studio as silent pictures give way to talkies. Cast 15 new actors, compete with three new rival studios and discover 18 new movies in Silence is Golden, a free expansion for The Marquee.",
+   "free": true,
+   "fullgame": "552740",
+   "fullgame_name": "The Marquee: Lights. Camera. Legacy.",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "The Marquee: Silence is Golden",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
   },
   "5586550": {
    "adult": false,
@@ -106886,6 +108634,35 @@
    "price": "",
    "released": null,
    "type": "demo"
+  },
+  "5593450": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A co-op multiplayer party game about tier lists. Only one person needs to buy it. Everyone else joins free from a phone or PC browser (up to 111 players). Hang out with friends, let your stream viewers jump in, or take on someone else's tier list. Watch your tier list grow and grow.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "DAN DAN THE TIER LIST TOGETHER!",
+   "price": "",
+   "released": null,
+   "type": "game"
   },
   "5594130": {
    "adult": false,
@@ -107862,6 +109639,32 @@
    "released": "2026-12-08",
    "type": "game"
   },
+  "5607720": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Escape from a stressful test set in a creepy blue hospital filled with horrors from your conscious.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Lobotomy Man",
+   "price": "",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5608280": {
    "adult": false,
    "categories": [
@@ -108686,6 +110489,34 @@
    "released": "2026-12-08",
    "type": "game"
   },
+  "5638920": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Hunt. Eat. Evolve. Survive relentless waves in a 2D action roguelike where your creature visibly transforms as you grow stronger. Discover extraordinary Evolution Fusions and millions of possible combinations across five dangerous worlds.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Evolicious",
+   "price": "£11.29",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "5641790": {
    "adult": false,
    "categories": [
@@ -108955,6 +110786,39 @@
    "released": null,
    "type": "game"
   },
+  "5677720": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Narrated Game Menus",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Follow Elias Rowan from a neighborhood court in Naples to his final season. Before the Blades is a graphic novel available as DLC for Hoop Dynasty: Rise of a Legend. Includes all 23 language editions, each as a 194-page PDF.",
+   "free": false,
+   "fullgame": "4968700",
+   "fullgame_name": "Hoop Dynasty: Rise of a Legend",
+   "genres": [
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "Hoop Dynasty: Rise of a Legend – Before the Blades",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "5679030": {
    "adult": false,
    "categories": [
@@ -109215,6 +111079,49 @@
    "price": "",
    "released": null,
    "type": "demo"
+  },
+  "5803660": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Downloadable Content",
+    "Tracked Controller Support",
+    "Captions available",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Surround Sound",
+    "Touch Only Option",
+    "Partial Controller Support",
+    "Includes level editor"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "The F-104 is an iconic American supersonic interceptor developed during the Cold War. Over 2500 units served with 15 air force operators since 1954 until 2004. The F-104 was designed around one primary objective: achieving exceptional speed and altitude performance. It held several world records including maximum speed and altitude.",
+   "free": false,
+   "fullgame": "223750",
+   "fullgame_name": "DCS World Steam Edition",
+   "genres": [
+    "Simulation",
+    "Free To Play"
+   ],
+   "name": "DCS: F-104 by Aerges",
+   "price": "£41.99",
+   "released": "2026-12-09",
+   "skip": true,
+   "type": "dlc"
   },
   "582010": {
    "checked": "2026-11-07",
@@ -109873,6 +111780,36 @@
    "released": "2018-04-04",
    "type": "game"
   },
+  "770470": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Save Anytime",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A roguelike modern day life simulator. How far can you get in life? Can you handle being an elected ruler of your country? How about small business? Make friends with the locals and play games with them. Possibilities are endless!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "Modern Life",
+   "price": "£3.77",
+   "released": "2026-12-09",
+   "type": "game"
+  },
   "787350": {
    "adult": false,
    "categories": [
@@ -110059,6 +111996,48 @@
    "name": "EVE Online",
    "price": "",
    "released": "2010-12-15",
+   "type": "game"
+  },
+  "857650": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-09",
+   "coming_soon": false,
+   "demo_ids": [
+    "5691530"
+   ],
+   "desc": "Conquer castles with poker in this medieval roguelike deckbuilder. Your deck is your army: soldiers gain experience, get wounded and fall. Play poker hands against walls and garrisons, collect war banners, march through three regions and storm the Royal City.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Trebuchet Hold’em",
+   "price": "£6.55",
+   "released": "2026-12-09",
    "type": "game"
   },
   "86458": {
@@ -110566,7 +112545,7 @@
    ],
    [
     "2026-12-09",
-    8713
+    15641
    ]
   ],
   "1211600": [
@@ -110701,6 +112680,12 @@
     232
    ]
   ],
+  "1778900": [
+   [
+    "2026-12-09",
+    1
+   ]
+  ],
   "1799840": [
    [
     "2026-12-06",
@@ -110770,7 +112755,7 @@
    ],
    [
     "2026-12-09",
-    25
+    22
    ]
   ],
   "1813640": [
@@ -110967,6 +112952,12 @@
     0
    ]
   ],
+  "2259190": [
+   [
+    "2026-12-09",
+    0
+   ]
+  ],
   "2269500": [
    [
     "2026-11-23",
@@ -110992,7 +112983,7 @@
    ],
    [
     "2026-12-09",
-    18204
+    26515
    ]
   ],
   "2292800": [
@@ -111162,7 +113153,7 @@
    ],
    [
     "2026-12-09",
-    1
+    7
    ]
   ],
   "2471390": [
@@ -111655,6 +113646,12 @@
     0
    ]
   ],
+  "3001720": [
+   [
+    "2026-12-09",
+    3
+   ]
+  ],
   "3005700": [
    [
     "2026-11-10",
@@ -111880,7 +113877,7 @@
    ],
    [
     "2026-12-09",
-    37
+    50
    ]
   ],
   "3075360": [
@@ -111954,7 +113951,7 @@
    ],
    [
     "2026-12-09",
-    9
+    4
    ]
   ],
   "3148090": [
@@ -111971,6 +113968,12 @@
    [
     "2026-11-12",
     0
+   ]
+  ],
+  "3162310": [
+   [
+    "2026-12-09",
+    1
    ]
   ],
   "3164010": [
@@ -112087,6 +114090,12 @@
    [
     "2026-11-18",
     0
+   ]
+  ],
+  "3251040": [
+   [
+    "2026-12-09",
+    1
    ]
   ],
   "3259100": [
@@ -112213,6 +114222,12 @@
    [
     "2026-11-22",
     0
+   ]
+  ],
+  "3367110": [
+   [
+    "2026-12-09",
+    2
    ]
   ],
   "3376710": [
@@ -112930,7 +114945,7 @@
    ],
    [
     "2026-12-09",
-    1
+    0
    ]
   ],
   "3784840": [
@@ -112948,6 +114963,12 @@
   "3803120": [
    [
     "2026-11-27",
+    0
+   ]
+  ],
+  "3806530": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -113089,6 +115110,12 @@
    [
     "2026-12-09",
     20
+   ]
+  ],
+  "3880790": [
+   [
+    "2026-12-09",
+    1
    ]
   ],
   "3885850": [
@@ -113426,7 +115453,7 @@
    ],
    [
     "2026-12-09",
-    73
+    52
    ]
   ],
   "4010820": [
@@ -113812,7 +115839,7 @@
    ],
    [
     "2026-12-09",
-    31622
+    9330
    ]
   ],
   "4118000": [
@@ -113916,7 +115943,7 @@
    ],
    [
     "2026-12-09",
-    8
+    10
    ]
   ],
   "4135380": [
@@ -114045,6 +116072,12 @@
    [
     "2026-11-12",
     2
+   ]
+  ],
+  "4173700": [
+   [
+    "2026-12-09",
+    0
    ]
   ],
   "4175050": [
@@ -114306,7 +116339,7 @@
    ],
    [
     "2026-12-09",
-    135173
+    294867
    ]
   ],
   "4268090": [
@@ -114542,7 +116575,7 @@
    ],
    [
     "2026-12-09",
-    54
+    122
    ]
   ],
   "4308270": [
@@ -114699,6 +116732,12 @@
     9
    ]
   ],
+  "4334290": [
+   [
+    "2026-12-09",
+    0
+   ]
+  ],
   "4334960": [
    [
     "2026-12-05",
@@ -114822,7 +116861,7 @@
    ],
    [
     "2026-12-09",
-    28753
+    11034
    ]
   ],
   "4350100": [
@@ -115245,6 +117284,12 @@
     0
    ]
   ],
+  "4422580": [
+   [
+    "2026-12-09",
+    1
+   ]
+  ],
   "4424420": [
    [
     "2026-11-09",
@@ -115324,7 +117369,7 @@
    ],
    [
     "2026-12-09",
-    474
+    538
    ]
   ],
   "4426410": [
@@ -115357,6 +117402,12 @@
    [
     "2026-11-11",
     0
+   ]
+  ],
+  "4434550": [
+   [
+    "2026-12-09",
+    4
    ]
   ],
   "4435490": [
@@ -115409,6 +117460,12 @@
    [
     "2026-11-13",
     12
+   ]
+  ],
+  "4436130": [
+   [
+    "2026-12-09",
+    0
    ]
   ],
   "4437290": [
@@ -115837,6 +117894,12 @@
     3
    ]
   ],
+  "4514280": [
+   [
+    "2026-12-09",
+    2
+   ]
+  ],
   "4514390": [
    [
     "2026-11-28",
@@ -115864,7 +117927,7 @@
    ],
    [
     "2026-12-09",
-    255
+    319
    ]
   ],
   "4518950": [
@@ -115932,7 +117995,7 @@
    ],
    [
     "2026-12-09",
-    3
+    5
    ]
   ],
   "4525890": [
@@ -116024,7 +118087,7 @@
    ],
    [
     "2026-12-09",
-    26379
+    35650
    ]
   ],
   "4530570": [
@@ -116509,6 +118572,12 @@
     0
    ]
   ],
+  "4592590": [
+   [
+    "2026-12-09",
+    24
+   ]
+  ],
   "4593380": [
    [
     "2026-11-16",
@@ -116562,6 +118631,12 @@
   "4599180": [
    [
     "2026-12-07",
+    0
+   ]
+  ],
+  "4599200": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -116749,6 +118824,12 @@
     9
    ]
   ],
+  "4613880": [
+   [
+    "2026-12-09",
+    9
+   ]
+  ],
   "4615390": [
    [
     "2026-11-16",
@@ -116796,7 +118877,7 @@
    ],
    [
     "2026-12-09",
-    2
+    5
    ]
   ],
   "4620120": [
@@ -116954,7 +119035,7 @@
    ],
    [
     "2026-12-09",
-    63
+    68
    ]
   ],
   "4636160": [
@@ -117014,7 +119095,7 @@
    ],
    [
     "2026-12-09",
-    20
+    36
    ]
   ],
   "4643110": [
@@ -117278,7 +119359,7 @@
    ],
    [
     "2026-12-09",
-    1
+    3
    ]
   ],
   "4666520": [
@@ -118064,7 +120145,7 @@
    ],
    [
     "2026-12-09",
-    556
+    0
    ]
   ],
   "4737320": [
@@ -118538,7 +120619,7 @@
    ],
    [
     "2026-12-09",
-    0
+    3
    ]
   ],
   "4788140": [
@@ -118638,7 +120719,7 @@
    ],
    [
     "2026-12-09",
-    17
+    15
    ]
   ],
   "4792690": [
@@ -118926,6 +121007,12 @@
   "4825260": [
    [
     "2026-11-11",
+    0
+   ]
+  ],
+  "4825810": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -119516,7 +121603,7 @@
    ],
    [
     "2026-12-09",
-    60
+    73
    ]
   ],
   "4895870": [
@@ -119874,7 +121961,7 @@
    ],
    [
     "2026-12-09",
-    31
+    64
    ]
   ],
   "4927770": [
@@ -119935,6 +122022,12 @@
    [
     "2026-11-13",
     14
+   ]
+  ],
+  "4933650": [
+   [
+    "2026-12-09",
+    0
    ]
   ],
   "4934180": [
@@ -120760,7 +122853,7 @@
    ],
    [
     "2026-12-09",
-    72
+    15
    ]
   ],
   "4992410": [
@@ -121311,6 +123404,12 @@
     0
    ]
   ],
+  "5032360": [
+   [
+    "2026-12-09",
+    2
+   ]
+  ],
   "5032890": [
    [
     "2026-11-20",
@@ -121390,7 +123489,7 @@
    ],
    [
     "2026-12-09",
-    92
+    216
    ]
   ],
   "5041580": [
@@ -121583,6 +123682,12 @@
     6
    ]
   ],
+  "5056230": [
+   [
+    "2026-12-09",
+    25
+   ]
+  ],
   "5056320": [
    [
     "2026-11-10",
@@ -121697,6 +123802,12 @@
     0
    ]
   ],
+  "5062650": [
+   [
+    "2026-12-09",
+    1
+   ]
+  ],
   "5062970": [
    [
     "2026-11-25",
@@ -121754,6 +123865,12 @@
    ],
    [
     "2026-11-26",
+    0
+   ]
+  ],
+  "5070770": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -122160,7 +124277,7 @@
    ],
    [
     "2026-12-09",
-    35
+    47
    ]
   ],
   "5105340": [
@@ -122214,7 +124331,7 @@
    ],
    [
     "2026-12-09",
-    12
+    10
    ]
   ],
   "5109550": [
@@ -122327,6 +124444,12 @@
    [
     "2026-11-19",
     0
+   ]
+  ],
+  "5116720": [
+   [
+    "2026-12-09",
+    1
    ]
   ],
   "5116830": [
@@ -122601,6 +124724,12 @@
    [
     "2026-11-26",
     0
+   ]
+  ],
+  "5136810": [
+   [
+    "2026-12-09",
+    19
    ]
   ],
   "5137230": [
@@ -122998,7 +125127,7 @@
    ],
    [
     "2026-12-09",
-    22
+    23
    ]
   ],
   "5164670": [
@@ -123120,7 +125249,7 @@
    ],
    [
     "2026-12-09",
-    11
+    9
    ]
   ],
   "5167670": [
@@ -123460,6 +125589,12 @@
   "5176420": [
    [
     "2026-11-17",
+    1
+   ]
+  ],
+  "5176610": [
+   [
+    "2026-12-09",
     1
    ]
   ],
@@ -123876,7 +126011,7 @@
    ],
    [
     "2026-12-09",
-    1
+    0
    ]
   ],
   "5197010": [
@@ -124020,7 +126155,7 @@
    ],
    [
     "2026-12-09",
-    64
+    36
    ]
   ],
   "5201500": [
@@ -124118,7 +126253,7 @@
    ],
    [
     "2026-12-09",
-    30
+    13
    ]
   ],
   "5207450": [
@@ -124154,7 +126289,7 @@
    ],
    [
     "2026-12-09",
-    5
+    3
    ]
   ],
   "5207770": [
@@ -124508,6 +126643,12 @@
   "5221550": [
    [
     "2026-11-20",
+    0
+   ]
+  ],
+  "5222820": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -125429,6 +127570,12 @@
     12
    ]
   ],
+  "5281410": [
+   [
+    "2026-12-09",
+    1
+   ]
+  ],
   "5281600": [
    [
     "2026-11-20",
@@ -125760,7 +127907,7 @@
    ],
    [
     "2026-12-09",
-    3
+    2
    ]
   ],
   "5296870": [
@@ -126367,6 +128514,12 @@
     0
    ]
   ],
+  "5327900": [
+   [
+    "2026-12-09",
+    5
+   ]
+  ],
   "5328020": [
    [
     "2026-11-17",
@@ -126576,7 +128729,7 @@
    ],
    [
     "2026-12-09",
-    98
+    146
    ]
   ],
   "5335510": [
@@ -126932,7 +129085,7 @@
    ],
    [
     "2026-12-09",
-    41
+    48
    ]
   ],
   "5344130": [
@@ -127196,7 +129349,7 @@
    ],
    [
     "2026-12-09",
-    12
+    16
    ]
   ],
   "5355990": [
@@ -127296,7 +129449,7 @@
    ],
    [
     "2026-12-09",
-    15
+    19
    ]
   ],
   "5358420": [
@@ -127395,6 +129548,12 @@
     0
    ]
   ],
+  "5363020": [
+   [
+    "2026-12-09",
+    4
+   ]
+  ],
   "5363310": [
    [
     "2026-12-08",
@@ -127450,7 +129609,7 @@
    ],
    [
     "2026-12-09",
-    14
+    29
    ]
   ],
   "5364560": [
@@ -127920,7 +130079,7 @@
    ],
    [
     "2026-12-09",
-    9
+    48
    ]
   ],
   "5381380": [
@@ -128159,6 +130318,12 @@
     0
    ]
   ],
+  "5393780": [
+   [
+    "2026-12-09",
+    0
+   ]
+  ],
   "5393800": [
    [
     "2026-11-14",
@@ -128201,6 +130366,12 @@
     2
    ]
   ],
+  "5395490": [
+   [
+    "2026-12-09",
+    24
+   ]
+  ],
   "5395660": [
    [
     "2026-11-12",
@@ -128230,6 +130401,12 @@
   "5395890": [
    [
     "2026-12-02",
+    0
+   ]
+  ],
+  "5396000": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -128733,6 +130910,12 @@
     0
    ]
   ],
+  "5416700": [
+   [
+    "2026-12-09",
+    0
+   ]
+  ],
   "5417020": [
    [
     "2026-11-18",
@@ -129064,7 +131247,7 @@
    ],
    [
     "2026-12-09",
-    244
+    333
    ]
   ],
   "5426290": [
@@ -129710,7 +131893,7 @@
    ],
    [
     "2026-12-09",
-    58
+    142
    ]
   ],
   "5459210": [
@@ -130315,6 +132498,12 @@
     0
    ]
   ],
+  "5479000": [
+   [
+    "2026-12-09",
+    16
+   ]
+  ],
   "5479330": [
    [
     "2026-12-04",
@@ -130691,6 +132880,12 @@
     0
    ]
   ],
+  "5495940": [
+   [
+    "2026-12-09",
+    0
+   ]
+  ],
   "5496150": [
    [
     "2026-11-19",
@@ -130788,7 +132983,7 @@
    ],
    [
     "2026-12-09",
-    14
+    30
    ]
   ],
   "5499640": [
@@ -131122,7 +133317,7 @@
    ],
    [
     "2026-12-09",
-    6
+    3
    ]
   ],
   "5511850": [
@@ -131621,6 +133816,12 @@
     0
    ]
   ],
+  "5533940": [
+   [
+    "2026-12-09",
+    78
+   ]
+  ],
   "5533980": [
    [
     "2026-12-05",
@@ -132023,6 +134224,12 @@
     0
    ]
   ],
+  "5553460": [
+   [
+    "2026-12-09",
+    36
+   ]
+  ],
   "5553910": [
    [
     "2026-12-05",
@@ -132261,6 +134468,12 @@
     55
    ]
   ],
+  "5570670": [
+   [
+    "2026-12-09",
+    2
+   ]
+  ],
   "5570980": [
    [
     "2026-12-07",
@@ -132317,6 +134530,12 @@
    [
     "2026-11-27",
     0
+   ]
+  ],
+  "5573760": [
+   [
+    "2026-12-09",
+    1
    ]
   ],
   "5573960": [
@@ -132519,6 +134738,18 @@
     0
    ]
   ],
+  "5582900": [
+   [
+    "2026-12-09",
+    0
+   ]
+  ],
+  "5583530": [
+   [
+    "2026-12-09",
+    2
+   ]
+  ],
   "5584120": [
    [
     "2026-11-25",
@@ -132662,7 +134893,7 @@
    ],
    [
     "2026-12-09",
-    3961
+    3214
    ]
   ],
   "5594590": [
@@ -132684,7 +134915,7 @@
   "5596180": [
    [
     "2026-12-09",
-    2176
+    363
    ]
   ],
   "5596210": [
@@ -132816,7 +135047,7 @@
   "5606670": [
    [
     "2026-12-09",
-    92
+    61
    ]
   ],
   "5607090": [
@@ -132833,6 +135064,12 @@
    [
     "2026-12-09",
     0
+   ]
+  ],
+  "5607720": [
+   [
+    "2026-12-09",
+    5
    ]
   ],
   "5608340": [
@@ -132958,7 +135195,7 @@
    ],
    [
     "2026-12-09",
-    240
+    255
    ]
   ],
   "5626190": [
@@ -132976,6 +135213,12 @@
   "5638200": [
    [
     "2026-12-08",
+    0
+   ]
+  ],
+  "5638920": [
+   [
+    "2026-12-09",
     0
    ]
   ],
@@ -133039,10 +135282,22 @@
     1
    ]
   ],
+  "770470": [
+   [
+    "2026-12-09",
+    1
+   ]
+  ],
   "787350": [
    [
     "2026-11-26",
     0
+   ]
+  ],
+  "857650": [
+   [
+    "2026-12-09",
+    5
    ]
   ],
   "999570": [
@@ -133540,7 +135795,7 @@
    ],
    [
     "2026-12-09",
-    99
+    100
    ]
   ],
   "1579420": [
@@ -134352,7 +136607,7 @@
    ],
    [
     "2026-12-09",
-    56
+    57
    ]
   ],
   "2050420": [
@@ -135222,7 +137477,7 @@
    ],
    [
     "2026-12-09",
-    52
+    55
    ]
   ],
   "2340970": [
@@ -135396,7 +137651,7 @@
    ],
    [
     "2026-12-09",
-    93
+    92
    ]
   ],
   "2439280": [
@@ -136196,7 +138451,7 @@
    ],
    [
     "2026-12-09",
-    72
+    71
    ]
   ],
   "2855590": [
@@ -136640,7 +138895,7 @@
    ],
    [
     "2026-12-09",
-    51
+    52
    ]
   ],
   "3078150": [
@@ -136728,7 +138983,7 @@
    ],
    [
     "2026-12-09",
-    98
+    99
    ]
   ],
   "3161310": [
@@ -136787,6 +139042,12 @@
    [
     "2026-12-01",
     34
+   ]
+  ],
+  "3230430": [
+   [
+    "2026-12-09",
+    97
    ]
   ],
   "3230960": [
@@ -136960,7 +139221,7 @@
    ],
    [
     "2026-12-09",
-    71
+    72
    ]
   ],
   "3283240": [
@@ -137250,7 +139511,7 @@
    ],
    [
     "2026-12-09",
-    53
+    54
    ]
   ],
   "3558670": [
@@ -137380,7 +139641,7 @@
    ],
    [
     "2026-12-09",
-    55
+    56
    ]
   ],
   "3669200": [
@@ -138322,7 +140583,7 @@
    ],
    [
     "2026-12-09",
-    97
+    98
    ]
   ],
   "4354570": [
@@ -138554,7 +140815,7 @@
    ],
    [
     "2026-12-09",
-    92
+    93
    ]
   ],
   "4743930": [
@@ -138728,7 +140989,7 @@
    ],
    [
     "2026-12-09",
-    58
+    51
    ]
   ],
   "4824610": [
@@ -138932,7 +141193,7 @@
    ],
    [
     "2026-12-09",
-    54
+    53
    ]
   ]
  }
