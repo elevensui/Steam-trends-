@@ -12021,6 +12021,32 @@
    "released": null,
    "type": "game"
   },
+  "2613480": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Full controller support",
+    "In-App Purchases",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "HANGOUT is the customizable virtual clubhouse where you and your crew stream games, host synced watch parties, import custom 3D avatars, and build anything from a 90s gaming basement to a live DJ stage. Your space. Your crew. Can you hang?",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "HANGOUT",
+   "price": "",
+   "released": "2026-12-16",
+   "type": "game"
+  },
   "261550": {
    "checked": "2026-11-07",
    "desc": "A strategy/action RPG. Create a character, engage in diplomacy, craft, trade and conquer new lands in a vast medieval sandbox. Raise armies to lead into battle and command and fight alongside your troops in massive real-time battles using a deep but intuitive skill-based combat system.",
@@ -14072,6 +14098,36 @@
    "released": "2026-11-09",
    "type": "game"
   },
+  "2825570": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Tracked Controller Support",
+    "VR Only",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "4418650"
+   ],
+   "desc": "TinkerTale: Diorama Maker is an easy to use sandbox toy that lets you build any world in VR. Choose from thousands of objects and create your own world.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "TinkerTale: Diorama Maker",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "2826790": {
    "adult": false,
    "categories": [
@@ -15265,6 +15321,39 @@
    "name": "The Legend of Celia",
    "price": "£12.39",
    "released": "2026-11-20",
+   "type": "game"
+  },
+  "2903610": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "MMO",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Cross-Platform Multiplayer",
+    "In-App Purchases",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "In Lightus, you are a traveler with no &quot;past,&quot; embarking on an adventure across a vast world. Collect various magical creatures, challenge powerful enemies, and collaborate with other players to craft, cook, farm, rebuild the world, and create your own home to enjoy your dream life.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Massively Multiplayer",
+    "RPG",
+    "Simulation"
+   ],
+   "name": "BloxFun",
+   "price": "",
+   "released": "2026-12-16",
    "type": "game"
   },
   "2909400": {
@@ -18987,6 +19076,32 @@
    "name": "Umamusume: Pretty Derby",
    "price": "",
    "released": "2025-06-24",
+   "type": "game"
+  },
+  "3230210": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "In Tasty Business, turn small restaurants into a culinary empire. Manage your businesses, source fresh ingredients, and attract customers as you expand your empire. Challenges, flavors, and new connections await. Are you ready to become the culinary mogul?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "Tasty Business",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "3230430": {
@@ -24447,6 +24562,37 @@
    "price": "£49.99",
    "released": null,
    "type": "game"
+  },
+  "3686220": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Game demo",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Gamepad Recommended",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A thrilling 3D action RPG set in a world of Japanese folklore, where the Oni Princess “Chiho Itsutsuno” takes center stage! you delve deep into the Nabari-no-Miya to defeat its master and stop a looming catastrophe known as Kamimadoi.",
+   "free": true,
+   "fullgame": "3505260",
+   "fullgame_name": "ONI-WARDEN",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "ONI-WARDEN Demo",
+   "price": "",
+   "released": null,
+   "type": "demo"
   },
   "3687090": {
    "adult": false,
@@ -30498,6 +30644,40 @@
    "released": "2026-11-29",
    "type": "game"
   },
+  "4075210": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "5283930"
+   ],
+   "desc": "Build the ultimate die-cast car model shop! Find, buy, and sell rare miniatures, customize and expand your store, create racing tracks, and grow a small local shop into a world-famous destination for collectors.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Collectible Cars Shop Simulator",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4076370": {
    "adult": false,
    "categories": [
@@ -31647,8 +31827,8 @@
     "Single-player",
     "Family Sharing"
    ],
-   "checked": "2026-11-27",
-   "coming_soon": true,
+   "checked": "2026-12-17",
+   "coming_soon": false,
    "demo_ids": [],
    "desc": "A visual novel/game about Michael &quot;Lucky Flash&quot; Foster — a university student and part-time courier whose daily deliveries turn into memorable adventures.",
    "free": false,
@@ -31658,8 +31838,8 @@
     "Casual"
    ],
    "name": "Lucky Flash",
-   "price": "",
-   "released": null,
+   "price": "£8.99",
+   "released": "2026-12-16",
    "type": "game"
   },
   "4127730": {
@@ -34309,6 +34489,35 @@
     "Early Access"
    ],
    "name": "Nanjing Massacre: John Rabe's Diary",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "4234730": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "4952040"
+   ],
+   "desc": "Turn-by-turn hop ‘n’ reveal puzzle. Move only when you do, dodge candy hazards, clear chocolate tiles, rescue candy girls, and enjoy flirty conversations.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "Chuppy Saves the Day",
    "price": "",
    "released": null,
    "type": "game"
@@ -38499,6 +38708,42 @@
    "released": null,
    "type": "game"
   },
+  "4403090": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Your unicorns are waiting for you! Pamper your magical friends, create your own unicorn paradise and explore dreamy landscapes. Saddle up for exciting tournaments, fun contests with friends and enchanting adventures!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Simulation",
+    "Sports"
+   ],
+   "name": "My Unicorn Ranch",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4408320": {
    "adult": false,
    "categories": [
@@ -39380,6 +39625,36 @@
    "name": "Tilelings!",
    "price": "£3.56",
    "released": "2026-12-10",
+   "type": "game"
+  },
+  "4433460": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "4515230"
+   ],
+   "desc": "Is This The Way is a chaotic 1–4 player online co-op survival game. Escape adaptive robot enemies, conquer physics-based parkour, and respawn to try again as teamwork turns into hilarious sabotage in unpredictable, fast-paced matches.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Is This the Way",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4433840": {
@@ -49446,6 +49721,30 @@
    "skip": true,
    "type": "dlc"
   },
+  "4714950": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Set course for Shropshire as All Aboard Studios further expand West Midlands territory in Train Sim World! As a Transport for Wales driver, sprint out of the busy hub of Birmingham and across the hillside towns to historic Shrewsbury!",
+   "free": false,
+   "fullgame": "4678800",
+   "fullgame_name": "Train Sim World® 7 ",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Train Sim World® 7: Birmingham - Shrewsbury Route Add-On",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "4715000": {
    "adult": false,
    "categories": [
@@ -50003,22 +50302,18 @@
     "Multi-player",
     "Co-op",
     "Online Co-op",
-    "Full controller support",
     "Adjustable Text Size",
     "Camera Comfort",
     "Color Alternatives",
     "#category_contrast_controls",
     "Custom Volume Controls",
     "Adjustable Difficulty",
-    "DualShock Controller Support",
-    "DualShock Controller Support",
-    "DualSense Controller Support",
-    "DualSense Controller Support",
     "Stereo Sound",
     "Subtitle Options",
+    "Partial Controller Support",
     "Family Sharing"
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-17",
    "coming_soon": true,
    "demo_ids": [
     "5070000"
@@ -54712,6 +55007,39 @@
    "released": "2026-12-08",
    "type": "game"
   },
+  "4843470": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "LAN PvP",
+    "Steam Achievements",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "You’re 12. It’s 2006. You’ve got the family laptop and one dream: make a hit on Studz. Plan every month, build games, chase the algorithm and survive copycats for 20 years. Most games flop. Try anyway. Then do it again with up to 7 friends online.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Most Games Flop",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4844190": {
    "adult": false,
    "categories": [
@@ -58653,6 +58981,36 @@
    "name": "Path of Damned",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "4916510": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Card Master is a turn-based deckbuilder built around playing cards. Build poker hands, manage your deck, and cross three nightmare layers. Combine 14 characters with 8 Soul Arts for 112 theoretical builds, then survive randomized battles, events, and escalating Cycles before facing Fate.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Card Master",
+   "price": "£3.23",
+   "released": "2026-12-16",
    "type": "game"
   },
   "4917140": {
@@ -67657,6 +68015,39 @@
    "skip": true,
    "type": "dlc"
   },
+  "5037540": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "MMO",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Cross-Platform Multiplayer",
+    "Downloadable Content",
+    "In-App Purchases",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "The Deluxe Edition backs OpenFront's development directly. Get 30 days early access to the new Map Editor and Scenario Editor, an animated gold player card, the &quot;Bankrolling the Front&quot; title, exclusive territory patterns, a unique Discord rank and XP and Caps boosters.",
+   "free": false,
+   "fullgame": "3560670",
+   "fullgame_name": "OpenFront",
+   "genres": [
+    "Indie",
+    "Massively Multiplayer",
+    "Free To Play"
+   ],
+   "name": "OpenFront - Deluxe Edition",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "5038400": {
    "adult": false,
    "categories": [
@@ -67737,6 +68128,35 @@
     "Simulation"
    ],
    "name": "HoloCozy",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5041590": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "5143740"
+   ],
+   "desc": "A bunny-hop and surf FPS through a 12-floor afterlife dungeon full of monster-girls. Shoot them down, then set each defeated guardian free in explicit, animated 18+ scenes. Five heroines, 105 cards, a gallery and three endings. Adults only.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Portal Deep",
    "price": "",
    "released": null,
    "type": "game"
@@ -74575,6 +74995,55 @@
    "released": "2026-12-16",
    "type": "game"
   },
+  "5128700": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Captions available",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Keyboard Only Option",
+    "Narrated Game Menus",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Steam Input API Support",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "HDR available",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "5278670"
+   ],
+   "desc": "A cozy Christmas game about shoveling snow. It snowed all night, and the snow is not going anywhere on its own. Clear the yard before Christmas, feed the furnace, hang the lights, and take your time.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "JUST SHOVEL IT!",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5129200": {
    "adult": false,
    "categories": [
@@ -74660,6 +75129,40 @@
    "name": "Living with a Runaway Girl ~A Lovey-Dovey Life with Lowkey Gamer High School Girl~",
    "price": "£14.20",
    "released": "2026-12-10",
+   "type": "game"
+  },
+  "5129770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Gamepad Recommended",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "The &quot;bad game&quot; classic is back! Mysteries to unravel! The second installment in the “Retro Game Selection” series is here. Includes four classic titles ranging from major Sunsoft hits to hidden gems. New save and rewind features! Find rare never-before-seen game materials in Gallery Mode!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "name": "SUNSOFT is Back! Retro Game Selection 2",
+   "price": "£14.39",
+   "released": "2026-12-16",
    "type": "game"
   },
   "5130120": {
@@ -78501,6 +79004,38 @@
    "name": "Geo Bobs",
    "price": "£4.19",
    "released": "2026-11-09",
+   "type": "game"
+  },
+  "5184500": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "VR Supported",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Gamepad Recommended",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "HDR available",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "No cockpit switches, no procedures to memorize. Get used to bank, pitch and power and fly with a gamepad. A physics-based flight game over full-scale Japanese landscapes, with weather computed in real time. Finish basic training, then fly scrambles and ops training. All missions playable in VR.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Simulation"
+   ],
+   "name": "F-2 MISSIONS: CASE ONE",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5185230": {
@@ -86035,6 +86570,32 @@
    "name": "Ignite: The Ritual",
    "price": "£4.13",
    "released": "2026-11-29",
+   "type": "game"
+  },
+  "5300110": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "5374850"
+   ],
+   "desc": "Sort The Mart is a cozy organizing simulator where you sort hundreds of toys, food, cars, plushies, sports items, and more onto the correct shelves. Enjoy the satisfying process of turning a messy mart into a perfectly organized store, one shelf at a time, at your own pace.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Sort The Mart",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5300300": {
@@ -107704,6 +108265,48 @@
    "released": "2026-11-25",
    "type": "game"
   },
+  "5482300": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Shared/Split Screen PvP",
+    "Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Gamepad Recommended",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Pilot a small ship through a neon arena, dodging enemy fleets and eight bosses while meeting delivery quotas for megacorp Emerald Acme. Play solo, in local co-op, or in head-to-head rivalry, with four built-in minigames and a radio station that plays the soundtrack.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Emerald Space Courier",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5482330": {
    "adult": false,
    "categories": [
@@ -111932,6 +112535,41 @@
    "price": "",
    "released": null,
    "type": "demo"
+  },
+  "5507780": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualSense Controller Support",
+    "Subtitle Options",
+    "Partial Controller Support",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [
+    "5613790"
+   ],
+   "desc": "Clear mountains of junk, sell it, and upgrade your tools! Go from bare hands to a drill and a vacuum to collect faster, and team up with tiny robots to clean out the warehouse. Assemble your means of escape and break out of the warehouse!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "SCRAP RECLAIM スクラップ・リクレイム",
+   "price": "",
+   "released": null,
+   "type": "game"
   },
   "5507790": {
    "adult": false,
@@ -117745,6 +118383,25 @@
    "price": "",
    "released": null,
    "type": "game"
+  },
+  "5546390": {
+   "adult": false,
+   "categories": [
+    "Additional High-Quality Audio"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Tune into Emerald Space FM with the official soundtrack for Emerald Space Courier! 17 high-energy tracks combining nostalgic 8/16-bit sound chips, fast-paced drum &amp; bass, and procedural darksynth by ShortPelt. Includes 320kbps MP3, lossless FLAC, digital booklet, and 2 Full HD wallpapers.",
+   "free": false,
+   "fullgame": "5482300",
+   "fullgame_name": "Emerald Space Courier",
+   "genres": [],
+   "name": "Emerald Space Courier Soundtrack",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "music"
   },
   "5546640": {
    "adult": false,
@@ -125114,6 +125771,36 @@
    "released": "2026-12-09",
    "type": "game"
   },
+  "5607860": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "The &quot;HARDCORE TANO*C Collaboration Song Pack&quot;, the 3rd Song Pack for In Falsus, is here with 5 songs!",
+   "free": false,
+   "fullgame": "3971950",
+   "fullgame_name": "In Falsus",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "In Falsus - HARDCORE TANO*C Collaboration Song Pack",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "5608190": {
    "adult": false,
    "categories": [
@@ -126664,6 +127351,33 @@
     "Simulation"
    ],
    "name": "House of Wheels Idle",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5632630": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Call the play with your cards, then roll for it. Draw Play 7on7 is a single-player football card-and-dice game: build a hand, win the trenches, beat the coverage and survive a six-week season against a computer coach who hides its defense until the snap.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "Fourth and Dice",
    "price": "",
    "released": null,
    "type": "game"
@@ -128463,6 +129177,31 @@
    "released": null,
    "type": "demo"
   },
+  "5801330": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Game demo"
+   ],
+   "checked": "2026-12-17",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "",
+   "free": true,
+   "fullgame": "5795080",
+   "fullgame_name": "OCTOBLUFF",
+   "genres": [
+    "Indie",
+    "Strategy"
+   ],
+   "name": "OCTOBLUFF Demo",
+   "price": "",
+   "released": "2026-12-16",
+   "type": "demo"
+  },
   "5803660": {
    "adult": false,
    "categories": [
@@ -130140,10 +130879,6 @@
   ],
   "1811180": [
    [
-    "2026-12-03",
-    41
-   ],
-   [
     "2026-12-04",
     44
    ],
@@ -130194,6 +130929,10 @@
    [
     "2026-12-16",
     21
+   ],
+   [
+    "2026-12-17",
+    14
    ]
   ],
   "1813640": [
@@ -130410,6 +131149,10 @@
    [
     "2026-12-16",
     20686
+   ],
+   [
+    "2026-12-17",
+    15106
    ]
   ],
   "2292800": [
@@ -130455,10 +131198,6 @@
    ]
   ],
   "2443020": [
-   [
-    "2026-12-03",
-    5
-   ],
    [
     "2026-12-04",
     11
@@ -130510,6 +131249,10 @@
    [
     "2026-12-16",
     2
+   ],
+   [
+    "2026-12-17",
+    5
    ]
   ],
   "2471390": [
@@ -130574,16 +131317,6 @@
     10
    ]
   ],
-  "2570370": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "2585860": [
    [
     "2026-12-15",
@@ -130602,36 +131335,16 @@
     1
    ]
   ],
+  "2613480": [
+   [
+    "2026-12-17",
+    3
+   ]
+  ],
   "2663170": [
    [
     "2026-12-11",
     5
-   ]
-  ],
-  "2669070": [
-   [
-    "2026-11-11",
-    9
-   ],
-   [
-    "2026-11-12",
-    21
-   ],
-   [
-    "2026-11-13",
-    14
-   ],
-   [
-    "2026-11-14",
-    27
-   ],
-   [
-    "2026-11-15",
-    29
-   ],
-   [
-    "2026-11-16",
-    32
    ]
   ],
   "2682600": [
@@ -130656,12 +131369,6 @@
    [
     "2026-11-25",
     30
-   ]
-  ],
-  "2758910": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "2772330": [
@@ -130689,12 +131396,6 @@
    ],
    [
     "2026-11-27",
-    0
-   ]
-  ],
-  "2807260": [
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -130827,6 +131528,12 @@
   "2894950": [
    [
     "2026-11-21",
+    1
+   ]
+  ],
+  "2903610": [
+   [
+    "2026-12-17",
     1
    ]
   ],
@@ -130970,28 +131677,6 @@
    [
     "2026-11-23",
     33
-   ]
-  ],
-  "3015660": [
-   [
-    "2026-11-12",
-    6
-   ],
-   [
-    "2026-11-13",
-    7
-   ],
-   [
-    "2026-11-14",
-    7
-   ],
-   [
-    "2026-11-15",
-    15
-   ],
-   [
-    "2026-11-16",
-    10
    ]
   ],
   "3019020": [
@@ -131328,6 +132013,10 @@
    [
     "2026-12-16",
     6
+   ],
+   [
+    "2026-12-17",
+    2
    ]
   ],
   "3251040": [
@@ -131376,12 +132065,6 @@
    [
     "2026-12-16",
     9
-   ]
-  ],
-  "3305010": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "3308580": [
@@ -131592,16 +132275,6 @@
     11
    ]
   ],
-  "3412560": [
-   [
-    "2026-11-15",
-    2
-   ],
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
   "3419080": [
    [
     "2026-12-06",
@@ -131772,12 +132445,6 @@
    [
     "2026-11-27",
     0
-   ]
-  ],
-  "3574000": [
-   [
-    "2026-11-16",
-    66
    ]
   ],
   "3578080": [
@@ -131964,6 +132631,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    1
    ]
   ],
   "3757940": [
@@ -132242,12 +132913,6 @@
     4
    ]
   ],
-  "3925850": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "3926400": [
    [
     "2026-11-27",
@@ -132322,20 +132987,6 @@
     0
    ]
   ],
-  "3955580": [
-   [
-    "2026-11-14",
-    2
-   ],
-   [
-    "2026-11-15",
-    10
-   ],
-   [
-    "2026-11-16",
-    6
-   ]
-  ],
   "3955870": [
    [
     "2026-11-20",
@@ -132352,24 +133003,6 @@
    [
     "2026-11-28",
     0
-   ]
-  ],
-  "3969990": [
-   [
-    "2026-11-13",
-    0
-   ],
-   [
-    "2026-11-14",
-    1
-   ],
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    2
    ]
   ],
   "3971890": [
@@ -132520,11 +133153,19 @@
    [
     "2026-12-16",
     103
+   ],
+   [
+    "2026-12-17",
+    96
    ]
   ],
   "4017420": [
    [
     "2026-12-16",
+    0
+   ],
+   [
+    "2026-12-17",
     0
    ]
   ],
@@ -132764,6 +133405,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    1
    ]
   ],
   "4104790": [
@@ -132779,10 +133424,6 @@
    ]
   ],
   "4115450": [
-   [
-    "2026-12-03",
-    39887
-   ],
    [
     "2026-12-04",
     37875
@@ -132834,6 +133475,10 @@
    [
     "2026-12-16",
     9237
+   ],
+   [
+    "2026-12-17",
+    10397
    ]
   ],
   "4118150": [
@@ -132849,6 +133494,12 @@
    ],
    [
     "2026-11-29",
+    0
+   ]
+  ],
+  "4126410": [
+   [
+    "2026-12-17",
     0
    ]
   ],
@@ -132920,12 +133571,6 @@
     29
    ]
   ],
-  "4144630": [
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
   "4149030": [
    [
     "2026-12-04",
@@ -132956,6 +133601,10 @@
    [
     "2026-12-16",
     448
+   ],
+   [
+    "2026-12-17",
+    356
    ]
   ],
   "4150110": [
@@ -132984,6 +133633,10 @@
    [
     "2026-12-16",
     19056
+   ],
+   [
+    "2026-12-17",
+    16840
    ]
   ],
   "4155330": [
@@ -133160,12 +133813,6 @@
     0
    ]
   ],
-  "4230530": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4232330": [
    [
     "2026-12-03",
@@ -133194,6 +133841,10 @@
    [
     "2026-12-16",
     2
+   ],
+   [
+    "2026-12-17",
+    4
    ]
   ],
   "4252270": [
@@ -133227,10 +133878,6 @@
    ]
   ],
   "4262460": [
-   [
-    "2026-12-03",
-    344205
-   ],
    [
     "2026-12-04",
     373015
@@ -133282,6 +133929,10 @@
    [
     "2026-12-16",
     350096
+   ],
+   [
+    "2026-12-17",
+    223200
    ]
   ],
   "4269330": [
@@ -133374,12 +134025,6 @@
     1
    ]
   ],
-  "4303400": [
-   [
-    "2026-11-16",
-    3
-   ]
-  ],
   "4305000": [
    [
     "2026-12-01",
@@ -133392,49 +134037,7 @@
     0
    ]
   ],
-  "4307190": [
-   [
-    "2026-11-08",
-    46
-   ],
-   [
-    "2026-11-09",
-    33
-   ],
-   [
-    "2026-11-10",
-    29
-   ],
-   [
-    "2026-11-11",
-    39
-   ],
-   [
-    "2026-11-12",
-    39
-   ],
-   [
-    "2026-11-13",
-    34
-   ],
-   [
-    "2026-11-14",
-    51
-   ],
-   [
-    "2026-11-15",
-    64
-   ],
-   [
-    "2026-11-16",
-    55
-   ]
-  ],
   "4307740": [
-   [
-    "2026-12-03",
-    137
-   ],
    [
     "2026-12-04",
     134
@@ -133486,6 +134089,10 @@
    [
     "2026-12-16",
     155
+   ],
+   [
+    "2026-12-17",
+    100
    ]
   ],
   "4308270": [
@@ -133532,12 +134139,6 @@
     17
    ]
   ],
-  "4325750": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4325760": [
    [
     "2026-11-30",
@@ -133551,6 +134152,10 @@
    ],
    [
     "2026-12-16",
+    1
+   ],
+   [
+    "2026-12-17",
     1
    ]
   ],
@@ -133650,10 +134255,6 @@
   ],
   "4348910": [
    [
-    "2026-12-03",
-    33171
-   ],
-   [
     "2026-12-04",
     30409
    ],
@@ -133704,6 +134305,10 @@
    [
     "2026-12-16",
     14970
+   ],
+   [
+    "2026-12-17",
+    16983
    ]
   ],
   "4350100": [
@@ -133924,42 +134529,6 @@
     1
    ]
   ],
-  "4401470": [
-   [
-    "2026-11-13",
-    24
-   ],
-   [
-    "2026-11-14",
-    26
-   ],
-   [
-    "2026-11-15",
-    69
-   ],
-   [
-    "2026-11-16",
-    68
-   ]
-  ],
-  "4403050": [
-   [
-    "2026-11-13",
-    1
-   ],
-   [
-    "2026-11-14",
-    1
-   ],
-   [
-    "2026-11-15",
-    1
-   ],
-   [
-    "2026-11-16",
-    3
-   ]
-  ],
   "4406150": [
    [
     "2026-11-25",
@@ -134034,6 +134603,12 @@
     1
    ]
   ],
+  "4418650": [
+   [
+    "2026-12-17",
+    0
+   ]
+  ],
   "4420140": [
    [
     "2026-11-17",
@@ -134057,10 +134632,6 @@
    ]
   ],
   "4425970": [
-   [
-    "2026-12-03",
-    665
-   ],
    [
     "2026-12-04",
     750
@@ -134112,6 +134683,10 @@
    [
     "2026-12-16",
     521
+   ],
+   [
+    "2026-12-17",
+    470
    ]
   ],
   "4427280": [
@@ -134266,12 +134841,6 @@
     0
    ]
   ],
-  "4451040": [
-   [
-    "2026-11-16",
-    3
-   ]
-  ],
   "4452870": [
    [
     "2026-12-08",
@@ -134374,12 +134943,6 @@
     3
    ]
   ],
-  "4475300": [
-   [
-    "2026-11-16",
-    5
-   ]
-  ],
   "4478320": [
    [
     "2026-11-18",
@@ -134428,12 +134991,6 @@
    [
     "2026-12-15",
     5
-   ]
-  ],
-  "4487250": [
-   [
-    "2026-11-16",
-    15
    ]
   ],
   "4488990": [
@@ -134548,6 +135105,12 @@
     0
    ]
   ],
+  "4515230": [
+   [
+    "2026-12-17",
+    1
+   ]
+  ],
   "4515920": [
    [
     "2026-11-27",
@@ -134569,10 +135132,6 @@
    ]
   ],
   "4520130": [
-   [
-    "2026-12-03",
-    6
-   ],
    [
     "2026-12-04",
     8
@@ -134624,6 +135183,10 @@
    [
     "2026-12-16",
     7
+   ],
+   [
+    "2026-12-17",
+    5
    ]
   ],
   "4522450": [
@@ -134667,10 +135230,6 @@
    ]
   ],
   "4530370": [
-   [
-    "2026-12-03",
-    49379
-   ],
    [
     "2026-12-04",
     51123
@@ -134722,6 +135281,10 @@
    [
     "2026-12-16",
     53815
+   ],
+   [
+    "2026-12-17",
+    23729
    ]
   ],
   "4530570": [
@@ -134906,12 +135469,6 @@
     4
    ]
   ],
-  "4559250": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4559710": [
    [
     "2026-12-11",
@@ -134936,6 +135493,10 @@
    [
     "2026-12-16",
     41
+   ],
+   [
+    "2026-12-17",
+    31
    ]
   ],
   "4560830": [
@@ -134954,12 +135515,6 @@
    [
     "2026-11-25",
     1
-   ]
-  ],
-  "4564070": [
-   [
-    "2026-11-16",
-    16
    ]
   ],
   "4565900": [
@@ -135074,6 +135629,10 @@
    [
     "2026-12-16",
     23
+   ],
+   [
+    "2026-12-17",
+    31
    ]
   ],
   "4581950": [
@@ -135150,12 +135709,6 @@
     0
    ]
   ],
-  "4592050": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4592210": [
    [
     "2026-11-12",
@@ -135186,12 +135739,6 @@
    [
     "2026-12-11",
     27
-   ]
-  ],
-  "4593380": [
-   [
-    "2026-11-16",
-    14
    ]
   ],
   "4594470": [
@@ -135472,30 +136019,6 @@
     2
    ]
   ],
-  "4622190": [
-   [
-    "2026-11-16",
-    2
-   ]
-  ],
-  "4622520": [
-   [
-    "2026-11-13",
-    18
-   ],
-   [
-    "2026-11-14",
-    21
-   ],
-   [
-    "2026-11-15",
-    46
-   ],
-   [
-    "2026-11-16",
-    22
-   ]
-  ],
   "4623890": [
    [
     "2026-11-21",
@@ -135525,10 +136048,6 @@
    ]
   ],
   "4635640": [
-   [
-    "2026-12-03",
-    101
-   ],
    [
     "2026-12-04",
     160
@@ -135580,21 +136099,15 @@
    [
     "2026-12-16",
     72
+   ],
+   [
+    "2026-12-17",
+    42
    ]
   ],
   "4636160": [
    [
     "2026-12-08",
-    0
-   ]
-  ],
-  "4638900": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -135882,12 +136395,6 @@
     0
    ]
   ],
-  "4669190": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4670000": [
    [
     "2026-11-17",
@@ -136090,12 +136597,6 @@
    [
     "2026-12-05",
     0
-   ]
-  ],
-  "4698510": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "4698540": [
@@ -136570,12 +137071,6 @@
     2
    ]
   ],
-  "4775430": [
-   [
-    "2026-11-16",
-    13
-   ]
-  ],
   "4776900": [
    [
     "2026-12-02",
@@ -136604,12 +137099,10 @@
    [
     "2026-12-16",
     66
-   ]
-  ],
-  "4781240": [
+   ],
    [
-    "2026-11-16",
-    0
+    "2026-12-17",
+    121
    ]
   ],
   "4784980": [
@@ -136637,10 +137130,6 @@
    ]
   ],
   "4787870": [
-   [
-    "2026-12-03",
-    3
-   ],
    [
     "2026-12-04",
     1
@@ -136692,6 +137181,10 @@
    [
     "2026-12-16",
     3
+   ],
+   [
+    "2026-12-17",
+    1
    ]
   ],
   "4788140": [
@@ -136810,6 +137303,10 @@
    [
     "2026-12-16",
     18
+   ],
+   [
+    "2026-12-17",
+    12
    ]
   ],
   "4793980": [
@@ -137020,16 +137517,6 @@
     28
    ]
   ],
-  "4823460": [
-   [
-    "2026-11-15",
-    5
-   ],
-   [
-    "2026-11-16",
-    3
-   ]
-  ],
   "4825190": [
    [
     "2026-11-19",
@@ -137170,6 +137657,10 @@
    [
     "2026-12-16",
     1
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "4857010": [
@@ -137266,6 +137757,10 @@
    [
     "2026-12-16",
     1
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "4871900": [
@@ -137446,12 +137941,6 @@
     1
    ]
   ],
-  "4885910": [
-   [
-    "2026-11-16",
-    30
-   ]
-  ],
   "4886320": [
    [
     "2026-12-08",
@@ -137468,16 +137957,6 @@
     0
    ]
   ],
-  "4888040": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4889160": [
    [
     "2026-11-20",
@@ -137487,16 +137966,6 @@
   "4889220": [
    [
     "2026-12-08",
-    0
-   ]
-  ],
-  "4890230": [
-   [
-    "2026-11-15",
-    1
-   ],
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -137744,6 +138213,12 @@
     0
    ]
   ],
+  "4916510": [
+   [
+    "2026-12-17",
+    0
+   ]
+  ],
   "4916990": [
    [
     "2026-12-11",
@@ -137976,12 +138451,6 @@
     1
    ]
   ],
-  "4940220": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "4940350": [
    [
     "2026-12-04",
@@ -138068,14 +138537,10 @@
     0
    ]
   ],
-  "4952940": [
+  "4952040": [
    [
-    "2026-11-15",
-    10
-   ],
-   [
-    "2026-11-16",
-    3
+    "2026-12-17",
+    0
    ]
   ],
   "4953470": [
@@ -138112,12 +138577,6 @@
    [
     "2026-11-26",
     0
-   ]
-  ],
-  "4960310": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "4960590": [
@@ -138424,46 +138883,10 @@
     0
    ]
   ],
-  "4988980": [
-   [
-    "2026-11-13",
-    1
-   ],
-   [
-    "2026-11-14",
-    1
-   ],
-   [
-    "2026-11-15",
-    3
-   ],
-   [
-    "2026-11-16",
-    4
-   ]
-  ],
   "4990220": [
    [
     "2026-12-16",
     0
-   ]
-  ],
-  "4990230": [
-   [
-    "2026-11-13",
-    18
-   ],
-   [
-    "2026-11-14",
-    42
-   ],
-   [
-    "2026-11-15",
-    80
-   ],
-   [
-    "2026-11-16",
-    205
    ]
   ],
   "4991000": [
@@ -138477,10 +138900,6 @@
    ]
   ],
   "4992280": [
-   [
-    "2026-12-03",
-    57
-   ],
    [
     "2026-12-04",
     95
@@ -138532,6 +138951,10 @@
    [
     "2026-12-16",
     25
+   ],
+   [
+    "2026-12-17",
+    18
    ]
   ],
   "4992410": [
@@ -138568,12 +138991,6 @@
    [
     "2026-11-25",
     17
-   ]
-  ],
-  "4998960": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "4999380": [
@@ -138638,22 +139055,10 @@
     0
    ]
   ],
-  "5004680": [
-   [
-    "2026-11-16",
-    2
-   ]
-  ],
   "5004930": [
    [
     "2026-12-08",
     37
-   ]
-  ],
-  "5005890": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5006380": [
@@ -138700,6 +139105,10 @@
    [
     "2026-12-16",
     1031
+   ],
+   [
+    "2026-12-17",
+    881
    ]
   ],
   "5008820": [
@@ -138718,24 +139127,6 @@
    [
     "2026-11-17",
     0
-   ]
-  ],
-  "5013300": [
-   [
-    "2026-11-13",
-    49
-   ],
-   [
-    "2026-11-14",
-    54
-   ],
-   [
-    "2026-11-15",
-    90
-   ],
-   [
-    "2026-11-16",
-    97
    ]
   ],
   "5013410": [
@@ -138990,18 +139381,6 @@
     543
    ]
   ],
-  "5036970": [
-   [
-    "2026-11-16",
-    15
-   ]
-  ],
-  "5038400": [
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
   "5039110": [
    [
     "2026-12-01",
@@ -139092,18 +139471,6 @@
     1
    ]
   ],
-  "5045330": [
-   [
-    "2026-11-16",
-    8
-   ]
-  ],
-  "5045680": [
-   [
-    "2026-11-16",
-    2
-   ]
-  ],
   "5045910": [
    [
     "2026-12-04",
@@ -139152,6 +139519,10 @@
    [
     "2026-12-16",
     1
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5051710": [
@@ -139308,6 +139679,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5070000": [
@@ -139338,6 +139713,10 @@
    [
     "2026-12-16",
     34
+   ],
+   [
+    "2026-12-17",
+    31
    ]
   ],
   "5070720": [
@@ -139494,12 +139873,6 @@
    [
     "2026-11-27",
     1
-   ]
-  ],
-  "5086430": [
-   [
-    "2026-11-16",
-    4
    ]
   ],
   "5086460": [
@@ -139690,6 +140063,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    1
    ]
   ],
   "5102610": [
@@ -139802,6 +140179,10 @@
    [
     "2026-12-16",
     28
+   ],
+   [
+    "2026-12-17",
+    30
    ]
   ],
   "5111020": [
@@ -139962,12 +140343,6 @@
     1
    ]
   ],
-  "5126230": [
-   [
-    "2026-11-16",
-    2
-   ]
-  ],
   "5126340": [
    [
     "2026-11-25",
@@ -140000,6 +140375,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5129220": [
@@ -140026,14 +140405,10 @@
     2
    ]
   ],
-  "5130370": [
+  "5129770": [
    [
-    "2026-11-15",
-    2
-   ],
-   [
-    "2026-11-16",
-    1
+    "2026-12-17",
+    0
    ]
   ],
   "5130460": [
@@ -140192,16 +140567,6 @@
     8
    ]
   ],
-  "5141440": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5142150": [
    [
     "2026-12-11",
@@ -140248,6 +140613,12 @@
    [
     "2026-11-18",
     8
+   ]
+  ],
+  "5143740": [
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5145190": [
@@ -140710,6 +141081,10 @@
    [
     "2026-12-16",
     15
+   ],
+   [
+    "2026-12-17",
+    23
    ]
   ],
   "5167730": [
@@ -141062,16 +141437,6 @@
     0
    ]
   ],
-  "5180790": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5181160": [
    [
     "2026-11-13",
@@ -141277,6 +141642,10 @@
   "5195580": [
    [
     "2026-12-16",
+    1
+   ],
+   [
+    "2026-12-17",
     1
    ]
   ],
@@ -141750,20 +142119,6 @@
     0
    ]
   ],
-  "5219350": [
-   [
-    "2026-11-14",
-    8
-   ],
-   [
-    "2026-11-15",
-    6
-   ],
-   [
-    "2026-11-16",
-    60
-   ]
-  ],
   "5219560": [
    [
     "2026-12-16",
@@ -141774,12 +142129,6 @@
    [
     "2026-12-08",
     1
-   ]
-  ],
-  "5220250": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5220580": [
@@ -141880,6 +142229,10 @@
    [
     "2026-12-16",
     58
+   ],
+   [
+    "2026-12-17",
+    46
    ]
   ],
   "5222820": [
@@ -141972,48 +142325,6 @@
     0
    ]
   ],
-  "5230480": [
-   [
-    "2026-11-07",
-    561
-   ],
-   [
-    "2026-11-08",
-    571
-   ],
-   [
-    "2026-11-09",
-    573
-   ],
-   [
-    "2026-11-10",
-    647
-   ],
-   [
-    "2026-11-11",
-    701
-   ],
-   [
-    "2026-11-12",
-    739
-   ],
-   [
-    "2026-11-13",
-    830
-   ],
-   [
-    "2026-11-14",
-    1096
-   ],
-   [
-    "2026-11-15",
-    1053
-   ],
-   [
-    "2026-11-16",
-    797
-   ]
-  ],
   "5231200": [
    [
     "2026-11-20",
@@ -142046,12 +142357,6 @@
     0
    ]
   ],
-  "5234890": [
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
   "5236080": [
    [
     "2026-11-27",
@@ -142074,6 +142379,10 @@
    [
     "2026-12-16",
     11
+   ],
+   [
+    "2026-12-17",
+    12
    ]
   ],
   "5237880": [
@@ -142130,12 +142439,6 @@
    [
     "2026-12-10",
     4
-   ]
-  ],
-  "5240500": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "5241170": [
@@ -142332,16 +142635,6 @@
     7
    ]
   ],
-  "5256810": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5257220": [
    [
     "2026-12-02",
@@ -142522,16 +142815,6 @@
     82
    ]
   ],
-  "5267840": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5267890": [
    [
     "2026-11-16",
@@ -142559,6 +142842,10 @@
   "5268440": [
    [
     "2026-12-16",
+    1
+   ],
+   [
+    "2026-12-17",
     1
    ]
   ],
@@ -142640,29 +142927,15 @@
    [
     "2026-12-16",
     35
+   ],
+   [
+    "2026-12-17",
+    31
    ]
   ],
   "5274540": [
    [
     "2026-11-26",
-    0
-   ]
-  ],
-  "5274650": [
-   [
-    "2026-11-13",
-    1
-   ],
-   [
-    "2026-11-14",
-    2
-   ],
-   [
-    "2026-11-15",
-    1
-   ],
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -142684,6 +142957,10 @@
    [
     "2026-12-16",
     18221
+   ],
+   [
+    "2026-12-17",
+    18370
    ]
   ],
   "5276120": [
@@ -142730,6 +143007,12 @@
    [
     "2026-11-27",
     0
+   ]
+  ],
+  "5278670": [
+   [
+    "2026-12-17",
+    6
    ]
   ],
   "5278970": [
@@ -142793,6 +143076,12 @@
   "5283600": [
    [
     "2026-12-11",
+    0
+   ]
+  ],
+  "5283930": [
+   [
+    "2026-12-17",
     0
    ]
   ],
@@ -142916,12 +143205,6 @@
     0
    ]
   ],
-  "5287810": [
-   [
-    "2026-11-16",
-    4
-   ]
-  ],
   "5287960": [
    [
     "2026-11-25",
@@ -142936,6 +143219,10 @@
    [
     "2026-12-16",
     23
+   ],
+   [
+    "2026-12-17",
+    11
    ]
   ],
   "5288650": [
@@ -143001,12 +143288,6 @@
   "5294160": [
    [
     "2026-11-27",
-    0
-   ]
-  ],
-  "5294220": [
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -143138,12 +143419,6 @@
     5
    ]
   ],
-  "5303470": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5304760": [
    [
     "2026-11-27",
@@ -143240,24 +143515,6 @@
    [
     "2026-12-07",
     179
-   ]
-  ],
-  "5307630": [
-   [
-    "2026-11-13",
-    0
-   ],
-   [
-    "2026-11-14",
-    0
-   ],
-   [
-    "2026-11-15",
-    3
-   ],
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5308700": [
@@ -143440,42 +143697,16 @@
    [
     "2026-12-16",
     3
+   ],
+   [
+    "2026-12-17",
+    3
    ]
   ],
   "5321090": [
    [
     "2026-12-01",
     2
-   ]
-  ],
-  "5322720": [
-   [
-    "2026-11-10",
-    22
-   ],
-   [
-    "2026-11-11",
-    28
-   ],
-   [
-    "2026-11-12",
-    24
-   ],
-   [
-    "2026-11-13",
-    20
-   ],
-   [
-    "2026-11-14",
-    20
-   ],
-   [
-    "2026-11-15",
-    59
-   ],
-   [
-    "2026-11-16",
-    247
    ]
   ],
   "5322990": [
@@ -143608,30 +143839,6 @@
     3
    ]
   ],
-  "5332150": [
-   [
-    "2026-11-16",
-    10
-   ]
-  ],
-  "5332460": [
-   [
-    "2026-11-13",
-    4
-   ],
-   [
-    "2026-11-14",
-    4
-   ],
-   [
-    "2026-11-15",
-    7
-   ],
-   [
-    "2026-11-16",
-    5
-   ]
-  ],
   "5332510": [
    [
     "2026-12-07",
@@ -143666,12 +143873,6 @@
    [
     "2026-11-23",
     3
-   ]
-  ],
-  "5333130": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5334250": [
@@ -143848,6 +144049,10 @@
    [
     "2026-12-16",
     2
+   ],
+   [
+    "2026-12-17",
+    4
    ]
   ],
   "5337870": [
@@ -143960,16 +144165,6 @@
     0
    ]
   ],
-  "5341700": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5342560": [
    [
     "2026-12-04",
@@ -144068,6 +144263,10 @@
    [
     "2026-12-16",
     150
+   ],
+   [
+    "2026-12-17",
+    129
    ]
   ],
   "5344130": [
@@ -144130,18 +144329,16 @@
    [
     "2026-12-16",
     2
+   ],
+   [
+    "2026-12-17",
+    5
    ]
   ],
   "5345650": [
    [
     "2026-11-24",
     0
-   ]
-  ],
-  "5345880": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "5346390": [
@@ -144151,22 +144348,6 @@
    ],
    [
     "2026-11-30",
-    0
-   ]
-  ],
-  "5346980": [
-   [
-    "2026-11-15",
-    11
-   ],
-   [
-    "2026-11-16",
-    8
-   ]
-  ],
-  "5349180": [
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -144205,10 +144386,6 @@
    ]
   ],
   "5355880": [
-   [
-    "2026-12-03",
-    18
-   ],
    [
     "2026-12-04",
     15
@@ -144259,6 +144436,10 @@
    ],
    [
     "2026-12-16",
+    11
+   ],
+   [
+    "2026-12-17",
     11
    ]
   ],
@@ -144364,12 +144545,6 @@
    [
     "2026-12-03",
     18
-   ]
-  ],
-  "5358610": [
-   [
-    "2026-11-16",
-    25
    ]
   ],
   "5359520": [
@@ -144838,9 +145013,9 @@
     0
    ]
   ],
-  "5375310": [
+  "5374850": [
    [
-    "2026-11-16",
+    "2026-12-17",
     0
    ]
   ],
@@ -144882,6 +145057,10 @@
    [
     "2026-12-16",
     26
+   ],
+   [
+    "2026-12-17",
+    18
    ]
   ],
   "5377070": [
@@ -145152,12 +145331,6 @@
     12
    ]
   ],
-  "5390630": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5390670": [
    [
     "2026-11-23",
@@ -145266,12 +145439,6 @@
     0
    ]
   ],
-  "5398720": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5398740": [
    [
     "2026-11-20",
@@ -145298,6 +145465,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5400300": [
@@ -145316,20 +145487,6 @@
    [
     "2026-11-25",
     0
-   ]
-  ],
-  "5401090": [
-   [
-    "2026-11-14",
-    4767
-   ],
-   [
-    "2026-11-15",
-    6002
-   ],
-   [
-    "2026-11-16",
-    85
    ]
   ],
   "5401230": [
@@ -145398,12 +145555,6 @@
     0
    ]
   ],
-  "5404600": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5404780": [
    [
     "2026-11-25",
@@ -145440,16 +145591,6 @@
     0
    ]
   ],
-  "5404940": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5406550": [
    [
     "2026-11-27",
@@ -145476,12 +145617,6 @@
    [
     "2026-12-01",
     3
-   ]
-  ],
-  "5408250": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5408620": [
@@ -145570,12 +145705,6 @@
     174
    ]
   ],
-  "5412540": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5412670": [
    [
     "2026-11-27",
@@ -145634,20 +145763,6 @@
     6
    ]
   ],
-  "5418000": [
-   [
-    "2026-11-14",
-    64
-   ],
-   [
-    "2026-11-15",
-    29
-   ],
-   [
-    "2026-11-16",
-    14
-   ]
-  ],
   "5418430": [
    [
     "2026-11-19",
@@ -145664,12 +145779,6 @@
    [
     "2026-11-26",
     1
-   ]
-  ],
-  "5419520": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5419920": [
@@ -145694,16 +145803,6 @@
    [
     "2026-12-15",
     32
-   ]
-  ],
-  "5420510": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5421980": [
@@ -145900,30 +145999,6 @@
    [
     "2026-12-15",
     449
-   ]
-  ],
-  "5426290": [
-   [
-    "2026-11-13",
-    0
-   ],
-   [
-    "2026-11-14",
-    1
-   ],
-   [
-    "2026-11-15",
-    5
-   ],
-   [
-    "2026-11-16",
-    3
-   ]
-  ],
-  "5426350": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "5426410": [
@@ -146168,16 +146243,6 @@
     0
    ]
   ],
-  "5443080": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5443320": [
    [
     "2026-11-18",
@@ -146210,6 +146275,10 @@
    [
     "2026-12-16",
     157
+   ],
+   [
+    "2026-12-17",
+    165
    ]
   ],
   "5446500": [
@@ -146282,12 +146351,6 @@
     2
    ]
   ],
-  "5451950": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5452060": [
    [
     "2026-11-17",
@@ -146306,12 +146369,6 @@
     0
    ]
   ],
-  "5453270": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5453830": [
    [
     "2026-11-24",
@@ -146327,12 +146384,6 @@
   "5454430": [
    [
     "2026-11-25",
-    0
-   ]
-  ],
-  "5454550": [
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -146746,6 +146797,10 @@
    [
     "2026-12-16",
     10
+   ],
+   [
+    "2026-12-17",
+    14
    ]
   ],
   "5472880": [
@@ -146782,12 +146837,6 @@
    [
     "2026-11-23",
     1
-   ]
-  ],
-  "5474070": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5474420": [
@@ -146873,6 +146922,10 @@
   "5477280": [
    [
     "2026-12-16",
+    1
+   ],
+   [
+    "2026-12-17",
     1
    ]
   ],
@@ -147154,16 +147207,6 @@
     0
    ]
   ],
-  "5491940": [
-   [
-    "2026-11-15",
-    2
-   ],
-   [
-    "2026-11-16",
-    3
-   ]
-  ],
   "5492190": [
    [
     "2026-11-25",
@@ -147260,6 +147303,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    2
    ]
   ],
   "5496780": [
@@ -147286,18 +147333,6 @@
     17
    ]
   ],
-  "5497850": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
-  "5498410": [
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
   "5498600": [
    [
     "2026-11-23",
@@ -147308,12 +147343,6 @@
    [
     "2026-12-16",
     2
-   ]
-  ],
-  "5499270": [
-   [
-    "2026-11-16",
-    1
    ]
   ],
   "5499620": [
@@ -147416,12 +147445,6 @@
     136
    ]
   ],
-  "5504450": [
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
   "5504840": [
    [
     "2026-11-17",
@@ -147459,12 +147482,6 @@
   "5505970": [
    [
     "2026-11-27",
-    0
-   ]
-  ],
-  "5506160": [
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -147538,21 +147555,9 @@
     0
    ]
   ],
-  "5507870": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5507950": [
    [
     "2026-11-25",
-    0
-   ]
-  ],
-  "5508940": [
-   [
-    "2026-11-16",
     0
    ]
   ],
@@ -147616,16 +147621,6 @@
     0
    ]
   ],
-  "5511640": [
-   [
-    "2026-11-15",
-    1
-   ],
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
   "5511820": [
    [
     "2026-12-08",
@@ -147660,28 +147655,6 @@
    [
     "2026-11-22",
     1
-   ]
-  ],
-  "5511870": [
-   [
-    "2026-11-16",
-    0
-   ]
-  ],
-  "5512210": [
-   [
-    "2026-11-15",
-    0
-   ],
-   [
-    "2026-11-16",
-    1
-   ]
-  ],
-  "5512910": [
-   [
-    "2026-11-16",
-    0
    ]
   ],
   "5513230": [
@@ -147758,24 +147731,6 @@
    [
     "2026-12-01",
     3
-   ]
-  ],
-  "5517630": [
-   [
-    "2026-11-13",
-    3
-   ],
-   [
-    "2026-11-14",
-    12
-   ],
-   [
-    "2026-11-15",
-    16
-   ],
-   [
-    "2026-11-16",
-    24
    ]
   ],
   "5517840": [
@@ -148286,6 +148241,10 @@
    [
     "2026-12-16",
     19
+   ],
+   [
+    "2026-12-17",
+    36
    ]
   ],
   "5538790": [
@@ -148298,6 +148257,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    2
    ]
   ],
   "5538840": [
@@ -148749,6 +148712,10 @@
   "5557810": [
    [
     "2026-12-16",
+    0
+   ],
+   [
+    "2026-12-17",
     0
    ]
   ],
@@ -149340,6 +149307,10 @@
    [
     "2026-12-16",
     1378
+   ],
+   [
+    "2026-12-17",
+    945
    ]
   ],
   "5586770": [
@@ -149414,6 +149385,10 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5589790": [
@@ -149426,12 +149401,20 @@
    [
     "2026-12-16",
     0
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5590040": [
    [
     "2026-12-16",
     1
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5590510": [
@@ -149516,6 +149499,10 @@
    [
     "2026-12-16",
     1100
+   ],
+   [
+    "2026-12-17",
+    944
    ]
   ],
   "5592710": [
@@ -149888,11 +149875,21 @@
    [
     "2026-12-16",
     86
+   ],
+   [
+    "2026-12-17",
+    64
    ]
   ],
   "5613670": [
    [
     "2026-12-11",
+    0
+   ]
+  ],
+  "5613790": [
+   [
+    "2026-12-17",
     0
    ]
   ],
@@ -150146,6 +150143,10 @@
    [
     "2026-12-16",
     4
+   ],
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5648870": [
@@ -150218,6 +150219,10 @@
    [
     "2026-12-16",
     1
+   ],
+   [
+    "2026-12-17",
+    3
    ]
   ],
   "5656460": [
@@ -150250,6 +150255,10 @@
    [
     "2026-12-16",
     31
+   ],
+   [
+    "2026-12-17",
+    36
    ]
   ],
   "5667540": [
@@ -150308,6 +150317,16 @@
    [
     "2026-12-16",
     29
+   ],
+   [
+    "2026-12-17",
+    21
+   ]
+  ],
+  "5801330": [
+   [
+    "2026-12-17",
+    0
    ]
   ],
   "5805640": [
@@ -150362,7 +150381,6 @@
   ]
  },
  "rank_days": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
@@ -150375,14 +150393,11 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "ranks": {
   "1228610": [
-   [
-    "2026-12-03",
-    57
-   ],
    [
     "2026-12-04",
     57
@@ -150434,13 +150449,13 @@
    [
     "2026-12-16",
     64
+   ],
+   [
+    "2026-12-17",
+    65
    ]
   ],
   "1257610": [
-   [
-    "2026-12-03",
-    82
-   ],
    [
     "2026-12-04",
     81
@@ -150492,13 +150507,13 @@
    [
     "2026-12-16",
     85
+   ],
+   [
+    "2026-12-17",
+    85
    ]
   ],
   "1280190": [
-   [
-    "2026-12-03",
-    36
-   ],
    [
     "2026-12-04",
     36
@@ -150550,13 +150565,13 @@
    [
     "2026-12-16",
     42
+   ],
+   [
+    "2026-12-17",
+    42
    ]
   ],
   "1313230": [
-   [
-    "2026-12-03",
-    39
-   ],
    [
     "2026-12-04",
     39
@@ -150608,13 +150623,13 @@
    [
     "2026-12-16",
     44
+   ],
+   [
+    "2026-12-17",
+    44
    ]
   ],
   "1340720": [
-   [
-    "2026-12-03",
-    22
-   ],
    [
     "2026-12-04",
     22
@@ -150666,13 +150681,13 @@
    [
     "2026-12-16",
     24
+   ],
+   [
+    "2026-12-17",
+    24
    ]
   ],
   "1373910": [
-   [
-    "2026-12-03",
-    63
-   ],
    [
     "2026-12-04",
     63
@@ -150724,13 +150739,13 @@
    [
     "2026-12-16",
     72
+   ],
+   [
+    "2026-12-17",
+    72
    ]
   ],
   "1416070": [
-   [
-    "2026-12-03",
-    81
-   ],
    [
     "2026-12-04",
     83
@@ -150782,13 +150797,13 @@
    [
     "2026-12-16",
     87
+   ],
+   [
+    "2026-12-17",
+    87
    ]
   ],
   "1422450": [
-   [
-    "2026-12-03",
-    1
-   ],
    [
     "2026-12-04",
     1
@@ -150839,6 +150854,10 @@
    ],
    [
     "2026-12-16",
+    1
+   ],
+   [
+    "2026-12-17",
     1
    ]
   ],
@@ -150916,10 +150935,6 @@
   ],
   "1586260": [
    [
-    "2026-12-03",
-    65
-   ],
-   [
     "2026-12-04",
     65
    ],
@@ -150970,13 +150985,13 @@
    [
     "2026-12-16",
     73
+   ],
+   [
+    "2026-12-17",
+    73
    ]
   ],
   "1614330": [
-   [
-    "2026-12-03",
-    83
-   ],
    [
     "2026-12-04",
     84
@@ -151028,6 +151043,10 @@
    [
     "2026-12-16",
     90
+   ],
+   [
+    "2026-12-17",
+    90
    ]
   ],
   "1637460": [
@@ -151053,6 +151072,10 @@
    ],
    [
     "2026-12-16",
+    82
+   ],
+   [
+    "2026-12-17",
     82
    ]
   ],
@@ -151116,10 +151139,6 @@
   ],
   "1685960": [
    [
-    "2026-12-03",
-    44
-   ],
-   [
     "2026-12-04",
     44
    ],
@@ -151170,13 +151189,13 @@
    [
     "2026-12-16",
     50
+   ],
+   [
+    "2026-12-17",
+    50
    ]
   ],
   "1687540": [
-   [
-    "2026-12-03",
-    34
-   ],
    [
     "2026-12-04",
     34
@@ -151228,13 +151247,13 @@
    [
     "2026-12-16",
     38
+   ],
+   [
+    "2026-12-17",
+    38
    ]
   ],
   "1731290": [
-   [
-    "2026-12-03",
-    85
-   ],
    [
     "2026-12-04",
     86
@@ -151285,6 +151304,10 @@
    ],
    [
     "2026-12-16",
+    91
+   ],
+   [
+    "2026-12-17",
     91
    ]
   ],
@@ -151348,10 +151371,6 @@
   ],
   "1757350": [
    [
-    "2026-12-03",
-    10
-   ],
-   [
     "2026-12-04",
     10
    ],
@@ -151401,15 +151420,15 @@
    ],
    [
     "2026-12-16",
+    11
+   ],
+   [
+    "2026-12-17",
     11
    ]
   ],
   "1774880": [
    [
-    "2026-12-03",
-    5
-   ],
-   [
     "2026-12-04",
     5
    ],
@@ -151460,13 +151479,13 @@
    [
     "2026-12-16",
     6
+   ],
+   [
+    "2026-12-17",
+    6
    ]
   ],
   "1818140": [
-   [
-    "2026-12-03",
-    76
-   ],
    [
     "2026-12-04",
     76
@@ -151518,13 +151537,13 @@
    [
     "2026-12-16",
     83
+   ],
+   [
+    "2026-12-17",
+    83
    ]
   ],
   "1846700": [
-   [
-    "2026-12-03",
-    9
-   ],
    [
     "2026-12-04",
     9
@@ -151575,15 +151594,15 @@
    ],
    [
     "2026-12-16",
+    9
+   ],
+   [
+    "2026-12-17",
     9
    ]
   ],
   "1940080": [
    [
-    "2026-12-03",
-    30
-   ],
-   [
     "2026-12-04",
     30
    ],
@@ -151634,13 +151653,13 @@
    [
     "2026-12-16",
     30
+   ],
+   [
+    "2026-12-17",
+    30
    ]
   ],
   "1952620": [
-   [
-    "2026-12-03",
-    55
-   ],
    [
     "2026-12-04",
     55
@@ -151692,13 +151711,13 @@
    [
     "2026-12-16",
     63
+   ],
+   [
+    "2026-12-17",
+    63
    ]
   ],
   "2050420": [
-   [
-    "2026-12-03",
-    12
-   ],
    [
     "2026-12-04",
     12
@@ -151750,13 +151769,13 @@
    [
     "2026-12-16",
     14
+   ],
+   [
+    "2026-12-17",
+    14
    ]
   ],
   "2090210": [
-   [
-    "2026-12-03",
-    66
-   ],
    [
     "2026-12-04",
     66
@@ -151808,13 +151827,13 @@
    [
     "2026-12-16",
     74
+   ],
+   [
+    "2026-12-17",
+    74
    ]
   ],
   "2109770": [
-   [
-    "2026-12-03",
-    8
-   ],
    [
     "2026-12-04",
     8
@@ -151865,6 +151884,10 @@
    ],
    [
     "2026-12-16",
+    8
+   ],
+   [
+    "2026-12-17",
     8
    ]
   ],
@@ -151928,10 +151951,6 @@
   ],
   "2153760": [
    [
-    "2026-12-03",
-    59
-   ],
-   [
     "2026-12-04",
     59
    ],
@@ -151982,13 +152001,13 @@
    [
     "2026-12-16",
     68
+   ],
+   [
+    "2026-12-17",
+    68
    ]
   ],
   "2161710": [
-   [
-    "2026-12-03",
-    40
-   ],
    [
     "2026-12-04",
     40
@@ -152040,13 +152059,13 @@
    [
     "2026-12-16",
     45
+   ],
+   [
+    "2026-12-17",
+    46
    ]
   ],
   "2165810": [
-   [
-    "2026-12-03",
-    80
-   ],
    [
     "2026-12-04",
     82
@@ -152098,13 +152117,13 @@
    [
     "2026-12-16",
     89
+   ],
+   [
+    "2026-12-17",
+    89
    ]
   ],
   "2179480": [
-   [
-    "2026-12-03",
-    35
-   ],
    [
     "2026-12-04",
     35
@@ -152156,13 +152175,13 @@
    [
     "2026-12-16",
     39
+   ],
+   [
+    "2026-12-17",
+    39
    ]
   ],
   "2208810": [
-   [
-    "2026-12-03",
-    87
-   ],
    [
     "2026-12-04",
     87
@@ -152214,13 +152233,13 @@
    [
     "2026-12-16",
     92
+   ],
+   [
+    "2026-12-17",
+    92
    ]
   ],
   "2231020": [
-   [
-    "2026-12-03",
-    26
-   ],
    [
     "2026-12-04",
     26
@@ -152272,13 +152291,13 @@
    [
     "2026-12-16",
     28
+   ],
+   [
+    "2026-12-17",
+    28
    ]
   ],
   "2235430": [
-   [
-    "2026-12-03",
-    77
-   ],
    [
     "2026-12-04",
     77
@@ -152330,13 +152349,13 @@
    [
     "2026-12-16",
     81
+   ],
+   [
+    "2026-12-17",
+    81
    ]
   ],
   "2239770": [
-   [
-    "2026-12-03",
-    62
-   ],
    [
     "2026-12-04",
     62
@@ -152387,6 +152406,10 @@
    ],
    [
     "2026-12-16",
+    71
+   ],
+   [
+    "2026-12-17",
     71
    ]
   ],
@@ -152450,10 +152473,6 @@
   ],
   "2295170": [
    [
-    "2026-12-03",
-    33
-   ],
-   [
     "2026-12-04",
     33
    ],
@@ -152504,13 +152523,13 @@
    [
     "2026-12-16",
     36
+   ],
+   [
+    "2026-12-17",
+    36
    ]
   ],
   "2318330": [
-   [
-    "2026-12-03",
-    53
-   ],
    [
     "2026-12-04",
     53
@@ -152562,13 +152581,13 @@
    [
     "2026-12-16",
     59
+   ],
+   [
+    "2026-12-17",
+    59
    ]
   ],
   "2340970": [
-   [
-    "2026-12-03",
-    28
-   ],
    [
     "2026-12-04",
     28
@@ -152620,13 +152639,13 @@
    [
     "2026-12-16",
     29
+   ],
+   [
+    "2026-12-17",
+    29
    ]
   ],
   "2381520": [
-   [
-    "2026-12-03",
-    15
-   ],
    [
     "2026-12-04",
     15
@@ -152678,13 +152697,13 @@
    [
     "2026-12-16",
     17
+   ],
+   [
+    "2026-12-17",
+    17
    ]
   ],
   "2437390": [
-   [
-    "2026-12-03",
-    94
-   ],
    [
     "2026-12-04",
     94
@@ -152736,13 +152755,13 @@
    [
     "2026-12-16",
     94
+   ],
+   [
+    "2026-12-17",
+    94
    ]
   ],
   "2439280": [
-   [
-    "2026-12-03",
-    51
-   ],
    [
     "2026-12-04",
     51
@@ -152794,13 +152813,13 @@
    [
     "2026-12-16",
     55
+   ],
+   [
+    "2026-12-17",
+    55
    ]
   ],
   "2454980": [
-   [
-    "2026-12-03",
-    68
-   ],
    [
     "2026-12-04",
     68
@@ -152852,13 +152871,13 @@
    [
     "2026-12-16",
     76
+   ],
+   [
+    "2026-12-17",
+    76
    ]
   ],
   "2582960": [
-   [
-    "2026-12-03",
-    24
-   ],
    [
     "2026-12-04",
     25
@@ -152909,15 +152928,15 @@
    ],
    [
     "2026-12-16",
+    23
+   ],
+   [
+    "2026-12-17",
     23
    ]
   ],
   "2590240": [
    [
-    "2026-12-03",
-    13
-   ],
-   [
     "2026-12-04",
     13
    ],
@@ -152968,13 +152987,13 @@
    [
     "2026-12-16",
     13
+   ],
+   [
+    "2026-12-17",
+    13
    ]
   ],
   "2610770": [
-   [
-    "2026-12-03",
-    50
-   ],
    [
     "2026-12-04",
     50
@@ -153026,13 +153045,13 @@
    [
     "2026-12-16",
     56
+   ],
+   [
+    "2026-12-17",
+    56
    ]
   ],
   "2649560": [
-   [
-    "2026-12-03",
-    29
-   ],
    [
     "2026-12-04",
     29
@@ -153084,13 +153103,13 @@
    [
     "2026-12-16",
     27
+   ],
+   [
+    "2026-12-17",
+    27
    ]
   ],
   "2692660": [
-   [
-    "2026-12-03",
-    49
-   ],
    [
     "2026-12-04",
     49
@@ -153141,6 +153160,10 @@
    ],
    [
     "2026-12-16",
+    53
+   ],
+   [
+    "2026-12-17",
     53
    ]
   ],
@@ -153168,13 +153191,13 @@
    [
     "2026-12-16",
     46
+   ],
+   [
+    "2026-12-17",
+    45
    ]
   ],
   "2719590": [
-   [
-    "2026-12-03",
-    3
-   ],
    [
     "2026-12-04",
     3
@@ -153226,13 +153249,13 @@
    [
     "2026-12-16",
     3
+   ],
+   [
+    "2026-12-17",
+    3
    ]
   ],
   "2724650": [
-   [
-    "2026-12-03",
-    41
-   ],
    [
     "2026-12-04",
     42
@@ -153284,13 +153307,13 @@
    [
     "2026-12-16",
     47
+   ],
+   [
+    "2026-12-17",
+    47
    ]
   ],
   "2769570": [
-   [
-    "2026-12-03",
-    4
-   ],
    [
     "2026-12-04",
     4
@@ -153341,6 +153364,10 @@
    ],
    [
     "2026-12-16",
+    4
+   ],
+   [
+    "2026-12-17",
     4
    ]
   ],
@@ -153392,10 +153419,6 @@
   ],
   "2814860": [
    [
-    "2026-12-03",
-    23
-   ],
-   [
     "2026-12-04",
     23
    ],
@@ -153446,13 +153469,13 @@
    [
     "2026-12-16",
     21
+   ],
+   [
+    "2026-12-17",
+    21
    ]
   ],
   "2838950": [
-   [
-    "2026-12-03",
-    90
-   ],
    [
     "2026-12-04",
     90
@@ -153504,13 +153527,13 @@
    [
     "2026-12-16",
     95
+   ],
+   [
+    "2026-12-17",
+    95
    ]
   ],
   "2849490": [
-   [
-    "2026-12-03",
-    70
-   ],
    [
     "2026-12-04",
     72
@@ -153562,6 +153585,10 @@
    [
     "2026-12-16",
     77
+   ],
+   [
+    "2026-12-17",
+    77
    ]
   ],
   "2855590": [
@@ -153603,10 +153630,6 @@
    ]
   ],
   "2861080": [
-   [
-    "2026-12-03",
-    38
-   ],
    [
     "2026-12-04",
     38
@@ -153658,13 +153681,13 @@
    [
     "2026-12-16",
     43
+   ],
+   [
+    "2026-12-17",
+    43
    ]
   ],
   "2873440": [
-   [
-    "2026-12-03",
-    21
-   ],
    [
     "2026-12-04",
     21
@@ -153716,13 +153739,13 @@
    [
     "2026-12-16",
     25
+   ],
+   [
+    "2026-12-17",
+    25
    ]
   ],
   "2924520": [
-   [
-    "2026-12-03",
-    78
-   ],
    [
     "2026-12-04",
     79
@@ -153774,13 +153797,13 @@
    [
     "2026-12-16",
     84
+   ],
+   [
+    "2026-12-17",
+    84
    ]
   ],
   "2956040": [
-   [
-    "2026-12-03",
-    43
-   ],
    [
     "2026-12-04",
     43
@@ -153831,15 +153854,15 @@
    ],
    [
     "2026-12-16",
+    48
+   ],
+   [
+    "2026-12-17",
     48
    ]
   ],
   "2963950": [
    [
-    "2026-12-03",
-    16
-   ],
-   [
     "2026-12-04",
     16
    ],
@@ -153889,15 +153912,15 @@
    ],
    [
     "2026-12-16",
+    16
+   ],
+   [
+    "2026-12-17",
     16
    ]
   ],
   "3016620": [
    [
-    "2026-12-03",
-    31
-   ],
-   [
     "2026-12-04",
     31
    ],
@@ -153948,13 +153971,13 @@
    [
     "2026-12-16",
     31
+   ],
+   [
+    "2026-12-17",
+    31
    ]
   ],
   "3073940": [
-   [
-    "2026-12-03",
-    52
-   ],
    [
     "2026-12-04",
     52
@@ -154006,13 +154029,13 @@
    [
     "2026-12-16",
     57
+   ],
+   [
+    "2026-12-17",
+    57
    ]
   ],
   "3078150": [
-   [
-    "2026-12-03",
-    93
-   ],
    [
     "2026-12-04",
     93
@@ -154063,6 +154086,10 @@
    ],
    [
     "2026-12-16",
+    93
+   ],
+   [
+    "2026-12-17",
     93
    ]
   ],
@@ -154194,13 +154221,13 @@
    [
     "2026-12-16",
     61
+   ],
+   [
+    "2026-12-17",
+    61
    ]
   ],
   "3230960": [
-   [
-    "2026-12-03",
-    46
-   ],
    [
     "2026-12-04",
     46
@@ -154252,13 +154279,13 @@
    [
     "2026-12-16",
     34
+   ],
+   [
+    "2026-12-17",
+    34
    ]
   ],
   "3255110": [
-   [
-    "2026-12-03",
-    45
-   ],
    [
     "2026-12-04",
     45
@@ -154310,13 +154337,13 @@
    [
     "2026-12-16",
     49
+   ],
+   [
+    "2026-12-17",
+    49
    ]
   ],
   "3281420": [
-   [
-    "2026-12-03",
-    69
-   ],
    [
     "2026-12-04",
     70
@@ -154368,13 +154395,13 @@
    [
     "2026-12-16",
     78
+   ],
+   [
+    "2026-12-17",
+    78
    ]
   ],
   "3283240": [
-   [
-    "2026-12-03",
-    79
-   ],
    [
     "2026-12-04",
     80
@@ -154426,13 +154453,13 @@
    [
     "2026-12-16",
     88
+   ],
+   [
+    "2026-12-17",
+    88
    ]
   ],
   "3292470": [
-   [
-    "2026-12-03",
-    19
-   ],
    [
     "2026-12-04",
     19
@@ -154484,13 +154511,13 @@
    [
     "2026-12-16",
     20
+   ],
+   [
+    "2026-12-17",
+    20
    ]
   ],
   "3337850": [
-   [
-    "2026-12-03",
-    60
-   ],
    [
     "2026-12-04",
     60
@@ -154542,13 +154569,13 @@
    [
     "2026-12-16",
     69
+   ],
+   [
+    "2026-12-17",
+    69
    ]
   ],
   "3371050": [
-   [
-    "2026-12-03",
-    61
-   ],
    [
     "2026-12-04",
     61
@@ -154600,13 +154627,13 @@
    [
     "2026-12-16",
     65
+   ],
+   [
+    "2026-12-17",
+    66
    ]
   ],
   "3517740": [
-   [
-    "2026-12-03",
-    54
-   ],
    [
     "2026-12-04",
     54
@@ -154658,13 +154685,13 @@
    [
     "2026-12-16",
     58
+   ],
+   [
+    "2026-12-17",
+    58
    ]
   ],
   "3558670": [
-   [
-    "2026-12-03",
-    18
-   ],
    [
     "2026-12-04",
     18
@@ -154716,13 +154743,13 @@
    [
     "2026-12-16",
     18
+   ],
+   [
+    "2026-12-17",
+    18
    ]
   ],
   "3642910": [
-   [
-    "2026-12-03",
-    56
-   ],
    [
     "2026-12-04",
     56
@@ -154774,13 +154801,13 @@
    [
     "2026-12-16",
     60
+   ],
+   [
+    "2026-12-17",
+    60
    ]
   ],
   "3669200": [
-   [
-    "2026-12-03",
-    89
-   ],
    [
     "2026-12-04",
     89
@@ -154832,13 +154859,13 @@
    [
     "2026-12-16",
     98
+   ],
+   [
+    "2026-12-17",
+    98
    ]
   ],
   "3710600": [
-   [
-    "2026-12-03",
-    20
-   ],
    [
     "2026-12-04",
     20
@@ -154890,13 +154917,13 @@
    [
     "2026-12-16",
     22
+   ],
+   [
+    "2026-12-17",
+    22
    ]
   ],
   "3714800": [
-   [
-    "2026-12-03",
-    84
-   ],
    [
     "2026-12-04",
     85
@@ -154948,13 +154975,13 @@
    [
     "2026-12-16",
     86
+   ],
+   [
+    "2026-12-17",
+    86
    ]
   ],
   "3727390": [
-   [
-    "2026-12-03",
-    17
-   ],
    [
     "2026-12-04",
     17
@@ -155006,13 +155033,13 @@
    [
     "2026-12-16",
     19
+   ],
+   [
+    "2026-12-17",
+    19
    ]
   ],
   "3788800": [
-   [
-    "2026-12-03",
-    75
-   ],
    [
     "2026-12-04",
     75
@@ -155064,13 +155091,13 @@
    [
     "2026-12-16",
     79
+   ],
+   [
+    "2026-12-17",
+    79
    ]
   ],
   "3864580": [
-   [
-    "2026-12-03",
-    47
-   ],
    [
     "2026-12-04",
     47
@@ -155122,6 +155149,10 @@
    [
     "2026-12-16",
     51
+   ],
+   [
+    "2026-12-17",
+    51
    ]
   ],
   "388860": [
@@ -155148,13 +155179,13 @@
    [
     "2026-12-16",
     54
+   ],
+   [
+    "2026-12-17",
+    54
    ]
   ],
   "3978820": [
-   [
-    "2026-12-03",
-    32
-   ],
    [
     "2026-12-04",
     32
@@ -155206,6 +155237,10 @@
    [
     "2026-12-16",
     33
+   ],
+   [
+    "2026-12-17",
+    33
    ]
   ],
   "4029400": [
@@ -155232,13 +155267,13 @@
    [
     "2026-12-16",
     37
+   ],
+   [
+    "2026-12-17",
+    37
    ]
   ],
   "4031890": [
-   [
-    "2026-12-03",
-    74
-   ],
    [
     "2026-12-04",
     74
@@ -155289,6 +155324,10 @@
    ],
    [
     "2026-12-16",
+    80
+   ],
+   [
+    "2026-12-17",
     80
    ]
   ],
@@ -155348,10 +155387,6 @@
   ],
   "4095380": [
    [
-    "2026-12-03",
-    11
-   ],
-   [
     "2026-12-04",
     11
    ],
@@ -155401,6 +155436,10 @@
    ],
    [
     "2026-12-16",
+    10
+   ],
+   [
+    "2026-12-17",
     10
    ]
   ],
@@ -155464,10 +155503,6 @@
   ],
   "4199910": [
    [
-    "2026-12-03",
-    7
-   ],
-   [
     "2026-12-04",
     7
    ],
@@ -155518,13 +155553,13 @@
    [
     "2026-12-16",
     7
+   ],
+   [
+    "2026-12-17",
+    7
    ]
   ],
   "4228810": [
-   [
-    "2026-12-03",
-    72
-   ],
    [
     "2026-12-04",
     69
@@ -155576,6 +155611,10 @@
    [
     "2026-12-16",
     70
+   ],
+   [
+    "2026-12-17",
+    70
    ]
   ],
   "4231510": [
@@ -155598,13 +155637,13 @@
    [
     "2026-12-16",
     66
+   ],
+   [
+    "2026-12-17",
+    64
    ]
   ],
   "4258290": [
-   [
-    "2026-12-03",
-    88
-   ],
    [
     "2026-12-04",
     88
@@ -155656,13 +155695,13 @@
    [
     "2026-12-16",
     96
+   ],
+   [
+    "2026-12-17",
+    96
    ]
   ],
   "4260840": [
-   [
-    "2026-12-03",
-    48
-   ],
    [
     "2026-12-04",
     48
@@ -155713,6 +155752,10 @@
    ],
    [
     "2026-12-16",
+    52
+   ],
+   [
+    "2026-12-17",
     52
    ]
   ],
@@ -155776,10 +155819,6 @@
   ],
   "4354570": [
    [
-    "2026-12-03",
-    42
-   ],
-   [
     "2026-12-04",
     41
    ],
@@ -155830,13 +155869,13 @@
    [
     "2026-12-16",
     40
+   ],
+   [
+    "2026-12-17",
+    40
    ]
   ],
   "4369620": [
-   [
-    "2026-12-03",
-    92
-   ],
    [
     "2026-12-04",
     92
@@ -155888,19 +155927,23 @@
    [
     "2026-12-16",
     97
+   ],
+   [
+    "2026-12-17",
+    97
    ]
   ],
   "4377440": [
    [
     "2026-12-16",
     99
+   ],
+   [
+    "2026-12-17",
+    99
    ]
   ],
   "4534960": [
-   [
-    "2026-12-03",
-    2
-   ],
    [
     "2026-12-04",
     2
@@ -155952,13 +155995,13 @@
    [
     "2026-12-16",
     2
+   ],
+   [
+    "2026-12-17",
+    2
    ]
   ],
   "4614080": [
-   [
-    "2026-12-03",
-    91
-   ],
    [
     "2026-12-04",
     91
@@ -156010,13 +156053,13 @@
    [
     "2026-12-16",
     100
+   ],
+   [
+    "2026-12-17",
+    100
    ]
   ],
   "4743930": [
-   [
-    "2026-12-03",
-    37
-   ],
    [
     "2026-12-04",
     37
@@ -156068,13 +156111,13 @@
    [
     "2026-12-16",
     41
+   ],
+   [
+    "2026-12-17",
+    41
    ]
   ],
   "4767480": [
-   [
-    "2026-12-03",
-    73
-   ],
    [
     "2026-12-04",
     73
@@ -156126,13 +156169,13 @@
    [
     "2026-12-16",
     67
+   ],
+   [
+    "2026-12-17",
+    67
    ]
   ],
   "4814120": [
-   [
-    "2026-12-03",
-    71
-   ],
    [
     "2026-12-04",
     71
@@ -156184,13 +156227,13 @@
    [
     "2026-12-16",
     35
+   ],
+   [
+    "2026-12-17",
+    35
    ]
   ],
   "4824610": [
-   [
-    "2026-12-03",
-    6
-   ],
    [
     "2026-12-04",
     6
@@ -156242,13 +156285,13 @@
    [
     "2026-12-16",
     5
+   ],
+   [
+    "2026-12-17",
+    5
    ]
   ],
   "4915700": [
-   [
-    "2026-12-03",
-    64
-   ],
    [
     "2026-12-04",
     64
@@ -156300,13 +156343,13 @@
    [
     "2026-12-16",
     62
+   ],
+   [
+    "2026-12-17",
+    62
    ]
   ],
   "5072600": [
-   [
-    "2026-12-03",
-    25
-   ],
    [
     "2026-12-04",
     24
@@ -156357,6 +156400,10 @@
    ],
    [
     "2026-12-16",
+    26
+   ],
+   [
+    "2026-12-17",
     26
    ]
   ],
@@ -156437,6 +156484,10 @@
    ],
    [
     "2026-12-16",
+    12
+   ],
+   [
+    "2026-12-17",
     12
    ]
   ]
