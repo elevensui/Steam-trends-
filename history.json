@@ -50386,6 +50386,33 @@
    "released": "2026-11-13",
    "type": "game"
   },
+  "4658470": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Goldfish Simulator: “Endless Move” is a meditative idle goldfish simulation game. The goldfish react as if they were alive, and their movements are realistic and elegant.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Goldfish Simulator",
+   "price": "£1.07",
+   "released": "2026-12-19",
+   "type": "game"
+  },
   "4658530": {
    "adult": false,
    "categories": [
@@ -59328,6 +59355,37 @@
    "name": "Dakota Keys and the Secret of the Ancients",
    "price": "£13.85",
    "released": "2026-12-14",
+   "type": "game"
+  },
+  "4864730": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [
+    "5788530"
+   ],
+   "desc": "Stack your cart to the absolute limit and conquer a massive high-rise apartment! OVERLOADED: Tower Delivery is a chaotic physics-based delivery simulator. Balance fragile packages like Tetris, beat the unforgiving clock, and avoid corporate fines. Survive the daily grind solo or in co-op!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Early Access"
+   ],
+   "name": "OVERLOADED: Tower Delivery",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4865260": {
@@ -89888,6 +89946,33 @@
    "released": null,
    "type": "game"
   },
+  "5267460": {
+   "adult": false,
+   "categories": [
+    "Adjustable Text Size",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Touch Only Option"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Manabit is a complete design studio for real artists, heavily focused on pixel artists and game designers. It takes a modern approach to digital drawing, with a non-destructive workflow, brushes, stages, a hue shifter and fully editable shapes. Unbind yourself from creative limits.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Animation & Modeling",
+    "Design & Illustration",
+    "Game Development"
+   ],
+   "name": "Manabit",
+   "price": "£10.65",
+   "released": "2026-12-19",
+   "type": "game"
+  },
   "5267840": {
    "adult": false,
    "categories": [
@@ -104373,6 +104458,35 @@
    "released": "2026-11-16",
    "type": "game"
   },
+  "5404700": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "5451720"
+   ],
+   "desc": "Puzzle Realms is a indie 3d first person puzzle game with huge maps. Players must engage their minds to decipher intricate puzzles and unlock the portal to the next mysterious world. Prepare for a journey of logic, discovery, and wonder as you progress through each beautifully crafted realm.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Puzzle Realms",
+   "price": "£1.79",
+   "released": "2026-12-20",
+   "type": "game"
+  },
   "5404780": {
    "adult": false,
    "categories": [
@@ -106460,6 +106574,37 @@
    "name": "The Friendly Monster",
    "price": "",
    "released": "2026-11-14",
+   "type": "game"
+  },
+  "5422310": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Full controller support",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Input API Support",
+    "Stereo Sound",
+    "Subtitle Options",
+    "Surround Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A short, oddball first-person cleanup game about unburying a lonely gamer girl from her own garbage. Throw out trash, upgrade your suction gun, and poke around her room while she talks, complains, and slowly lets her guard down. Crude humor, strange things to find, and someone to hang out with.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Unbury the Gamer Girl",
+   "price": "£3.35",
+   "released": "2026-12-19",
    "type": "game"
   },
   "5422550": {
@@ -112906,6 +113051,32 @@
    "name": "賴瑞的調酒研究室",
    "price": "£2.15",
    "released": "2026-11-17",
+   "type": "game"
+  },
+  "5466790": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Say “congrats” with a slap! Get together as wobbly characters and celebrate the guest of honor with a slap. A simple online party game anyone can jump into for birthdays, anniversaries, and streaming milestones.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "HappyBirthdayOnline",
+   "price": "£0.80",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5467080": {
@@ -135306,6 +135477,40 @@
    "released": null,
    "type": "game"
   },
+  "5608760": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Subtitle Options",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A cozy pixel-art incremental game about a tiny crew with a big job. Hire Pixlings to haul, conjure and stomp pixels out of the creator, unlock 77 upgrades across a sprawling shop map, and turn every pixel you deliver into a painting worth hanging.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Pixel Pushers",
+   "price": "£1.52",
+   "released": "2026-12-20",
+   "type": "game"
+  },
   "5609010": {
    "adult": true,
    "categories": [
@@ -137449,8 +137654,8 @@
   "5634320": {
    "adult": false,
    "categories": [],
-   "checked": "2026-12-07",
-   "coming_soon": true,
+   "checked": "2026-12-20",
+   "coming_soon": false,
    "demo_ids": [],
    "desc": "A hand-drawn Windows desktop pet with nine animated moods. Let your little horse work, relax or dream in a corner of your screen. Drag it to turn it into a bee-horse that flies in the direction of your mouse, then release to return to its previous mood.",
    "free": true,
@@ -137462,7 +137667,7 @@
    ],
    "name": "小马",
    "price": "",
-   "released": null,
+   "released": "2026-12-20",
    "type": "game"
   },
   "5634570": {
@@ -138658,6 +138863,31 @@
    "skip": true,
    "type": "dlc"
   },
+  "5652830": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "An erotic VISUAL NOVEL with stunning HD visuals and steamy ANIMATIONS. A cheating housewife seduces a handsome stranger at the Spa.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Sex Story - Cheating Hotwife",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5652860": {
    "adult": false,
    "categories": [
@@ -138768,6 +138998,29 @@
    "name": "NEONOVA Puzzle: Pink",
    "price": "£1.43",
    "released": "2026-12-09",
+   "type": "game"
+  },
+  "5654500": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "The third and by far the most immersive version of the most successfully dinosaur sex simulator. Get hands on with an anthropomorphic tyrannosaurs rex!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Mutant Alley 3",
+   "price": "£6.69",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5655000": {
@@ -140155,6 +140408,35 @@
    "released": null,
    "type": "game"
   },
+  "5672410": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Join Power Link Co., as a fresh recruit and help the residents of Volt City power up every appliance! Drag, connect, and plan your way through 60 handcrafted levels — from cozy warm-ups to mind-bending puzzles. No timers, no pressure. Just pure wiring satisfaction.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "Plug the strip",
+   "price": "£1.52",
+   "released": "2026-12-20",
+   "type": "game"
+  },
   "5672650": {
    "adult": false,
    "categories": [
@@ -140190,6 +140472,26 @@
    "name": "Summit's Wrong",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5673250": {
+   "adult": false,
+   "categories": [
+    "Steam Cloud"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Window Engine is a Windows multi-window preview and switching utility with native DWM thumbnails and global hotkeys for viewing, arranging, and switching windows quickly.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Utilities"
+   ],
+   "name": "Window Engine",
+   "price": "£1.59",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5673600": {
@@ -140241,6 +140543,31 @@
    "name": "A WEEK TO REMEMBER",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5676100": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Crownibble is a fantasy real-time strategy game on hex-tile islands. Build a deck, recruit and merge troops, then capture land and castles. Challenge a rival in online 1v1 or try humans, orcs, elves, and dwarves in solo AI skirmishes.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "Crownibble",
+   "price": "",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5676670": {
@@ -141331,6 +141658,33 @@
    "name": "Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5771400": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "5821840"
+   ],
+   "desc": "Spin the reels to forge elemental blades, then level them up at the anvil. Tip the odds with Arcana cards, discover all 157 weapons, and send a hero and his companions on expeditions armed with swords you forged.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "슬롯 포지 (Slot Forge)",
+   "price": "£2.39",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5775060": {
@@ -143709,7 +144063,7 @@
    ],
    [
     "2026-12-20",
-    32
+    26
    ]
   ],
   "1813640": [
@@ -143943,7 +144297,7 @@
    ],
    [
     "2026-12-20",
-    13021
+    21106
    ]
   ],
   "2292800": [
@@ -144043,7 +144397,7 @@
    ],
    [
     "2026-12-20",
-    2
+    5
    ]
   ],
   "2471390": [
@@ -145505,7 +145859,7 @@
    ],
    [
     "2026-12-20",
-    27
+    19
    ]
   ],
   "3870940": [
@@ -146135,7 +146489,7 @@
    ],
    [
     "2026-12-20",
-    44255
+    49612
    ]
   ],
   "4118150": [
@@ -146273,7 +146627,7 @@
    ],
    [
     "2026-12-20",
-    581
+    802
    ]
   ],
   "4150110": [
@@ -146317,7 +146671,7 @@
    ],
    [
     "2026-12-20",
-    26632
+    33772
    ]
   ],
   "4155330": [
@@ -146611,7 +146965,7 @@
    ],
    [
     "2026-12-20",
-    164921
+    345082
    ]
   ],
   "4269330": [
@@ -146793,7 +147147,7 @@
    ],
    [
     "2026-12-20",
-    102
+    205
    ]
   ],
   "4308270": [
@@ -146955,7 +147309,7 @@
    ],
    [
     "2026-12-20",
-    41404
+    47815
    ]
   ],
   "4350100": [
@@ -147313,7 +147667,7 @@
    ],
    [
     "2026-12-20",
-    450
+    568
    ]
   ],
   "4427280": [
@@ -147769,7 +148123,7 @@
    ],
    [
     "2026-12-20",
-    1
+    5
    ]
   ],
   "4522450": [
@@ -147861,7 +148215,7 @@
    ],
    [
     "2026-12-20",
-    35702
+    65213
    ]
   ],
   "4530570": [
@@ -148089,7 +148443,7 @@
    ],
    [
     "2026-12-20",
-    27
+    41
    ]
   ],
   "4560830": [
@@ -148269,7 +148623,7 @@
    ],
    [
     "2026-12-20",
-    2
+    5
    ]
   ],
   "4591820": [
@@ -148577,7 +148931,7 @@
   "4630030": [
    [
     "2026-12-20",
-    4
+    7
    ]
   ],
   "4633500": [
@@ -148647,7 +149001,7 @@
    ],
    [
     "2026-12-20",
-    88
+    161
    ]
   ],
   "4636160": [
@@ -148825,6 +149179,12 @@
    ],
    [
     "2026-12-07",
+    0
+   ]
+  ],
+  "4658470": [
+   [
+    "2026-12-20",
     0
    ]
   ],
@@ -149153,7 +149513,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "4702440": [
@@ -149735,7 +150095,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "4788370": [
@@ -149871,7 +150231,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "4808180": [
@@ -150181,7 +150541,7 @@
    ],
    [
     "2026-12-20",
-    2
+    1
    ]
   ],
   "4857010": [
@@ -151385,7 +151745,7 @@
    ],
    [
     "2026-12-20",
-    116
+    205
    ]
   ],
   "4993790": [
@@ -151545,7 +151905,7 @@
    ],
    [
     "2026-12-20",
-    376
+    587
    ]
   ],
   "5008820": [
@@ -152129,7 +152489,7 @@
    ],
    [
     "2026-12-20",
-    8
+    14
    ]
   ],
   "5070720": [
@@ -152823,7 +153183,7 @@
    ],
    [
     "2026-12-20",
-    0
+    2
    ]
   ],
   "5132110": [
@@ -154437,7 +154797,7 @@
    ],
    [
     "2026-12-20",
-    38
+    92
    ]
   ],
   "5222820": [
@@ -154487,7 +154847,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5228390": [
@@ -154719,7 +155079,7 @@
    ],
    [
     "2026-12-20",
-    11447
+    15782
    ]
   ],
   "5246820": [
@@ -155026,6 +155386,12 @@
    [
     "2026-12-01",
     82
+   ]
+  ],
+  "5267460": [
+   [
+    "2026-12-20",
+    2
    ]
   ],
   "5268440": [
@@ -155695,7 +156061,7 @@
    ],
    [
     "2026-12-20",
-    5
+    3
    ]
   ],
   "5311780": [
@@ -155729,7 +156095,7 @@
    ],
    [
     "2026-12-20",
-    2
+    0
    ]
   ],
   "5312350": [
@@ -156105,7 +156471,7 @@
    ],
    [
     "2026-12-20",
-    14616
+    24891
    ]
   ],
   "5335860": [
@@ -156513,7 +156879,7 @@
    ],
    [
     "2026-12-20",
-    3
+    4
    ]
   ],
   "5350720": [
@@ -156617,7 +156983,7 @@
    ],
    [
     "2026-12-20",
-    14
+    25
    ]
   ],
   "5356280": [
@@ -157103,7 +157469,7 @@
    ],
    [
     "2026-12-20",
-    20
+    48
    ]
   ],
   "5377070": [
@@ -157598,6 +157964,12 @@
     0
    ]
   ],
+  "5404700": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5404780": [
    [
     "2026-11-25",
@@ -157872,6 +158244,12 @@
    [
     "2026-12-01",
     50
+   ]
+  ],
+  "5422310": [
+   [
+    "2026-12-20",
+    0
    ]
   ],
   "5422550": [
@@ -158540,6 +158918,12 @@
     1
    ]
   ],
+  "5466790": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5467080": [
    [
     "2026-11-21",
@@ -158863,7 +159247,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5477240": [
@@ -158983,7 +159367,7 @@
   "5482030": [
    [
     "2026-12-20",
-    3
+    1
    ]
   ],
   "5482210": [
@@ -159921,7 +160305,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5530840": [
@@ -160831,7 +161215,7 @@
    ],
    [
     "2026-12-20",
-    15
+    22
    ]
   ],
   "5570390": [
@@ -161317,7 +161701,7 @@
    ],
    [
     "2026-12-20",
-    1135
+    1570
    ]
   ],
   "5586770": [
@@ -161880,6 +162264,12 @@
     1
    ]
   ],
+  "5608760": [
+   [
+    "2026-12-20",
+    3
+   ]
+  ],
   "5609070": [
    [
     "2026-12-06",
@@ -162212,6 +162602,12 @@
     0
    ]
   ],
+  "5634320": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5636030": [
    [
     "2026-12-17",
@@ -162396,6 +162792,12 @@
     0
    ]
   ],
+  "5654500": [
+   [
+    "2026-12-20",
+    4
+   ]
+  ],
   "5655130": [
    [
     "2026-12-18",
@@ -162576,6 +162978,24 @@
     1
    ]
   ],
+  "5672410": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
+  "5673250": [
+   [
+    "2026-12-20",
+    2
+   ]
+  ],
+  "5676100": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5676670": [
    [
     "2026-12-18",
@@ -162627,12 +163047,16 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5686440": [
    [
     "2026-12-19",
+    0
+   ],
+   [
+    "2026-12-20",
     0
    ]
   ],
@@ -162663,7 +163087,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5697320": [
@@ -162712,6 +163136,12 @@
     0
    ]
   ],
+  "5771400": [
+   [
+    "2026-12-20",
+    2
+   ]
+  ],
   "5775060": [
    [
     "2026-12-18",
@@ -162730,6 +163160,12 @@
    [
     "2026-12-17",
     21
+   ]
+  ],
+  "5788530": [
+   [
+    "2026-12-20",
+    0
    ]
   ],
   "5791470": [
@@ -162781,7 +163217,7 @@
    ],
    [
     "2026-12-20",
-    143
+    172
    ]
   ],
   "590660": [
@@ -163491,7 +163927,7 @@
    ],
    [
     "2026-12-20",
-    91
+    92
    ]
   ],
   "1637460": [
@@ -163533,7 +163969,7 @@
    ],
    [
     "2026-12-20",
-    80
+    79
    ]
   ],
   "1667040": [
@@ -167575,7 +168011,7 @@
    ],
    [
     "2026-12-20",
-    79
+    80
    ]
   ],
   "3864580": [
@@ -168433,7 +168869,7 @@
    ],
    [
     "2026-12-20",
-    92
+    91
    ]
   ],
   "4534960": [
