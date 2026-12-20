@@ -3520,6 +3520,30 @@
    "released": null,
    "type": "game"
   },
+  "1375140": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "2407220"
+   ],
+   "desc": "Harness the power of Bridgemancy in this wholesome puzzle adventure. To rescue the citizens of Dolion, you must salvage materials, conjure bridges, and create escape routes for the townspeople. Just be sure not to block their path! Can you muster the magic, logic, and wit needed to save the kingdom?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "The BridgeMancer",
+   "price": "£5.51",
+   "released": "2026-12-19",
+   "type": "game"
+  },
   "1407200": {
    "adult": false,
    "categories": [
@@ -33650,6 +33674,37 @@
    "released": "2026-11-12",
    "type": "game"
   },
+  "4138540": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Subtitle Options",
+    "Touch Only Option",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "5377650"
+   ],
+   "desc": "You are the High Command. Guide generals as they send soldiers through wartime trenches, make agonizing strategic choices, learn from campaign outcomes, and build a lasting legacy across many fronts.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "RPG",
+    "Strategy"
+   ],
+   "name": "Stuck in a Trench",
+   "price": "£4.91",
+   "released": "2026-12-19",
+   "type": "game"
+  },
   "4138760": {
    "adult": true,
    "categories": [
@@ -54086,6 +54141,37 @@
    "name": "The Last Deadline",
    "price": "",
    "released": "2026-11-26",
+   "type": "game"
+  },
+  "4751230": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Partial Controller Support",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Finish Your Meatballs! is a galactic double stick shooter inspired in old classic arcade games. ¡Defeat multiple enemies and surpass your friends and THE WORLD with your best scores in various game modes!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual"
+   ],
+   "name": "Finish Your Meatballs!",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4753720": {
@@ -107401,6 +107487,30 @@
    "released": "2026-12-18",
    "type": "game"
   },
+  "5427970": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Pack Fever is an incremental card pack game. Open packs, collect rare foil cards, sell duplicates, and reinvest in upgrades. Unlock eight pack types and an auto-opening helper, then fill your collection one card at a time.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "Pack Fever",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5428780": {
    "adult": false,
    "categories": [
@@ -115697,6 +115807,33 @@
    "released": "2026-11-20",
    "type": "game"
   },
+  "5482030": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Choose two of five classes in a single-player loot ARPG steeped in Chinese folklore. Pair sword strikes with thunder, hunt bosses for legendary gear and push deeper into the Yellow Springs Rift. For a shorter run, defend the Everlamp through five watches of the night in Lamp Vigil.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Everlamp",
+   "price": "£6.55",
+   "released": "2026-12-19",
+   "type": "game"
+  },
   "5482190": {
    "adult": false,
    "categories": [
@@ -118689,6 +118826,23 @@
    "price": "",
    "released": null,
    "type": "game"
+  },
+  "5499730": {
+   "adult": false,
+   "categories": [],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "The soundtrack for the bug game Ashes of the Swarm.",
+   "free": false,
+   "fullgame": "5423040",
+   "fullgame_name": "Ashes of the Swarm",
+   "genres": [],
+   "name": "Ashes of the Swarm Soundtrack",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "music"
   },
   "5499750": {
    "adult": false,
@@ -137238,6 +137392,32 @@
    "released": "2026-12-17",
    "type": "game"
   },
+  "5633030": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A solo, time-looping Werewolf card game with deckbuilding. At an academy for streamers, someone may get canceled every night. Stay quiet, or play a card to cut in. Those are your only two buttons. Debate with 14 streamers, earn their trust, and relive the same morning until the truth comes out.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Card Werewolf: Buzzrow Academy",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5633640": {
    "adult": false,
    "categories": [
@@ -138477,6 +138657,49 @@
    "released": null,
    "skip": true,
    "type": "dlc"
+  },
+  "5652860": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Shared/Split Screen PvP",
+    "Co-op",
+    "Online Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Cross-Platform Multiplayer",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A push-your-luck dwarven roguelite for 1–6 players! Secretly vote at every doorway: push deeper for boss relics, or ditch in the minecart to heist the floor gold and build a vault you can swim in!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Strategy"
+   ],
+   "name": "Delve & Ditch",
+   "price": "",
+   "released": null,
+   "type": "game"
   },
   "5653540": {
    "adult": false,
@@ -140445,6 +140668,29 @@
    ],
    "name": "MischKartell",
    "price": "£3.35",
+   "released": "2026-12-19",
+   "type": "game"
+  },
+  "5687000": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "An interactive story about feelings that never went away. You play as Fine and dive into her past. Along the way, you'll discover origami that hold small secrets – and more. You decide how it ends.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual"
+   ],
+   "name": "Folding to you",
+   "price": "£3.77",
    "released": "2026-12-19",
    "type": "game"
   },
@@ -143308,6 +143554,12 @@
     34
    ]
   ],
+  "1375140": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "1419970": [
    [
     "2026-11-23",
@@ -143457,7 +143709,7 @@
    ],
    [
     "2026-12-20",
-    26
+    32
    ]
   ],
   "1813640": [
@@ -143691,7 +143943,7 @@
    ],
    [
     "2026-12-20",
-    15800
+    13021
    ]
   ],
   "2292800": [
@@ -143791,7 +144043,7 @@
    ],
    [
     "2026-12-20",
-    7
+    2
    ]
   ],
   "2471390": [
@@ -145253,7 +145505,7 @@
    ],
    [
     "2026-12-20",
-    10
+    27
    ]
   ],
   "3870940": [
@@ -145883,7 +146135,7 @@
    ],
    [
     "2026-12-20",
-    19609
+    44255
    ]
   ],
   "4118150": [
@@ -145943,6 +146195,12 @@
   "4136550": [
    [
     "2026-11-23",
+    0
+   ]
+  ],
+  "4138540": [
+   [
+    "2026-12-20",
     0
    ]
   ],
@@ -146015,7 +146273,7 @@
    ],
    [
     "2026-12-20",
-    726
+    581
    ]
   ],
   "4150110": [
@@ -146059,7 +146317,7 @@
    ],
    [
     "2026-12-20",
-    18728
+    26632
    ]
   ],
   "4155330": [
@@ -146353,7 +146611,7 @@
    ],
    [
     "2026-12-20",
-    244805
+    164921
    ]
   ],
   "4269330": [
@@ -146535,7 +146793,7 @@
    ],
    [
     "2026-12-20",
-    144
+    102
    ]
   ],
   "4308270": [
@@ -146697,7 +146955,7 @@
    ],
    [
     "2026-12-20",
-    22053
+    41404
    ]
   ],
   "4350100": [
@@ -146863,7 +147121,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "4395610": [
@@ -147055,7 +147313,7 @@
    ],
    [
     "2026-12-20",
-    452
+    450
    ]
   ],
   "4427280": [
@@ -147511,7 +147769,7 @@
    ],
    [
     "2026-12-20",
-    4
+    1
    ]
   ],
   "4522450": [
@@ -147603,7 +147861,7 @@
    ],
    [
     "2026-12-20",
-    28473
+    35702
    ]
   ],
   "4530570": [
@@ -147831,7 +148089,7 @@
    ],
    [
     "2026-12-20",
-    30
+    27
    ]
   ],
   "4560830": [
@@ -148011,7 +148269,7 @@
    ],
    [
     "2026-12-20",
-    1
+    2
    ]
   ],
   "4591820": [
@@ -148389,7 +148647,7 @@
    ],
    [
     "2026-12-20",
-    68
+    88
    ]
   ],
   "4636160": [
@@ -148415,7 +148673,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "4637120": [
@@ -148895,7 +149153,7 @@
    ],
    [
     "2026-12-20",
-    3
+    1
    ]
   ],
   "4702440": [
@@ -149135,6 +149393,10 @@
   "4734080": [
    [
     "2026-12-18",
+    0
+   ],
+   [
+    "2026-12-20",
     0
    ]
   ],
@@ -149609,7 +149871,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "4808180": [
@@ -149919,7 +150181,7 @@
    ],
    [
     "2026-12-20",
-    1
+    2
    ]
   ],
   "4857010": [
@@ -150967,7 +151229,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "4980300": [
@@ -150977,7 +151239,7 @@
    ],
    [
     "2026-12-20",
-    0
+    2
    ]
   ],
   "4980420": [
@@ -151123,7 +151385,7 @@
    ],
    [
     "2026-12-20",
-    45
+    116
    ]
   ],
   "4993790": [
@@ -151283,7 +151545,7 @@
    ],
    [
     "2026-12-20",
-    529
+    376
    ]
   ],
   "5008820": [
@@ -151867,7 +152129,7 @@
    ],
    [
     "2026-12-20",
-    19
+    8
    ]
   ],
   "5070720": [
@@ -152229,7 +152491,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5106680": [
@@ -152403,7 +152665,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5126340": [
@@ -152561,7 +152823,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5132110": [
@@ -153499,7 +153761,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5189870": [
@@ -154175,7 +154437,7 @@
    ],
    [
     "2026-12-20",
-    32
+    38
    ]
   ],
   "5222820": [
@@ -154225,7 +154487,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5228390": [
@@ -154397,7 +154659,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5242610": [
@@ -154457,7 +154719,7 @@
    ],
    [
     "2026-12-20",
-    11749
+    11447
    ]
   ],
   "5246820": [
@@ -154949,7 +155211,7 @@
    ],
    [
     "2026-12-20",
-    6
+    4
    ]
   ],
   "5278970": [
@@ -155433,7 +155695,7 @@
    ],
    [
     "2026-12-20",
-    0
+    5
    ]
   ],
   "5311780": [
@@ -155467,7 +155729,7 @@
    ],
    [
     "2026-12-20",
-    0
+    2
    ]
   ],
   "5312350": [
@@ -155843,7 +156105,7 @@
    ],
    [
     "2026-12-20",
-    20147
+    14616
    ]
   ],
   "5335860": [
@@ -155895,7 +156157,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5337610": [
@@ -156251,7 +156513,7 @@
    ],
    [
     "2026-12-20",
-    8
+    3
    ]
   ],
   "5350720": [
@@ -156355,7 +156617,7 @@
    ],
    [
     "2026-12-20",
-    13
+    14
    ]
   ],
   "5356280": [
@@ -156841,7 +157103,7 @@
    ],
    [
     "2026-12-20",
-    24
+    20
    ]
   ],
   "5377070": [
@@ -158601,7 +158863,7 @@
    ],
    [
     "2026-12-20",
-    3
+    1
    ]
   ],
   "5477240": [
@@ -158716,6 +158978,12 @@
    [
     "2026-11-20",
     0
+   ]
+  ],
+  "5482030": [
+   [
+    "2026-12-20",
+    3
    ]
   ],
   "5482210": [
@@ -159653,7 +159921,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5530840": [
@@ -160563,7 +160831,7 @@
    ],
    [
     "2026-12-20",
-    13
+    15
    ]
   ],
   "5570390": [
@@ -161049,7 +161317,7 @@
    ],
    [
     "2026-12-20",
-    1185
+    1135
    ]
   ],
   "5586770": [
@@ -162253,7 +162521,7 @@
   "5666520": [
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5667540": [
@@ -162368,6 +162636,12 @@
     0
    ]
   ],
+  "5687000": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5692010": [
    [
     "2026-12-19",
@@ -162375,7 +162649,7 @@
    ],
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5692080": [
@@ -162389,7 +162663,7 @@
    ],
    [
     "2026-12-20",
-    2
+    0
    ]
   ],
   "5697320": [
@@ -162507,7 +162781,7 @@
    ],
    [
     "2026-12-20",
-    77
+    143
    ]
   ],
   "590660": [
@@ -163839,7 +164113,7 @@
    ],
    [
     "2026-12-20",
-    30
+    32
    ]
   ],
   "1952620": [
@@ -167011,7 +167285,7 @@
    ],
    [
     "2026-12-20",
-    62
+    63
    ]
   ],
   "3669200": [
@@ -167501,7 +167775,7 @@
    ],
    [
     "2026-12-20",
-    32
+    31
    ]
   ],
   "4031890": [
@@ -167829,7 +168103,7 @@
    ],
    [
     "2026-12-20",
-    63
+    62
    ]
   ],
   "4258290": [
@@ -168449,7 +168723,7 @@
    ],
    [
     "2026-12-20",
-    31
+    30
    ]
   ],
   "4824610": [
