@@ -32660,6 +32660,40 @@
    "released": null,
    "type": "game"
   },
+  "4090280": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "5151500"
+   ],
+   "desc": "Feral Prince is an isometric action roguelite inspired by Korean folklore. Fight through the underworld, harvest souls from weakened enemies, and forge poker hands that change your next battle. Play solo or face eight co-op stages with up to four players online.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Feral Prince",
+   "price": "£8.47",
+   "released": "2026-12-20",
+   "type": "game"
+  },
   "4093130": {
    "adult": true,
    "categories": [
@@ -47074,6 +47108,37 @@
    "released": null,
    "type": "game"
   },
+  "4571160": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Touch Only Option",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [
+    "4625130"
+   ],
+   "desc": "Your towers don't fire a single shot. You block the horde with the lines between them. Deploy the right towers and mix diverse line synergies to craft your winning strategy. Classic tower defense, completely reinvented. Test your tactical limits against escalating waves.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Rainbow Tower Defense",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4572260": {
    "adult": false,
    "categories": [
@@ -55597,6 +55662,32 @@
    "name": "Zoocatchers",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "4782600": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "4960520"
+   ],
+   "desc": "A single-player, top-down 3D auto-looter set in a dark fantasy world. Explore dungeons, defeat enemies, collect randomized gear, and combine skills and equipment to create powerful builds. No complex controls or quick reflexes required.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Grindbound",
+   "price": "£1.69",
+   "released": "2026-12-20",
    "type": "game"
   },
   "4783310": {
@@ -78897,6 +78988,35 @@
    "released": null,
    "type": "game"
   },
+  "5115590": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Pull up a chair at a free, text-led trading sim. Try four practice modes, read candles and volume, and challenge a rival. Build one career as you practice, or follow The Last Shift, a short story about starting over.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "Crypto Market Rivals",
+   "price": "",
+   "released": "2026-12-20",
+   "type": "game"
+  },
   "5115930": {
    "adult": false,
    "categories": [
@@ -85677,6 +85797,30 @@
    "name": "Little Hamster: Find and Organize",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5199430": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "5199470"
+   ],
+   "desc": "Drive an armed snowplow through a possessed toy apocalypse. Shred enemy fire, crush corrupted Christmas toys, overheat outrageous weapons, and upgrade your machine across five escalating winter regions.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "PLOW",
+   "price": "£1.01",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5199510": {
@@ -102248,6 +102392,36 @@
    "name": "Shapeless",
    "price": "£4.42",
    "released": "2026-12-05",
+   "type": "game"
+  },
+  "5393340": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A cozy desktop companion and card collector. A little goblin lives above your taskbar. Your typing and clicks fill its meter, then it sneaks off and brings back booster packs. Rip them open, chase foil legendaries, fill your binder and decorate its yard",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Pack Goblin",
+   "price": "£3.29",
+   "released": "2026-12-20",
    "type": "game"
   },
   "5393560": {
@@ -122279,6 +122453,38 @@
    "released": "2026-12-01",
    "type": "game"
   },
+  "5518300": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "Steam Achievements",
+    "Full controller support",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": false,
+   "demo_ids": [
+    "5644820"
+   ],
+   "desc": "Bladestone is a dark fantasy action RPG combining tactical sword combat with overworld exploration. Master directional attacks, blocks, parries, and dodges, equip your knight with powerful weapons and armor, battle monsters and rival warriors, and seek three ancient Seals to save a fallen kingdom.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Bladestone: A Tale of Sword & Sorcery",
+   "price": "£6.35",
+   "released": "2026-12-20",
+   "type": "game"
+  },
   "5518570": {
    "adult": false,
    "categories": [
@@ -141384,6 +141590,33 @@
    "released": "2026-12-19",
    "type": "game"
   },
+  "5687050": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-20",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "In a rigged world where a slip drawn at birth locks your Luck Score forever, you drew zero: the God Curse. Climb the casino tower of Lucky Sky, survive four life-or-death table games per floor, and spend your own Luck through intimacy to turn cursed women into winners before the dice roll.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Strategy"
+   ],
+   "name": "Lucky Sky - Episode 1",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5688250": {
    "adult": false,
    "categories": [
@@ -144457,7 +144690,7 @@
    ],
    [
     "2026-12-20",
-    27
+    17
    ]
   ],
   "1813640": [
@@ -144691,7 +144924,7 @@
    ],
    [
     "2026-12-20",
-    22470
+    22150
    ]
   ],
   "2292800": [
@@ -144791,7 +145024,7 @@
    ],
    [
     "2026-12-20",
-    6
+    4
    ]
   ],
   "2471390": [
@@ -146253,7 +146486,7 @@
    ],
    [
     "2026-12-20",
-    12
+    6
    ]
   ],
   "3870940": [
@@ -146794,6 +147027,12 @@
     1
    ]
   ],
+  "4090280": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "4094490": [
    [
     "2026-12-06",
@@ -146883,7 +147122,7 @@
    ],
    [
     "2026-12-20",
-    14396
+    10190
    ]
   ],
   "4118150": [
@@ -147021,7 +147260,7 @@
    ],
    [
     "2026-12-20",
-    811
+    759
    ]
   ],
   "4150110": [
@@ -147065,7 +147304,7 @@
    ],
    [
     "2026-12-20",
-    18219
+    14333
    ]
   ],
   "4155330": [
@@ -147129,7 +147368,7 @@
    ],
    [
     "2026-12-20",
-    0
+    2
    ]
   ],
   "4173700": [
@@ -147359,7 +147598,7 @@
    ],
    [
     "2026-12-20",
-    425120
+    383465
    ]
   ],
   "4269330": [
@@ -147541,7 +147780,7 @@
    ],
    [
     "2026-12-20",
-    304
+    259
    ]
   ],
   "4308270": [
@@ -147703,7 +147942,7 @@
    ],
    [
     "2026-12-20",
-    21592
+    15341
    ]
   ],
   "4350100": [
@@ -148061,7 +148300,7 @@
    ],
    [
     "2026-12-20",
-    639
+    567
    ]
   ],
   "4427280": [
@@ -148521,7 +148760,7 @@
    ],
    [
     "2026-12-20",
-    3
+    6
    ]
   ],
   "4522450": [
@@ -148613,7 +148852,7 @@
    ],
    [
     "2026-12-20",
-    61172
+    57194
    ]
   ],
   "4530570": [
@@ -148841,7 +149080,7 @@
    ],
    [
     "2026-12-20",
-    35
+    31
    ]
   ],
   "4560830": [
@@ -149320,6 +149559,12 @@
     0
    ]
   ],
+  "4625130": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "4629450": [
    [
     "2026-12-01",
@@ -149399,7 +149644,7 @@
    ],
    [
     "2026-12-20",
-    174
+    116
    ]
   ],
   "4636160": [
@@ -149425,7 +149670,7 @@
    ],
    [
     "2026-12-20",
-    0
+    2
    ]
   ],
   "4637120": [
@@ -149911,7 +150156,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "4702440": [
@@ -150420,6 +150665,12 @@
     0
    ]
   ],
+  "4782600": [
+   [
+    "2026-12-20",
+    2
+   ]
+  ],
   "4784980": [
    [
     "2026-12-03",
@@ -150493,7 +150744,7 @@
    ],
    [
     "2026-12-20",
-    9
+    0
    ]
   ],
   "4788370": [
@@ -150629,7 +150880,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "4808180": [
@@ -150939,7 +151190,7 @@
    ],
    [
     "2026-12-20",
-    1
+    2
    ]
   ],
   "4857010": [
@@ -152143,7 +152394,7 @@
    ],
    [
     "2026-12-20",
-    51
+    48
    ]
   ],
   "4993790": [
@@ -152303,7 +152554,7 @@
    ],
    [
     "2026-12-20",
-    679
+    674
    ]
   ],
   "5008820": [
@@ -152893,7 +153144,7 @@
    ],
    [
     "2026-12-20",
-    6
+    12
    ]
   ],
   "5070720": [
@@ -153347,6 +153598,12 @@
   "5114180": [
    [
     "2026-11-26",
+    0
+   ]
+  ],
+  "5115590": [
+   [
+    "2026-12-20",
     0
    ]
   ],
@@ -154680,6 +154937,12 @@
     7
    ]
   ],
+  "5199430": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5199510": [
    [
     "2026-11-24",
@@ -155201,7 +155464,7 @@
    ],
    [
     "2026-12-20",
-    81
+    38
    ]
   ],
   "5222820": [
@@ -155251,7 +155514,7 @@
    ],
    [
     "2026-12-20",
-    2
+    0
    ]
   ],
   "5228390": [
@@ -155329,7 +155592,7 @@
    ],
    [
     "2026-12-20",
-    2
+    0
    ]
   ],
   "5237510": [
@@ -155423,7 +155686,7 @@
    ],
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5242610": [
@@ -155483,7 +155746,7 @@
    ],
    [
     "2026-12-20",
-    14339
+    13498
    ]
   ],
   "5246820": [
@@ -155795,7 +156058,7 @@
   "5267460": [
    [
     "2026-12-20",
-    1
+    3
    ]
   ],
   "5268440": [
@@ -155981,7 +156244,7 @@
    ],
    [
     "2026-12-20",
-    10
+    3
    ]
   ],
   "5278970": [
@@ -156465,7 +156728,7 @@
    ],
    [
     "2026-12-20",
-    12
+    0
    ]
   ],
   "5311780": [
@@ -156875,7 +157138,7 @@
    ],
    [
     "2026-12-20",
-    30593
+    31369
    ]
   ],
   "5335860": [
@@ -157283,7 +157546,7 @@
    ],
    [
     "2026-12-20",
-    14
+    9
    ]
   ],
   "5350720": [
@@ -157387,7 +157650,7 @@
    ],
    [
     "2026-12-20",
-    23
+    14
    ]
   ],
   "5356280": [
@@ -157873,7 +158136,7 @@
    ],
    [
     "2026-12-20",
-    21
+    30
    ]
   ],
   "5377070": [
@@ -158174,6 +158437,12 @@
     0
    ]
   ],
+  "5393340": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
   "5393780": [
    [
     "2026-12-09",
@@ -158447,7 +158716,7 @@
   "5407850": [
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5408620": [
@@ -158665,7 +158934,7 @@
   "5422310": [
    [
     "2026-12-20",
-    1
+    3
    ]
   ],
   "5422550": [
@@ -159663,7 +159932,7 @@
    ],
    [
     "2026-12-20",
-    2
+    0
    ]
   ],
   "5477240": [
@@ -159783,7 +160052,7 @@
   "5482030": [
    [
     "2026-12-20",
-    1
+    2
    ]
   ],
   "5482210": [
@@ -160435,7 +160704,7 @@
   "5515130": [
    [
     "2026-12-20",
-    1
+    4
    ]
   ],
   "5515530": [
@@ -160465,6 +160734,12 @@
   "5518130": [
    [
     "2026-12-01",
+    0
+   ]
+  ],
+  "5518300": [
+   [
+    "2026-12-20",
     0
    ]
   ],
@@ -161637,7 +161912,7 @@
    ],
    [
     "2026-12-20",
-    9
+    11
    ]
   ],
   "5570390": [
@@ -162123,7 +162398,7 @@
    ],
    [
     "2026-12-20",
-    1514
+    1277
    ]
   ],
   "5586770": [
@@ -162493,7 +162768,7 @@
   "5600410": [
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5601690": [
@@ -163033,7 +163308,7 @@
   "5634320": [
    [
     "2026-12-20",
-    0
+    1
    ]
   ],
   "5636030": [
@@ -163223,7 +163498,7 @@
   "5654500": [
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5655130": [
@@ -163415,7 +163690,7 @@
   "5673250": [
    [
     "2026-12-20",
-    2
+    1
    ]
   ],
   "5676100": [
@@ -163487,7 +163762,7 @@
    ],
    [
     "2026-12-20",
-    0
+    2
    ]
   ],
   "5686440": [
@@ -163579,7 +163854,7 @@
   "5771400": [
    [
     "2026-12-20",
-    1
+    0
    ]
   ],
   "5775060": [
@@ -163657,7 +163932,7 @@
    ],
    [
     "2026-12-20",
-    42
+    26
    ]
   ],
   "590660": [
@@ -164525,7 +164800,7 @@
    ],
    [
     "2026-12-20",
-    51
+    52
    ]
   ],
   "1687540": [
@@ -164989,7 +165264,7 @@
    ],
    [
     "2026-12-20",
-    32
+    33
    ]
   ],
   "1952620": [
@@ -165453,7 +165728,7 @@
    ],
    [
     "2026-12-20",
-    90
+    91
    ]
   ],
   "2179480": [
@@ -165859,7 +166134,7 @@
    ],
    [
     "2026-12-20",
-    37
+    38
    ]
   ],
   "2318330": [
@@ -166539,7 +166814,7 @@
    ],
    [
     "2026-12-20",
-    38
+    37
    ]
   ],
   "2719590": [
@@ -166655,7 +166930,7 @@
    ],
    [
     "2026-12-20",
-    47
+    48
    ]
   ],
   "2769570": [
@@ -167581,7 +167856,7 @@
    ],
    [
     "2026-12-20",
-    52
+    51
    ]
   ],
   "3230960": [
@@ -167755,7 +168030,7 @@
    ],
    [
     "2026-12-20",
-    79
+    80
    ]
   ],
   "3283240": [
@@ -168451,7 +168726,7 @@
    ],
    [
     "2026-12-20",
-    80
+    79
    ]
   ],
   "3864580": [
@@ -168709,7 +168984,7 @@
    ],
    [
     "2026-12-20",
-    81
+    82
    ]
   ],
   "4095380": [
@@ -169095,7 +169370,7 @@
    ],
    [
     "2026-12-20",
-    48
+    47
    ]
   ],
   "4293910": [
@@ -169291,7 +169566,7 @@
    ],
    [
     "2026-12-20",
-    82
+    81
    ]
   ],
   "4413800": [
@@ -169309,7 +169584,7 @@
    ],
    [
     "2026-12-20",
-    91
+    90
    ]
   ],
   "4534960": [
