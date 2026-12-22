@@ -3676,6 +3676,38 @@
    "checked": "2026-12-11",
    "skip": true
   },
+  "1417650": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "LAN PvP",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Jaeger is a third-person MOBA and PvE (mission-mode progression) game featuring distinct character classes, a unique weapon system, and a dynamic combat system.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Jaeger",
+   "price": "£10.47",
+   "released": "2026-12-22",
+   "type": "game"
+  },
   "1419970": {
    "adult": false,
    "categories": [
@@ -42159,6 +42191,34 @@
    "released": null,
    "type": "game"
   },
+  "4425200": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "WattWorks a chill Idle game where can build and expand your power grid. You play as the manager controlling your company by building power generators and expanding your company in your small world. To Expand further you have to sell your company and rebuild a stronger company",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "WattWorks",
+   "price": "£3.09",
+   "released": "2026-12-22",
+   "type": "game"
+  },
   "4425610": {
    "adult": false,
    "categories": [
@@ -45565,6 +45625,44 @@
    "name": "Quod Erat Demonstrandum",
    "price": "£2.19",
    "released": "2026-11-12",
+   "type": "game"
+  },
+  "4519230": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Shared/Split Screen PvP",
+    "Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Full controller support",
+    "Camera Comfort",
+    "Adjustable Difficulty",
+    "Gamepad Recommended",
+    "Keyboard Only Option",
+    "Playable without Timed Input",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [
+    "4708580"
+   ],
+   "desc": "Penguin Pirates is a chaotic sailing party game where you catch the wind and shoot your cannons at the same time. Collect power-ups, dodge sharks, and sink your friends to prove you are the best pirate ever, arrr!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Racing"
+   ],
+   "name": "Penguin Pirates",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4520870": {
@@ -81391,6 +81489,38 @@
    "released": null,
    "type": "game"
   },
+  "5124360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Touch Only Option",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Start with Water, Fire, Earth and Air, and combine your way to 10,000 discoveries. Mix up to nine ingredients at once and uncover more than 100,000 logical recipes, from steam and bread to dragons, galaxies and ideas. No timers, no failure, just the next surprise.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "AlchemyMax",
+   "price": "£4.19",
+   "released": "2026-12-22",
+   "type": "game"
+  },
   "5125140": {
    "adult": true,
    "categories": [
@@ -92073,6 +92203,42 @@
    "name": "Blind Katana: The Ember Keeper",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5262380": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "Cross-Platform Multiplayer",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Playable without Timed Input",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Classic chess comes alive with animated fantasy combat. Command distinctive pieces across immersive 3D boards, challenge adjustable AI opponents, or face a friend locally. Sharpen your strategy with tutorials and Stockfish-powered game analysis.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Desperado Chess",
+   "price": "£4.43",
+   "released": "2026-12-22",
    "type": "game"
   },
   "5264270": {
@@ -116809,6 +116975,45 @@
    "released": null,
    "type": "game"
   },
+  "5471340": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Partial Controller Support",
+    "Stats",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Ottocup is a chaotic arcade street football brawler in a hand-drawn miniature style. Pick one of 13 nations, then punch, tackle and shoulder-charge your way to the goal. Play 1v1 to 4v4 online with up to 4 players while AI fills every empty slot.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Sports"
+   ],
+   "name": "Ottocup: Illustrated Street Football",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5471970": {
    "adult": false,
    "categories": [
@@ -118901,6 +119106,50 @@
    "name": "Bitrask",
    "price": "",
    "released": "2026-12-18",
+   "type": "game"
+  },
+  "5480770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "LAN PvP",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Lead a Viking clan through a frozen north in this real-time strategy game. Hunt, cure meat and build your settlement, then march your warbands against rival clans. Win by conquest, by holding territory or the summit, or by killing the enemy leader, online or against the AI.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Eldvyrn - Fog of War",
+   "price": "£4.19",
+   "released": "2026-12-22",
    "type": "game"
   },
   "5480840": {
@@ -134384,6 +134633,36 @@
    "released": "2026-11-25",
    "type": "game"
   },
+  "5572070": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A very simple poker game — calculate the total point value​ of the cards played × number of cards sharing the same suit​ × number of cards sharing the same rank. Pass each round by scoring higher than the target score. Collect chips with various effects during stages to build your own deck.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Trifactor",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5572080": {
    "adult": false,
    "categories": [
@@ -136448,6 +136727,33 @@
    "price": "£1.02",
    "released": "2026-11-25",
    "type": "game"
+  },
+  "5584140": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Game demo",
+    "Includes level editor"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A unique blend between RTS and battle royale, where you recruit units, expand your territory and battle other armies through a shrinking battlefield in a fight to be the last commander standing. Try this refreshing take on the RTS genre.",
+   "free": true,
+   "fullgame": "3328840",
+   "fullgame_name": "Timefront",
+   "genres": [
+    "Strategy"
+   ],
+   "name": "Timefront Demo",
+   "price": "",
+   "released": null,
+   "type": "demo"
   },
   "5584170": {
    "adult": false,
@@ -138973,6 +139279,29 @@
    "name": "SHARD RUSH",
    "price": "",
    "released": "2026-12-17",
+   "type": "game"
+  },
+  "5604600": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Bring a living deep-sea aquarium to your Windows desktop. Follow a goblin shark into a trench, drift with jellyfish, or let a documentary camera catch a hunt across four regions. Keep your everyday files close in collapsible desktop groups.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Deep Blue Haven",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "5605100": {
@@ -146177,6 +146506,39 @@
    "released": null,
    "type": "game"
   },
+  "5673950": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "#category_contrast_controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Santa is sick in bed and a million children are still waiting for their presents. Take over his workshop, alone or with up to three friends: build toys by hand, wrap them, load the sleds, and turn one creaky workbench into a glowing Christmas factory full of belts and busy elves.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Ho Ho Oh No!",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5674600": {
    "adult": false,
    "categories": [
@@ -147467,6 +147829,31 @@
    "released": null,
    "type": "game"
   },
+  "5695160": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Gamepad Recommended",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Tilt an acrylic board and open and close doors to pour red, blue and yellow water into holes. Mix colors to make green, orange and purple, and fill every hole to complete the picture. No game over, no time limit, no mess: 30 pictures of color water play for families.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "IROMIZU: Pour & Paint",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5695550": {
    "adult": false,
    "categories": [],
@@ -148409,6 +148796,39 @@
    "released": null,
    "type": "game"
   },
+  "5770790": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Grandpa left you his waterpark, one enormous pool, and a spoon. Drain it! Scoop, pump and blast the water out in this first-person incremental game, sell every litre, upgrade your tools, dive for lost treasure, and find out what is waiting at the bottom.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Drain The Pool!",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5771400": {
    "adult": false,
    "categories": [
@@ -148569,6 +148989,30 @@
    "name": "PUBG: BATTLEGROUNDS",
    "price": "",
    "released": "2017-12-21",
+   "type": "game"
+  },
+  "5780980": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Take control of your own college basketball program in the ultimate college basketball management simulation. Recruit future stars, navigate the transfer portal, develop players, upgrade facilities and make the coaching decisions that will turn your program into a national powerhouse.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "name": "Draft Day Sports: College Basketball 27",
+   "price": "£29.24",
+   "released": "2026-12-22",
    "type": "game"
   },
   "5783200": {
@@ -149268,6 +149712,40 @@
    "skip": true,
    "type": "music"
   },
+  "5838740": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Full controller support",
+    "Camera Comfort",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Surround Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A new story DLC for Scawy Game. Spend three days and three nights celebrating Christmas with the cats. Decorate the house, meet three mysterious Christmas spirits, play new mini-games, and unlock even more ridiculous skills. What could possibly go wrong this Cwistmas?",
+   "free": false,
+   "fullgame": "4992660",
+   "fullgame_name": "Scawy Game",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Scawy Game - Kenguin’s Cwistmas",
+   "price": "",
+   "released": null,
+   "skip": true,
+   "type": "dlc"
+  },
   "5842260": {
    "adult": true,
    "categories": [
@@ -149575,6 +150053,41 @@
    "price": "",
    "released": null,
    "type": "demo"
+  },
+  "5899740": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Downloadable Content",
+    "Tracked Controller Support",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-22",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Recruit Nova, a loyal wolf companion, to join your party with the Nova Supporter Bundle! Nova will fight alongside you and your friends in the dungeons, taking on the monsters of Eternity at your side.",
+   "free": false,
+   "fullgame": "3189340",
+   "fullgame_name": "Dungeons of Eternity",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Dungeons of Eternity - Nova Supporter Bundle",
+   "price": "£8.19",
+   "released": "2026-12-22",
+   "skip": true,
+   "type": "dlc"
   },
   "5904600": {
    "adult": false,
@@ -151289,6 +151802,12 @@
     64
    ]
   ],
+  "1417650": [
+   [
+    "2026-12-22",
+    0
+   ]
+  ],
   "1419970": [
    [
     "2026-11-23",
@@ -151432,7 +151951,7 @@
    ],
    [
     "2026-12-22",
-    21
+    13
    ]
   ],
   "1813640": [
@@ -151656,7 +152175,7 @@
    ],
    [
     "2026-12-22",
-    15163
+    14473
    ]
   ],
   "2307150": [
@@ -151738,7 +152257,7 @@
    ],
    [
     "2026-12-22",
-    5
+    2
    ]
   ],
   "2471390": [
@@ -153168,7 +153687,7 @@
    ],
    [
     "2026-12-22",
-    8
+    1
    ]
   ],
   "3870940": [
@@ -153806,7 +154325,7 @@
    ],
    [
     "2026-12-22",
-    13694
+    7750
    ]
   ],
   "4121780": [
@@ -153946,7 +154465,7 @@
    ],
    [
     "2026-12-22",
-    438
+    401
    ]
   ],
   "4150110": [
@@ -153998,7 +154517,7 @@
    ],
    [
     "2026-12-22",
-    14625
+    10508
    ]
   ],
   "4155330": [
@@ -154070,7 +154589,7 @@
    ],
    [
     "2026-12-22",
-    0
+    1
    ]
   ],
   "4173700": [
@@ -154306,7 +154825,7 @@
    ],
    [
     "2026-12-22",
-    378698
+    334250
    ]
   ],
   "4269330": [
@@ -154482,7 +155001,7 @@
    ],
    [
     "2026-12-22",
-    232
+    180
    ]
   ],
   "4308270": [
@@ -154644,7 +155163,7 @@
    ],
    [
     "2026-12-22",
-    21485
+    13076
    ]
   ],
   "4350100": [
@@ -154768,7 +155287,7 @@
   "4379410": [
    [
     "2026-12-22",
-    1031
+    962
    ]
   ],
   "4379950": [
@@ -154824,7 +155343,7 @@
    ],
    [
     "2026-12-22",
-    2
+    0
    ]
   ],
   "4395610": [
@@ -154916,7 +155435,7 @@
   "4415980": [
    [
     "2026-12-22",
-    1
+    0
    ]
   ],
   "4416200": [
@@ -154971,6 +155490,12 @@
    [
     "2026-12-18",
     5
+   ]
+  ],
+  "4425200": [
+   [
+    "2026-12-22",
+    0
    ]
   ],
   "4425970": [
@@ -155028,7 +155553,7 @@
    ],
    [
     "2026-12-22",
-    557
+    525
    ]
   ],
   "4427280": [
@@ -155568,7 +156093,7 @@
    ],
    [
     "2026-12-22",
-    56506
+    46625
    ]
   ],
   "4530570": [
@@ -155788,7 +156313,7 @@
    ],
    [
     "2026-12-22",
-    31
+    20
    ]
   ],
   "4560830": [
@@ -156332,7 +156857,7 @@
    ],
    [
     "2026-12-22",
-    120
+    84
    ]
   ],
   "4636160": [
@@ -156901,6 +157426,12 @@
     0
    ]
   ],
+  "4708580": [
+   [
+    "2026-12-22",
+    0
+   ]
+  ],
   "4708700": [
    [
     "2026-12-19",
@@ -157320,7 +157851,7 @@
   "4779890": [
    [
     "2026-12-22",
-    2
+    1
    ]
   ],
   "4781090": [
@@ -157416,7 +157947,7 @@
    ],
    [
     "2026-12-22",
-    3
+    1
    ]
   ],
   "4788060": [
@@ -159020,7 +159551,7 @@
    ],
    [
     "2026-12-22",
-    26
+    17
    ]
   ],
   "4993790": [
@@ -159182,7 +159713,7 @@
    ],
    [
     "2026-12-22",
-    411
+    364
    ]
   ],
   "5008820": [
@@ -159770,7 +160301,7 @@
    ],
    [
     "2026-12-22",
-    6
+    5
    ]
   ],
   "5070720": [
@@ -160275,6 +160806,12 @@
     15
    ]
   ],
+  "5124360": [
+   [
+    "2026-12-22",
+    0
+   ]
+  ],
   "5125370": [
    [
     "2026-12-19",
@@ -160748,7 +161285,7 @@
   "5161160": [
    [
     "2026-12-22",
-    3
+    0
    ]
   ],
   "5161950": [
@@ -162306,7 +162843,7 @@
    ],
    [
     "2026-12-22",
-    11643
+    10759
    ]
   ],
   "5246820": [
@@ -162523,6 +163060,12 @@
    [
     "2026-12-09",
     3
+   ]
+  ],
+  "5262380": [
+   [
+    "2026-12-22",
+    1
    ]
   ],
   "5265530": [
@@ -163642,7 +164185,7 @@
    ],
    [
     "2026-12-22",
-    25956
+    25978
    ]
   ],
   "5335860": [
@@ -164132,7 +164675,7 @@
    ],
    [
     "2026-12-22",
-    16
+    20
    ]
   ],
   "5356280": [
@@ -166407,6 +166950,12 @@
     0
    ]
   ],
+  "5480770": [
+   [
+    "2026-12-22",
+    0
+   ]
+  ],
   "5480890": [
    [
     "2026-11-15",
@@ -168184,7 +168733,7 @@
   "5569890": [
    [
     "2026-12-22",
-    2
+    0
    ]
   ],
   "5569950": [
@@ -168742,7 +169291,7 @@
    ],
    [
     "2026-12-22",
-    1145
+    905
    ]
   ],
   "5586770": [
@@ -169920,7 +170469,7 @@
   "5653700": [
    [
     "2026-12-22",
-    1
+    0
    ]
   ],
   "5654260": [
@@ -169980,7 +170529,7 @@
   "5656850": [
    [
     "2026-12-22",
-    58
+    123
    ]
   ],
   "5657460": [
@@ -170190,7 +170739,7 @@
    ],
    [
     "2026-12-22",
-    1
+    0
    ]
   ],
   "5676020": [
@@ -170463,6 +171012,12 @@
     0
    ]
   ],
+  "5780980": [
+   [
+    "2026-12-22",
+    7
+   ]
+  ],
   "5788390": [
    [
     "2026-12-15",
@@ -170600,7 +171155,7 @@
   "720830": [
    [
     "2026-12-22",
-    562
+    127
    ]
   ],
   "770470": [
