@@ -4575,6 +4575,38 @@
    "released": "2021-09-01",
    "type": "game"
   },
+  "1456420": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "MMO",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Steam Achievements",
+    "In-App Purchases",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Enter Manikineko Online, where the Phoenix God's legacy lives. Blend anime, realism, and medieval fantasy in a vast MMORPG. Craft, fight legendary monsters, and choose from diverse classes. With modding for community areas and WoW-style combat, your adventure in this dreamscape begins now.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Massively Multiplayer",
+    "RPG"
+   ],
+   "name": "Manikineko Online",
+   "price": "",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "1457940": {
    "adult": false,
    "categories": [
@@ -53406,6 +53438,38 @@
    "released": null,
    "type": "game"
   },
+  "4635690": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards",
+    "Remote Play Together",
+    "Family Sharing",
+    "Steam Timeline"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5477700"
+   ],
+   "desc": "A relaxing aquarium sim. Collect fish, build underwater gardens with plants, rocks and driftwood, and enjoy eight changing seasons. Set your aquarium as a live desktop background and let your little fish keep you company.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "Sky, Grass, My Little Fish",
+   "price": "£2.96",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "4636160": {
    "adult": false,
    "categories": [
@@ -63540,6 +63604,28 @@
    "released": "2026-12-25",
    "type": "game"
   },
+  "4849700": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Build your game studio on a virtual desktop. Plan games, work on code, graphics and audio, and automate production. Win fans, compete with rival studios and grow towards running your own store and creating your own console.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie"
+   ],
+   "name": "Game Studio Clicker",
+   "price": "£4.19",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "4849900": {
    "adult": false,
    "categories": [
@@ -71126,6 +71212,46 @@
    "released": "2026-10-15",
    "type": "game"
   },
+  "4954960": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "VR Supported",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Narrated Game Menus",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Free-to-play tower defense on rails. Wake the last armored war-train, walk inside every car, bristle your consist with turrets, and steam across 17 living biomes. Capture furnished towns, raid guarded cave vaults, unlock 40 career perks, and climb 10 Steam leaderboards.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "Train Trek",
+   "price": "",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "4954970": {
    "adult": false,
    "categories": [
@@ -73482,6 +73608,40 @@
    "name": "Just Place It: Tidy Up the Cozy House",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "4984210": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Touch Only Option",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A retro party-based roguelite drawn entirely in ASCII. Pick a door and face what waits behind it: turn-based battles, treacherous traps, cursed tomes, wandering merchants and chests that bite back. Grow your party, upgrade your gear and unlock passives that last between runs.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "RPG"
+   ],
+   "name": "ASCII Dungeon Crawl: Doorfall",
+   "price": "£4.59",
+   "released": "2026-12-26",
    "type": "game"
   },
   "4984370": {
@@ -77590,6 +77750,37 @@
    "name": "Crooked Crumbs",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5030960": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5304860"
+   ],
+   "desc": "A psychological horror game about the night shift at a pawn shop. Haggle with whoever walks up to the window, inspect what they sell you, and stock the shelf behind you. People keep going missing on the canal road. Their things keep turning up at your counter.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "PAWN SHIFT",
+   "price": "£2.79",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5031150": {
@@ -129017,6 +129208,30 @@
    "released": "2026-11-16",
    "type": "game"
   },
+  "5499300": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "White Ninja is a colorful 2D action-platformer. Dash over hazards, cross tricky stages, and battle enemies with blades and ranged attacks as a young ninja fights to rescue a princess. Play with keyboard or controller.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Free To Play"
+   ],
+   "name": "White Ninja",
+   "price": "",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5499640": {
    "adult": false,
    "categories": [
@@ -142434,6 +142649,36 @@
    "name": "Acheris : Bell of the Forsaken",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5573650": {
+   "adult": false,
+   "categories": [
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Stats",
+    "Steam Leaderboards"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Design printable parts to the millimetre. Add shapes, cut holes, hollow, pattern and combine them, turn images into reliefs, check that the result is a closed solid that fits your build plate, and export STL, OBJ or GLB. No account needed.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Animation & Modeling",
+    "Design & Illustration",
+    "Utilities"
+   ],
+   "name": "ProtoForge",
+   "price": "£1.01",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5573660": {
@@ -164122,6 +164367,37 @@
    "skip": true,
    "type": "music"
   },
+  "5823570": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Sort supplies and rebuild furniture in a first-person game set in a firehouse shelter. Search eight rooms across two floors for 262 scattered parts. Put 31 pieces of furniture back together, from a 15-part sofa to a workbench, as you clear the floors and fill the shelves.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Survival Tidy Up",
+   "price": "£3.48",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5823780": {
    "adult": false,
    "categories": [],
@@ -167259,6 +167535,12 @@
     0
    ]
   ],
+  "1456420": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "1540920": [
    [
     "2026-12-05",
@@ -167396,7 +167678,7 @@
    ],
    [
     "2026-12-26",
-    37
+    30
    ]
   ],
   "1813640": [
@@ -167614,7 +167896,7 @@
    ],
    [
     "2026-12-26",
-    16725
+    18129
    ]
   ],
   "2331930": [
@@ -167690,7 +167972,7 @@
    ],
    [
     "2026-12-26",
-    5
+    2
    ]
   ],
   "2471390": [
@@ -169568,7 +169850,7 @@
    ],
    [
     "2026-12-26",
-    17419
+    10528
    ]
   ],
   "4121780": [
@@ -169692,7 +169974,7 @@
    ],
    [
     "2026-12-26",
-    372
+    370
    ]
   ],
   "4150110": [
@@ -169756,7 +170038,7 @@
    ],
    [
     "2026-12-26",
-    14125
+    11053
    ]
   ],
   "4155330": [
@@ -170044,7 +170326,7 @@
    ],
    [
     "2026-12-26",
-    374935
+    369657
    ]
   ],
   "4269330": [
@@ -170214,7 +170496,7 @@
    ],
    [
     "2026-12-26",
-    317
+    253
    ]
   ],
   "4308270": [
@@ -170274,7 +170556,7 @@
   "4337870": [
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "4338870": [
@@ -170342,7 +170624,7 @@
    ],
    [
     "2026-12-26",
-    24729
+    17645
    ]
   ],
   "4350100": [
@@ -170476,7 +170758,7 @@
    ],
    [
     "2026-12-26",
-    666
+    596
    ]
   ],
   "4381530": [
@@ -170750,7 +171032,7 @@
    ],
    [
     "2026-12-26",
-    546
+    570
    ]
   ],
   "4427280": [
@@ -171166,7 +171448,7 @@
    ],
    [
     "2026-12-26",
-    7
+    10
    ]
   ],
   "4522450": [
@@ -171252,7 +171534,7 @@
    ],
    [
     "2026-12-26",
-    58802
+    57967
    ]
   ],
   "4530570": [
@@ -171940,7 +172222,13 @@
    ],
    [
     "2026-12-26",
-    140
+    93
+   ]
+  ],
+  "4635690": [
+   [
+    "2026-12-26",
+    1
    ]
   ],
   "4636160": [
@@ -172830,7 +173118,7 @@
   "4775510": [
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "4776900": [
@@ -172960,7 +173248,7 @@
    ],
    [
     "2026-12-26",
-    2
+    3
    ]
   ],
   "4788060": [
@@ -173325,6 +173613,12 @@
    [
     "2026-12-26",
     0
+   ]
+  ],
+  "4849700": [
+   [
+    "2026-12-26",
+    1
    ]
   ],
   "4849900": [
@@ -173788,7 +174082,7 @@
    ],
    [
     "2026-12-26",
-    5
+    3
    ]
   ],
   "4916020": [
@@ -174101,6 +174395,12 @@
     0
    ]
   ],
+  "4954960": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "4955740": [
    [
     "2026-12-11",
@@ -174307,6 +174607,12 @@
     0
    ]
   ],
+  "4984210": [
+   [
+    "2026-12-26",
+    1
+   ]
+  ],
   "4985310": [
    [
     "2026-11-27",
@@ -174418,7 +174724,7 @@
    ],
    [
     "2026-12-26",
-    85
+    50
    ]
   ],
   "4993790": [
@@ -174578,7 +174884,7 @@
    ],
    [
     "2026-12-26",
-    310
+    316
    ]
   ],
   "5008820": [
@@ -174713,6 +175019,12 @@
    [
     "2026-12-07",
     8
+   ]
+  ],
+  "5030960": [
+   [
+    "2026-12-26",
+    5
    ]
   ],
   "5031770": [
@@ -175168,7 +175480,7 @@
    ],
    [
     "2026-12-26",
-    13
+    16
    ]
   ],
   "5070490": [
@@ -177964,7 +178276,7 @@
   "5278520": [
    [
     "2026-12-26",
-    0
+    1
    ]
   ],
   "5278670": [
@@ -178354,7 +178666,7 @@
   "5309380": [
    [
     "2026-12-26",
-    204
+    264
    ]
   ],
   "5309850": [
@@ -178894,7 +179206,7 @@
   "5342180": [
    [
     "2026-12-26",
-    12
+    14
    ]
   ],
   "5342560": [
@@ -179196,7 +179508,7 @@
    ],
    [
     "2026-12-26",
-    23
+    21
    ]
   ],
   "5356280": [
@@ -181367,6 +181679,12 @@
     2
    ]
   ],
+  "5499300": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "5499620": [
    [
     "2026-12-08",
@@ -182110,7 +182428,7 @@
   "5538620": [
    [
     "2026-12-26",
-    4251
+    2612
    ]
   ],
   "5538640": [
@@ -182793,6 +183111,12 @@
     0
    ]
   ],
+  "5573650": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "5573660": [
    [
     "2026-12-12",
@@ -183288,7 +183612,7 @@
    ],
    [
     "2026-12-26",
-    1092
+    1036
    ]
   ],
   "5586760": [
@@ -184508,7 +184832,7 @@
    ],
    [
     "2026-12-26",
-    45
+    31
    ]
   ],
   "5644060": [
@@ -184742,7 +185066,7 @@
    ],
    [
     "2026-12-26",
-    80
+    63
    ]
   ],
   "5658250": [
@@ -185244,7 +185568,7 @@
   "5690530": [
    [
     "2026-12-26",
-    1
+    2
    ]
   ],
   "5690770": [
@@ -185378,7 +185702,7 @@
    ],
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "5734460": [
@@ -185404,7 +185728,7 @@
    ],
    [
     "2026-12-26",
-    21156
+    6016
    ]
   ],
   "5734950": [
@@ -185450,7 +185774,7 @@
    ],
    [
     "2026-12-26",
-    48
+    99
    ]
   ],
   "5756280": [
@@ -185586,7 +185910,7 @@
   "5772680": [
    [
     "2026-12-26",
-    0
+    3
    ]
   ],
   "5772870": [
@@ -185799,6 +186123,12 @@
     7
    ]
   ],
+  "5823570": [
+   [
+    "2026-12-26",
+    1
+   ]
+  ],
   "5826810": [
    [
     "2026-12-25",
@@ -185806,7 +186136,7 @@
    ],
    [
     "2026-12-26",
-    2
+    1
    ]
   ],
   "5837500": [
@@ -185898,7 +186228,7 @@
   "810340": [
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "857650": [
