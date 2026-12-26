@@ -15235,6 +15235,53 @@
    "released": null,
    "type": "game"
   },
+  "2769870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Shared/Split Screen PvP",
+    "Co-op",
+    "Online Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Cross-Platform Multiplayer",
+    "Steam Achievements",
+    "Full controller support",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Stats",
+    "Remote Play on Phone",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5286790"
+   ],
+   "desc": "Flick your bean around ridiculous arenas, smash your friends, then race them to the egg! A physics party brawler for up to 10 players, online or on one couch, with friends or bots. 15 arenas, 33 buffs that stack every round, silly hats, and your phone can be the controller. Cheeky adult humor.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Pinch N Roll",
+   "price": "£6.29",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "2772330": {
    "adult": false,
    "categories": [
@@ -21578,6 +21625,37 @@
     "Adventure"
    ],
    "name": "Satelital",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "3260750": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "From the makers of OVERCOOKED! comes an all new co-operative experience. Take your friend on an amazing adventure as you explore, solve escape rooms, overcome fiendish obstacles and unravel an ancient mystery.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "name": "Stage Fright",
    "price": "",
    "released": null,
    "type": "game"
@@ -46913,6 +46991,45 @@
    "price": "£7.37",
    "released": "2026-11-24",
    "type": "game"
+  },
+  "4490930": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "MMO",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Downloadable Content",
+    "Steam Achievements",
+    "Steam Trading Cards",
+    "In-App Purchases",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Surround Sound"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Customize your PMC, expand your stash, grab seasonal offers. Make Tarkov uniquely yours. Bigger packs, better deals.",
+   "free": false,
+   "fullgame": "3932890",
+   "fullgame_name": "Escape from Tarkov",
+   "genres": [
+    "Action",
+    "Massively Multiplayer",
+    "RPG",
+    "Simulation"
+   ],
+   "name": "Escape from Tarkov: TarCoin Ingame Currency",
+   "price": "£4.49",
+   "released": "2026-07-08",
+   "skip": true,
+   "type": "dlc"
   },
   "4491050": {
    "adult": false,
@@ -81297,6 +81414,32 @@
    "skip": true,
    "type": "dlc"
   },
+  "5070490": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "PhD Simulator is a text-based strategy and life simulation game about doctoral study. Spend limited energy on research, papers, journal choices, and your advisor while managing stress, health, and unexpected events. Finish your dissertation and face the final review. How wold you manage your PhD?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "PhD Simulator",
+   "price": "£2.17",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5070720": {
    "adult": false,
    "categories": [
@@ -101576,12 +101719,14 @@
     "Online PvP",
     "Co-op",
     "Online Co-op",
+    "Steam Achievements",
+    "Steam Leaderboards",
     "Family Sharing"
    ],
-   "checked": "2026-11-20",
-   "coming_soon": true,
+   "checked": "2026-12-26",
+   "coming_soon": false,
    "demo_ids": [],
-   "desc": "Hidden Front is a military real-time strategy game for up to 6 players. Deploy your army, scout through the fog of war and combine infantry, armor, artillery and air support. Fight other commanders or team up with friends against bots.",
+   "desc": "Hidden Front is a fast-paced RTS for short tactical battles with no base or factory building. Compact maps, instant combat, and tight fog of war keep visibility low—danger can strike from any angle. PvP, bots, custom hosts, open servers, skins, and a map editor.",
    "free": false,
    "fullgame": "",
    "fullgame_name": "",
@@ -101591,8 +101736,8 @@
     "Strategy"
    ],
    "name": "Hidden Front",
-   "price": "",
-   "released": null,
+   "price": "£3.83",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5311120": {
@@ -105096,6 +105241,43 @@
    "name": "喵～该工作啦！ Nya! Back to Work",
    "price": "",
    "released": "2026-11-08",
+   "type": "game"
+  },
+  "5343140": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Remote Play on TV",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5875700"
+   ],
+   "desc": "Scan subjects, mark Bloom infection vectors, and follow an increasingly unsettling protocol in this single-player analog-horror game. Upgrade your tools, question the archive through secure terminal chats, and discover what your work is really serving.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "A.M.B.E.R. PROTOCOL",
+   "price": "£2.79",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5343300": {
@@ -116274,6 +116456,45 @@
    "released": "2026-11-10",
    "type": "game"
   },
+  "5425390": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Cross-Platform Multiplayer",
+    "Full controller support",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Surround Sound",
+    "Touch Only Option",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Command an interstellar empire in Nebula, a deep real-time space strategy game. Construct orbital mega-colonies, command lethal fleets from strike fighters to battlecruisers and unleash devastating Singularity superweapons upon your rivals.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Massively Multiplayer",
+    "Strategy"
+   ],
+   "name": "Nebula",
+   "price": "£12.16",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5425700": {
    "adult": false,
    "categories": [
@@ -121435,6 +121656,47 @@
     "Simulation"
    ],
    "name": "Mayday Airways",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5460950": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "Save Anytime",
+    "Steam Input API Support",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Play solo or with up to seven friends in a fantasy RPG inspired by old-school MMORPGs. Share skills, inventory, and progression as you mine, fish, craft gear, complete quests, and take on dungeons and bosses. Every player's grind helps the whole party grow stronger.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Grind With Your Friends",
    "price": "",
    "released": null,
    "type": "game"
@@ -143913,6 +144175,40 @@
    "released": null,
    "type": "game"
   },
+  "5582350": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5599460"
+   ],
+   "desc": "The ash of a burned archive steals the names of lands and people. Only the nameless can walk through it. Choose your road on the Ash Map, break the wards, slay each land's lord and reclaim it before the ash spreads. A single-player action RPG with five classes, explosive skills and loot to hunt.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+   ],
+   "name": "ALDERIC",
+   "price": "£2.87",
+   "released": "2026-12-25",
+   "type": "game"
+  },
   "5582390": {
    "adult": false,
    "categories": [
@@ -158548,6 +158844,30 @@
    "released": null,
    "type": "game"
   },
+  "5697060": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Hole No. 5 is where Dotheg, a mole dad, earns his wages. Read the mallet cues, climb the ladder, and meet your quota. Stay up a little longer for bonus coins, or duck before the hammer falls. After work, pick up soup ingredients on the way to the burrow, where your family is waiting.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "Life of Dotheg",
+   "price": "£4.91",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5698280": {
    "adult": false,
    "categories": [
@@ -162386,6 +162706,29 @@
    "released": null,
    "type": "game"
   },
+  "5792360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "You have 3 minutes to draw today's theme. Then AI customers try to lowball your art. Haggle in your own words, typed or spoken: critics, misers and collectors all want to hear different things. Pay off the loan shark before the interest piles up. All AI runs on your PC.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Don't Lowball My Art",
+   "price": "£4.49",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5792440": {
    "adult": false,
    "categories": [
@@ -164077,6 +164420,29 @@
    "released": null,
    "skip": true,
    "type": "dlc"
+  },
+  "5842800": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Game demo"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "",
+   "free": true,
+   "fullgame": "5162530",
+   "fullgame_name": "MasonsHaven",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "MasonsHaven Demo",
+   "price": "",
+   "released": null,
+   "type": "demo"
   },
   "5843550": {
    "adult": false,
@@ -166072,6 +166438,35 @@
    "released": "2026-12-17",
    "type": "game"
   },
+  "810340": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Captions available",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Save the islands, sell your sword, or serve the Dark Lord. An open-world RPG with turn-based battles, five kingdoms, three roads and a world that remembers what you did, even after the ending.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "World of Islands",
+   "price": "£8.99",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "813780": {
    "checked": "2026-11-07",
    "desc": "42 Civilizations, 229 Campaign Missions, Singleplayer, Co-Op, Multiplayer, In-Game Editor, Mods, Cross-play...It is good to be the king.",
@@ -167001,7 +167396,7 @@
    ],
    [
     "2026-12-26",
-    28
+    37
    ]
   ],
   "1813640": [
@@ -167219,7 +167614,7 @@
    ],
    [
     "2026-12-26",
-    14437
+    16725
    ]
   ],
   "2331930": [
@@ -167295,7 +167690,7 @@
    ],
    [
     "2026-12-26",
-    2
+    5
    ]
   ],
   "2471390": [
@@ -167383,6 +167778,12 @@
   "2711210": [
    [
     "2026-12-16",
+    0
+   ]
+  ],
+  "2769870": [
+   [
+    "2026-12-26",
     0
    ]
   ],
@@ -168371,7 +168772,7 @@
   "3686020": [
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "3694460": [
@@ -169167,7 +169568,7 @@
    ],
    [
     "2026-12-26",
-    46599
+    17419
    ]
   ],
   "4121780": [
@@ -169291,7 +169692,7 @@
    ],
    [
     "2026-12-26",
-    344
+    372
    ]
   ],
   "4150110": [
@@ -169355,7 +169756,7 @@
    ],
    [
     "2026-12-26",
-    24183
+    14125
    ]
   ],
   "4155330": [
@@ -169643,7 +170044,7 @@
    ],
    [
     "2026-12-26",
-    277616
+    374935
    ]
   ],
   "4269330": [
@@ -169813,7 +170214,7 @@
    ],
    [
     "2026-12-26",
-    217
+    317
    ]
   ],
   "4308270": [
@@ -169873,7 +170274,7 @@
   "4337870": [
    [
     "2026-12-26",
-    0
+    1
    ]
   ],
   "4338870": [
@@ -169941,7 +170342,7 @@
    ],
    [
     "2026-12-26",
-    46003
+    24729
    ]
   ],
   "4350100": [
@@ -170075,7 +170476,7 @@
    ],
    [
     "2026-12-26",
-    1140
+    666
    ]
   ],
   "4381530": [
@@ -170349,7 +170750,7 @@
    ],
    [
     "2026-12-26",
-    487
+    546
    ]
   ],
   "4427280": [
@@ -170765,7 +171166,7 @@
    ],
    [
     "2026-12-26",
-    8
+    7
    ]
   ],
   "4522450": [
@@ -170851,7 +171252,7 @@
    ],
    [
     "2026-12-26",
-    61963
+    58802
    ]
   ],
   "4530570": [
@@ -171539,7 +171940,7 @@
    ],
    [
     "2026-12-26",
-    127
+    140
    ]
   ],
   "4636160": [
@@ -172279,7 +172680,7 @@
   "4740410": [
    [
     "2026-12-26",
-    0
+    3
    ]
   ],
   "4741220": [
@@ -172429,7 +172830,7 @@
   "4775510": [
    [
     "2026-12-26",
-    3
+    1
    ]
   ],
   "4776900": [
@@ -173387,7 +173788,7 @@
    ],
    [
     "2026-12-26",
-    2
+    5
    ]
   ],
   "4916020": [
@@ -174017,7 +174418,7 @@
    ],
    [
     "2026-12-26",
-    250
+    85
    ]
   ],
   "4993790": [
@@ -174177,7 +174578,7 @@
    ],
    [
     "2026-12-26",
-    230
+    310
    ]
   ],
   "5008820": [
@@ -174767,7 +175168,13 @@
    ],
    [
     "2026-12-26",
-    7
+    13
+   ]
+  ],
+  "5070490": [
+   [
+    "2026-12-26",
+    1
    ]
   ],
   "5070720": [
@@ -177944,6 +178351,12 @@
     2
    ]
   ],
+  "5309380": [
+   [
+    "2026-12-26",
+    204
+   ]
+  ],
   "5309850": [
    [
     "2026-11-24",
@@ -178481,7 +178894,7 @@
   "5342180": [
    [
     "2026-12-26",
-    7
+    12
    ]
   ],
   "5342560": [
@@ -178516,6 +178929,12 @@
    [
     "2026-12-07",
     6
+   ]
+  ],
+  "5343140": [
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "5343300": [
@@ -178777,7 +179196,7 @@
    ],
    [
     "2026-12-26",
-    27
+    23
    ]
   ],
   "5356280": [
@@ -179930,6 +180349,12 @@
    [
     "2026-12-15",
     449
+   ]
+  ],
+  "5425390": [
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "5426450": [
@@ -181685,7 +182110,7 @@
   "5538620": [
    [
     "2026-12-26",
-    12765
+    4251
    ]
   ],
   "5538640": [
@@ -181967,7 +182392,7 @@
   "5554130": [
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "5554190": [
@@ -182704,6 +183129,12 @@
     0
    ]
   ],
+  "5582350": [
+   [
+    "2026-12-26",
+    1
+   ]
+  ],
   "5582390": [
    [
     "2026-12-04",
@@ -182857,7 +183288,7 @@
    ],
    [
     "2026-12-26",
-    1080
+    1092
    ]
   ],
   "5586760": [
@@ -184077,7 +184508,7 @@
    ],
    [
     "2026-12-26",
-    109
+    45
    ]
   ],
   "5644060": [
@@ -184311,7 +184742,7 @@
    ],
    [
     "2026-12-26",
-    116
+    80
    ]
   ],
   "5658250": [
@@ -184813,7 +185244,7 @@
   "5690530": [
    [
     "2026-12-26",
-    0
+    1
    ]
   ],
   "5690770": [
@@ -184854,6 +185285,12 @@
    [
     "2026-12-24",
     10
+   ]
+  ],
+  "5697060": [
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "5697320": [
@@ -184941,7 +185378,7 @@
    ],
    [
     "2026-12-26",
-    2
+    1
    ]
   ],
   "5734460": [
@@ -184967,7 +185404,7 @@
    ],
    [
     "2026-12-26",
-    131467
+    21156
    ]
   ],
   "5734950": [
@@ -185013,7 +185450,7 @@
    ],
    [
     "2026-12-26",
-    64
+    48
    ]
   ],
   "5756280": [
@@ -185155,7 +185592,7 @@
   "5772870": [
    [
     "2026-12-26",
-    1
+    0
    ]
   ],
   "5772990": [
@@ -185246,10 +185683,16 @@
     2
    ]
   ],
+  "5792360": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "5793640": [
    [
     "2026-12-26",
-    4
+    5
    ]
   ],
   "5795690": [
@@ -185449,6 +185892,12 @@
   "804280": [
    [
     "2026-12-18",
+    1
+   ]
+  ],
+  "810340": [
+   [
+    "2026-12-26",
     1
    ]
   ],
@@ -185827,7 +186276,7 @@
    ],
    [
     "2026-12-26",
-    73
+    74
    ]
   ],
   "1416070": [
@@ -187291,7 +187740,7 @@
    ],
    [
     "2026-12-26",
-    40
+    41
    ]
   ],
   "2208810": [
@@ -188335,7 +188784,7 @@
    ],
    [
     "2026-12-26",
-    33
+    32
    ]
   ],
   "2719590": [
@@ -189339,7 +189788,7 @@
    ],
    [
     "2026-12-26",
-    41
+    40
    ]
   ],
   "3230960": [
@@ -189456,6 +189905,12 @@
    [
     "2026-12-26",
     50
+   ]
+  ],
+  "3260750": [
+   [
+    "2026-12-26",
+    100
    ]
   ],
   "3281420": [
@@ -191125,7 +191580,7 @@
    ],
    [
     "2026-12-26",
-    74
+    73
    ]
   ],
   "4413800": [
