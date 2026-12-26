@@ -37,8 +37,8 @@
    "players": 7592
   },
   "demo:5734740": {
-   "date": "2026-12-25",
-   "players": 34831
+   "date": "2026-12-26",
+   "players": 131467
   },
   "launch:1203620": {
    "date": "2026-11-07",
@@ -111,6 +111,10 @@
   "launch:5335510": {
    "date": "2026-11-07",
    "players": 46068
+  },
+  "launch:5538620": {
+   "date": "2026-12-26",
+   "players": 12765
   },
   "launch:892970": {
    "date": "2026-11-07",
@@ -12719,6 +12723,39 @@
    "released": "2024-07-25",
    "type": "game"
   },
+  "2520770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "LAN PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "In-App Purchases",
+    "Includes level editor",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "骑士派对 is a free collection of minigames: Rift Expedition, an action roguelike battle royale for up to 8; Knight Auto Chess, a city-building card battler; and Knight Ruckus, a 4-player arena brawler with solo, local split-screen and online play.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "name": "骑士派对",
+   "price": "",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "2520800": {
    "adult": false,
    "categories": [
@@ -23750,6 +23787,31 @@
     "Strategy"
    ],
    "name": "CitaDrill",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "3471780": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Found colonies, create spaceships from modules, colonize planets, form alliances and destroy your opponents in a turn-based game.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Strategy",
+    "Free To Play",
+    "Early Access"
+   ],
+   "name": "Space Opera",
    "price": "",
    "released": null,
    "type": "game"
@@ -41947,6 +42009,30 @@
    "released": "2026-11-11",
    "type": "game"
   },
+  "4337870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Partial Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Turn-based, ’90s-style top-down JRPG featuring puzzle elements. Character progression and customization, collecting, gear crafting, secrets, optional challenges, and plenty to explore.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "name": "FOED - Fantasy Of Everlasting Dream",
+   "price": "£8.19",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "433850": {
    "checked": "2026-11-07",
    "desc": "Z1 Battle Royale is a Free to Play, fast-paced, action arcade, competitive Battle Royale. Staying true to its &quot;King of the Kill&quot; roots, the game has been revamped and restored to the classic feel, look, and gameplay everyone fell in love with. Play solo, duos, or fives and be the last ones standing.",
@@ -57954,6 +58040,33 @@
    "skip": true,
    "type": "dlc"
   },
+  "4740410": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5365590"
+   ],
+   "desc": "Click rocks. Hire miners to do the clicking for you. Sell ore, upgrade your crew and collect artifacts across ten mines in this idle incremental game.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "A Game About Clicking A Rock",
+   "price": "£4.19",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "4741510": {
    "adult": false,
    "categories": [
@@ -59693,6 +59806,36 @@
    "name": "Night of the Idle Horde",
    "price": "£4.59",
    "released": "2026-11-16",
+   "type": "game"
+  },
+  "4775510": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Phemx is a retro score-attack arcade game inspired by the ZX Spectrum era. Bounce the balls to safety, build up your combo and compete for the highest score on the global and national leaderboards!",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Phemx",
+   "price": "",
+   "released": "2026-12-26",
    "type": "game"
   },
   "4776500": {
@@ -95226,6 +95369,33 @@
    "released": null,
    "type": "game"
   },
+  "5234260": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Run a chaotic burger shop with Akami Karubi in this single-player cooking action game! Decode recipes from order names, grill, fry, chop, and stack. Juggle hungry customers and busy cooking stations, learn from their reactions, and chase the perfect burger and a new high score.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Akami Karubi's Hectic Burger Shop",
+   "price": "£5.69",
+   "released": "2026-12-25",
+   "type": "game"
+  },
   "5234330": {
    "adult": false,
    "categories": [
@@ -98302,6 +98472,36 @@
    "name": "Sort The Cats",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5278520": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "Full controller support",
+    "Gamepad Recommended",
+    "Playable without Timed Input",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "An anime-inspired 3D hack-and-slash game where you chain attacks, dodge enemy strikes, unleash powerful abilities, and challenge yourself to defeat a dangerous boss.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Free To Play"
+   ],
+   "name": "ARUFA - The Blade of Fate",
+   "price": "",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5278970": {
@@ -104792,8 +104992,8 @@
     "Remote Play Together",
     "Family Sharing"
    ],
-   "checked": "2026-12-18",
-   "coming_soon": true,
+   "checked": "2026-12-26",
+   "coming_soon": false,
    "demo_ids": [],
    "desc": "A cozy snow-clearing sim set in a blizzard-buried Nordic village. Dig out snowed-in cabins, rescue stranded cats, and unearth ancient coins to upgrade from a humble shovel to crazy items like a flamethrower. Play at your own pace in fully simulated snow.",
    "free": false,
@@ -104805,8 +105005,8 @@
     "Simulation"
    ],
    "name": "Shovel That Snow: Nordic Cleaner",
-   "price": "",
-   "released": null,
+   "price": "£3.59",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5342560": {
@@ -136177,6 +136377,8 @@
    "name": "Pigeon Agents",
    "price": "",
    "released": "2026-12-11",
+   "tags": [],
+   "tags_checked": "2026-12-26",
    "type": "game"
   },
   "5538640": {
@@ -138926,6 +139128,38 @@
    "name": "Licensed to Love: Natsume",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5554130": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Win a rock-paper-scissors showdown to make your move in noughts and crosses. Claim an empty square or steal one by beating the token on it. Get three in a row before your opponent does. Play online, share a screen or practise against the CPU.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "TACTICTOE",
+   "price": "",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5554310": {
@@ -153092,6 +153326,30 @@
    "released": null,
    "type": "game"
   },
+  "5653360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [
+    "5837500"
+   ],
+   "desc": "Avoid the obstacles so that Whity keeps falling for as long as possible.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "Whity Falls",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5653540": {
    "adult": false,
    "categories": [
@@ -156134,6 +156392,27 @@
    "released": null,
    "type": "game"
   },
+  "5673770": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Bloom Match, a match‑2 puzzle with 1,000+ vector flowers. Gather blooms for your Flower Catalogue. Pick Classic (4 difficulties) or roguelite Endless Mode. Floral feast awaits! …A secret trigger in the title logo? What if you match that special pair…",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "Bloom Match",
+   "price": "£3.77",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5673950": {
    "adult": false,
    "categories": [
@@ -156937,6 +157216,38 @@
     "RPG"
    ],
    "name": "PURE GRIND",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5679530": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Touch Only Option",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Grow a glowing mycelium colony across the forest floor, wake the ancient World Tree, climb it to make its Crown bloom, then spread your spores to seven more planets. A cozy incremental game you can finish in an evening or two.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Early Access"
+   ],
+   "name": "Sporefall",
    "price": "",
    "released": null,
    "type": "game"
@@ -157864,6 +158175,27 @@
    "name": "Sex Bomber: Her Private Collection",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5690530": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A cozy, relaxing slime game that caters to those who love squishy ASMR and satisfying tactile feedback. Squish, stretch, cut, and fold more than 20 different types of slime. Add toppings, mix-ins, and even pour wax over your slime. Jiggliest Jelly is powered by real ASMR slime sounds.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual"
+   ],
+   "name": "Jiggliest Jelly",
+   "price": "£2.30",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5690770": {
@@ -159433,6 +159765,38 @@
    "released": null,
    "type": "game"
   },
+  "5737190": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [
+    "5795350"
+   ],
+   "desc": "A bite-sized, fast-paced sci-fi bullet-heaven shooter. Choose random upgrades, empower your weapons, unlock special enhancements and weapon evolutions, and blast through swarms of relentless bugs!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "MOTHERSHIP Defence",
+   "price": "£4.31",
+   "released": "2026-12-26",
+   "type": "game"
+  },
   "5737280": {
    "adult": false,
    "categories": [
@@ -160528,6 +160892,67 @@
    "released": null,
    "skip": true,
    "type": "dlc"
+  },
+  "5772680": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A cozy first-person tidy-up game for diecast fans. Dig through a loft buried in 2,000 pocket cars, hold every find up close, sort series into display cases, toss the junk, sell the dupes and hunt three legendary cars. Solo or co-op with friends.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Simulation"
+   ],
+   "name": "Diecast Collector: Tidy Up",
+   "price": "£3.83",
+   "released": "2026-12-26",
+   "type": "game"
+  },
+  "5772870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Steam Workshop",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Move to a village that grows with you: build your home, make friends, fall in love, start a family and play on through the generations. A cosy life sim in pixel art with gardening, careers, a business of your own and more than 30 villagers, each with a story of their own to tell.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Pocket Lives",
+   "price": "£8.47",
+   "released": "2026-12-26",
+   "type": "game"
   },
   "5772990": {
    "adult": false,
@@ -161985,6 +162410,34 @@
    "released": null,
    "type": "game"
   },
+  "5792500": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A co-op first-person shooter for 1–6 players. Hold a desert fort against escalating militia waves, then drive out between waves to raid enemy camps, free gunmen to fight for you and haul home the ammo and building material that keep your walls standing. No shop: everything you use, you took.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Strategy"
+   ],
+   "name": "Escalation: Storm the Fort",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5793540": {
    "adult": false,
    "categories": [
@@ -162008,6 +162461,36 @@
    "name": "LiangYu",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5793640": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "LAN Co-op",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-26",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Build a high-rise one brick at a time, solo or in co-op with friends, online or via LAN. Spread the mortar, catch a delivery and hire a crew to keep the bricks moving. If your mate falls off the scaffold, grab a hammer. Yes, for the leg.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Trust Me, I'm a Builder",
+   "price": "£3.98",
+   "released": "2026-12-26",
    "type": "game"
   },
   "5794040": {
@@ -166518,7 +167001,7 @@
    ],
    [
     "2026-12-26",
-    37
+    28
    ]
   ],
   "1813640": [
@@ -166736,7 +167219,7 @@
    ],
    [
     "2026-12-26",
-    9760
+    14437
    ]
   ],
   "2331930": [
@@ -166830,6 +167313,12 @@
   "2511760": [
    [
     "2026-12-23",
+    0
+   ]
+  ],
+  "2520770": [
+   [
+    "2026-12-26",
     0
    ]
   ],
@@ -167882,7 +168371,7 @@
   "3686020": [
    [
     "2026-12-26",
-    0
+    1
    ]
   ],
   "3694460": [
@@ -168678,7 +169167,7 @@
    ],
    [
     "2026-12-26",
-    32961
+    46599
    ]
   ],
   "4121780": [
@@ -168802,7 +169291,7 @@
    ],
    [
     "2026-12-26",
-    262
+    344
    ]
   ],
   "4150110": [
@@ -168866,7 +169355,7 @@
    ],
    [
     "2026-12-26",
-    16447
+    24183
    ]
   ],
   "4155330": [
@@ -169154,7 +169643,7 @@
    ],
    [
     "2026-12-26",
-    146359
+    277616
    ]
   ],
   "4269330": [
@@ -169324,7 +169813,7 @@
    ],
    [
     "2026-12-26",
-    105
+    217
    ]
   ],
   "4308270": [
@@ -169379,6 +169868,12 @@
    [
     "2026-12-05",
     23
+   ]
+  ],
+  "4337870": [
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "4338870": [
@@ -169446,7 +169941,7 @@
    ],
    [
     "2026-12-26",
-    35059
+    46003
    ]
   ],
   "4350100": [
@@ -169580,7 +170075,7 @@
    ],
    [
     "2026-12-26",
-    938
+    1140
    ]
   ],
   "4381530": [
@@ -169854,7 +170349,7 @@
    ],
    [
     "2026-12-26",
-    425
+    487
    ]
   ],
   "4427280": [
@@ -170270,7 +170765,7 @@
    ],
    [
     "2026-12-26",
-    7
+    8
    ]
   ],
   "4522450": [
@@ -170356,7 +170851,7 @@
    ],
    [
     "2026-12-26",
-    29444
+    61963
    ]
   ],
   "4530570": [
@@ -171044,7 +171539,7 @@
    ],
    [
     "2026-12-26",
-    53
+    127
    ]
   ],
   "4636160": [
@@ -171781,6 +172276,12 @@
     0
    ]
   ],
+  "4740410": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "4741220": [
    [
     "2026-12-16",
@@ -171923,6 +172424,12 @@
    [
     "2026-12-11",
     2
+   ]
+  ],
+  "4775510": [
+   [
+    "2026-12-26",
+    3
    ]
   ],
   "4776900": [
@@ -172880,7 +173387,7 @@
    ],
    [
     "2026-12-26",
-    0
+    2
    ]
   ],
   "4916020": [
@@ -173510,7 +174017,7 @@
    ],
    [
     "2026-12-26",
-    93
+    250
    ]
   ],
   "4993790": [
@@ -173670,7 +174177,7 @@
    ],
    [
     "2026-12-26",
-    138
+    230
    ]
   ],
   "5008820": [
@@ -174260,7 +174767,7 @@
    ],
    [
     "2026-12-26",
-    8
+    7
    ]
   ],
   "5070720": [
@@ -176413,6 +176920,12 @@
     0
    ]
   ],
+  "5234260": [
+   [
+    "2026-12-26",
+    28
+   ]
+  ],
   "5234350": [
    [
     "2026-11-29",
@@ -177038,6 +177551,12 @@
   "5277980": [
    [
     "2026-11-27",
+    0
+   ]
+  ],
+  "5278520": [
+   [
+    "2026-12-26",
     0
    ]
   ],
@@ -177959,6 +178478,12 @@
     0
    ]
   ],
+  "5342180": [
+   [
+    "2026-12-26",
+    7
+   ]
+  ],
   "5342560": [
    [
     "2026-12-04",
@@ -178252,7 +178777,7 @@
    ],
    [
     "2026-12-26",
-    15
+    27
    ]
   ],
   "5356280": [
@@ -179606,7 +180131,7 @@
   "5443930": [
    [
     "2026-12-26",
-    8
+    13
    ]
   ],
   "5444090": [
@@ -180790,7 +181315,7 @@
   "5519820": [
    [
     "2026-12-26",
-    8
+    5
    ]
   ],
   "5519910": [
@@ -181160,7 +181685,7 @@
   "5538620": [
    [
     "2026-12-26",
-    3681
+    12765
    ]
   ],
   "5538640": [
@@ -181437,6 +181962,12 @@
    [
     "2026-12-05",
     2
+   ]
+  ],
+  "5554130": [
+   [
+    "2026-12-26",
+    1
    ]
   ],
   "5554190": [
@@ -182326,7 +182857,7 @@
    ],
    [
     "2026-12-26",
-    713
+    1080
    ]
   ],
   "5586760": [
@@ -183546,7 +184077,7 @@
    ],
    [
     "2026-12-26",
-    536
+    109
    ]
   ],
   "5644060": [
@@ -183780,7 +184311,7 @@
    ],
    [
     "2026-12-26",
-    103
+    116
    ]
   ],
   "5658250": [
@@ -184035,6 +184566,12 @@
     2
    ]
   ],
+  "5673770": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "5675590": [
    [
     "2026-12-21",
@@ -184273,6 +184810,12 @@
     0
    ]
   ],
+  "5690530": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
   "5690770": [
    [
     "2026-12-24",
@@ -184398,7 +184941,7 @@
    ],
    [
     "2026-12-26",
-    0
+    2
    ]
   ],
   "5734460": [
@@ -184424,7 +184967,7 @@
    ],
    [
     "2026-12-26",
-    34174
+    131467
    ]
   ],
   "5734950": [
@@ -184437,6 +184980,12 @@
    [
     "2026-12-25",
     1
+   ]
+  ],
+  "5737190": [
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "5737280": [
@@ -184464,7 +185013,7 @@
    ],
    [
     "2026-12-26",
-    48
+    64
    ]
   ],
   "5756280": [
@@ -184597,6 +185146,18 @@
     0
    ]
   ],
+  "5772680": [
+   [
+    "2026-12-26",
+    0
+   ]
+  ],
+  "5772870": [
+   [
+    "2026-12-26",
+    1
+   ]
+  ],
   "5772990": [
    [
     "2026-12-26",
@@ -184636,7 +185197,7 @@
   "5786040": [
    [
     "2026-12-26",
-    0
+    1
    ]
   ],
   "5788390": [
@@ -184683,6 +185244,12 @@
    [
     "2026-12-18",
     2
+   ]
+  ],
+  "5793640": [
+   [
+    "2026-12-26",
+    4
    ]
   ],
   "5795690": [
@@ -184797,6 +185364,12 @@
    [
     "2026-12-26",
     2
+   ]
+  ],
+  "5837500": [
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "5871010": [
@@ -185732,7 +186305,7 @@
    ],
    [
     "2026-12-26",
-    52
+    53
    ]
   ],
   "1687540": [
@@ -185790,7 +186363,7 @@
    ],
    [
     "2026-12-26",
-    41
+    42
    ]
   ],
   "1731290": [
@@ -188766,7 +189339,7 @@
    ],
    [
     "2026-12-26",
-    42
+    41
    ]
   ],
   "3230960": [
@@ -189752,7 +190325,7 @@
    ],
    [
     "2026-12-26",
-    53
+    52
    ]
   ],
   "3978820": [
