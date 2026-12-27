@@ -41874,6 +41874,33 @@
    "released": "2026-11-25",
    "type": "game"
   },
+  "4309990": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "If you stop, the light dies. If you turn, darkness takes over. As a patient trapped in Grinnel, escape this psychological horror nightmare with Dr. Esin. Use your visor in the atmospheric labyrinth and never look back; in this surreal thriller, your gaze is your worst enemy.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Grinnel",
+   "price": "£4.59",
+   "released": "2026-12-27",
+   "type": "game"
+  },
   "4311660": {
    "adult": false,
    "categories": [
@@ -50604,6 +50631,37 @@
    "name": "Terminal Drift",
    "price": "£8.17",
    "released": "2026-12-04",
+   "type": "game"
+  },
+  "4560870": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Adjustable Difficulty",
+    "Gamepad Recommended",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A roguelike action game where you absorb bullets to fight. Switch between Light and Dark, turn bullets into energy, and unleash powerful bursts! Build your skills and survive the overwhelming bullet storm.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action"
+   ],
+   "name": "ガッチャ！サバイバー",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4561080": {
@@ -83206,6 +83264,34 @@
     "Indie"
    ],
    "name": "Riskline",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5082480": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "In-App Purchases",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Lose control or lose yourself. Can you master your emotions? A shared deck, no deckbuilding. Rivals can change your hand. At the end of any turn, 0 or 8+ cards can knock you out. Face the CPU or join a table for up to four online. Challenge friends in custom matches or rivals in ranked play.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "EMOLDAU-Fairy-",
    "price": "",
    "released": null,
    "type": "game"
@@ -140480,6 +140566,33 @@
    "released": null,
    "type": "game"
   },
+  "5556410": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Adjustable Text Size",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [
+    "5833020"
+   ],
+   "desc": "Drive for Jeff’s taxi company in this first-person taxi simulator set in Ironbound. Take bookings by phone, pick up passengers, deliver parcels, and keep your cab on the road. Save enough and you can buy your own taxi, then the company itself.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Taxi: On Duty – A Taxi Simulator",
+   "price": "£4.68",
+   "released": "2026-12-27",
+   "type": "game"
+  },
   "5556530": {
    "adult": false,
    "categories": [
@@ -142620,6 +142733,28 @@
    "name": "Awake or Sleep: Anomaly",
    "price": "£5.73",
    "released": "2026-11-27",
+   "type": "game"
+  },
+  "5568970": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Restore a vast illustrated 2D library, one book at a time. Inspect titles and numbered volumes, reunite 117 collections across 16 bookcases, and find the rightful place of 1,119 books. Explore the library and zoom in on the shelves at your own pace.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "Quiet Stacks",
+   "price": "£4.79",
+   "released": "2026-12-27",
    "type": "game"
   },
   "5569420": {
@@ -159980,6 +160115,34 @@
    "released": "2026-12-26",
    "type": "game"
   },
+  "5698220": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Scrape your first tile with a bank card. Earn cash, upgrade to a turbo vacuum and automate a million square metres of cleaning in this incremental game. Play solo or in 4-player co-op with voice chat. Relaxed lets you skip combat. Switch to Chaos to find out why the roaches wear helmets.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Supermarket Clean Up 2027",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5698280": {
    "adult": false,
    "categories": [
@@ -164137,6 +164300,24 @@
    "released": "2026-12-27",
    "type": "game"
   },
+  "5793480": {
+   "adult": false,
+   "categories": [],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "AM: 11-in-1 SFX &amp; Music Production Studio is an all-in-one desktop audio suite for indie game developers. Compose deterministic music, sequence 16-bit trackers, synthesize TTS voices, custom arcade, weapon, and horror SFX, master tracks, and batch-convert files with zero generative AI.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Audio Production"
+   ],
+   "name": "AM: 11-in-1 SFX & Music Production Studio",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5793540": {
    "adult": false,
    "categories": [
@@ -164715,6 +164896,33 @@
     "Indie"
    ],
    "name": "Cash on the Loose",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
+  "5798500": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "A cozy steampunk co-op factory for 1-8 players. Ten million pieces of colorful cloth cover the field: gather them by hand, vacuum, robot and steam shovel, then wash, dry, shred, spin and pack them into spools on a factory line you build yourself.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "Fab Spool",
    "price": "",
    "released": null,
    "type": "game"
@@ -168959,7 +169167,7 @@
    ],
    [
     "2026-12-27",
-    26
+    23
    ]
   ],
   "1813640": [
@@ -169247,7 +169455,7 @@
    ],
    [
     "2026-12-27",
-    6
+    1
    ]
   ],
   "2471390": [
@@ -170219,7 +170427,7 @@
   "3613050": [
    [
     "2026-12-27",
-    14
+    25
    ]
   ],
   "3618770": [
@@ -170297,7 +170505,7 @@
   "3673110": [
    [
     "2026-12-27",
-    0
+    1
    ]
   ],
   "3676550": [
@@ -171101,7 +171309,7 @@
    ],
    [
     "2026-12-27",
-    12081
+    9333
    ]
   ],
   "4121780": [
@@ -171225,7 +171433,7 @@
    ],
    [
     "2026-12-27",
-    414
+    309
    ]
   ],
   "4150110": [
@@ -171289,7 +171497,7 @@
    ],
    [
     "2026-12-27",
-    10801
+    8907
    ]
   ],
   "4155330": [
@@ -171571,7 +171779,7 @@
    ],
    [
     "2026-12-27",
-    402551
+    336912
    ]
   ],
   "4269330": [
@@ -171731,12 +171939,18 @@
    ],
    [
     "2026-12-27",
-    292
+    248
    ]
   ],
   "4308270": [
    [
     "2026-11-27",
+    0
+   ]
+  ],
+  "4309990": [
+   [
+    "2026-12-27",
     0
    ]
   ],
@@ -171863,7 +172077,7 @@
    ],
    [
     "2026-12-27",
-    20078
+    15637
    ]
   ],
   "4350100": [
@@ -172269,7 +172483,7 @@
    ],
    [
     "2026-12-27",
-    581
+    522
    ]
   ],
   "4427280": [
@@ -172679,7 +172893,7 @@
    ],
    [
     "2026-12-27",
-    13
+    7
    ]
   ],
   "4522450": [
@@ -172765,7 +172979,7 @@
    ],
    [
     "2026-12-27",
-    65578
+    51505
    ]
   ],
   "4530570": [
@@ -173441,7 +173655,7 @@
    ],
    [
     "2026-12-27",
-    133
+    90
    ]
   ],
   "4635690": [
@@ -174373,7 +174587,7 @@
    ],
    [
     "2026-12-27",
-    4
+    1
    ]
   ],
   "4788060": [
@@ -175209,7 +175423,7 @@
    ],
    [
     "2026-12-27",
-    2
+    4
    ]
   ],
   "4916020": [
@@ -175849,7 +176063,7 @@
    ],
    [
     "2026-12-27",
-    52
+    17
    ]
   ],
   "4993790": [
@@ -176009,7 +176223,7 @@
    ],
    [
     "2026-12-27",
-    337
+    266
    ]
   ],
   "5008820": [
@@ -176091,7 +176305,7 @@
   "5023050": [
    [
     "2026-12-27",
-    18
+    29
    ]
   ],
   "5026310": [
@@ -176603,7 +176817,7 @@
    ],
    [
     "2026-12-27",
-    17
+    9
    ]
   ],
   "5070490": [
@@ -176989,7 +177203,7 @@
    ],
    [
     "2026-12-27",
-    0
+    1
    ]
   ],
   "5109620": [
@@ -178563,7 +178777,7 @@
   "5222520": [
    [
     "2026-12-27",
-    1
+    2
    ]
   ],
   "5222670": [
@@ -178921,7 +179135,7 @@
    ],
    [
     "2026-12-27",
-    14487
+    12478
    ]
   ],
   "5246820": [
@@ -179905,7 +180119,7 @@
   "5321580": [
    [
     "2026-12-27",
-    0
+    2
    ]
   ],
   "5322090": [
@@ -180173,7 +180387,7 @@
   "5337400": [
    [
     "2026-12-27",
-    1
+    4
    ]
   ],
   "5337690": [
@@ -180547,7 +180761,7 @@
    ],
    [
     "2026-12-27",
-    28
+    23
    ]
   ],
   "5356280": [
@@ -183377,7 +183591,7 @@
    ],
    [
     "2026-12-27",
-    4442
+    3000
    ]
   ],
   "5538640": [
@@ -183415,7 +183629,7 @@
   "5539370": [
    [
     "2026-12-27",
-    0
+    1
    ]
   ],
   "5540060": [
@@ -183659,6 +183873,12 @@
    ],
    [
     "2026-12-06",
+    0
+   ]
+  ],
+  "5556410": [
+   [
+    "2026-12-27",
     0
    ]
   ],
@@ -183910,6 +184130,12 @@
    [
     "2026-11-27",
     2
+   ]
+  ],
+  "5568970": [
+   [
+    "2026-12-27",
+    0
    ]
   ],
   "5569820": [
@@ -184531,7 +184757,7 @@
    ],
    [
     "2026-12-27",
-    1044
+    929
    ]
   ],
   "5586760": [
@@ -185969,7 +186195,7 @@
   "5654950": [
    [
     "2026-12-27",
-    1
+    0
    ]
   ],
   "5655130": [
@@ -186051,7 +186277,7 @@
    ],
    [
     "2026-12-27",
-    70
+    65
    ]
   ],
   "5658250": [
@@ -186717,7 +186943,7 @@
   "5732400": [
    [
     "2026-12-27",
-    1
+    2
    ]
   ],
   "5733600": [
@@ -186767,7 +186993,7 @@
    ],
    [
     "2026-12-27",
-    12593
+    5335
    ]
   ],
   "5734950": [
@@ -186823,7 +187049,7 @@
    ],
    [
     "2026-12-27",
-    102
+    76
    ]
   ],
   "5756280": [
@@ -186911,7 +187137,7 @@
   "5770260": [
    [
     "2026-12-27",
-    2
+    0
    ]
   ],
   "5770280": [
@@ -187085,7 +187311,7 @@
   "5793160": [
    [
     "2026-12-27",
-    170
+    174
    ]
   ],
   "5793640": [
@@ -189283,7 +189509,7 @@
    ],
    [
     "2026-12-27",
-    29
+    30
    ]
   ],
   "2235430": [
@@ -191573,7 +191799,7 @@
    ],
    [
     "2026-12-27",
-    71
+    72
    ]
   ],
   "3371050": [
@@ -192327,7 +192553,7 @@
    ],
    [
     "2026-12-27",
-    30
+    29
    ]
   ],
   "4031890": [
@@ -193015,7 +193241,7 @@
    ],
    [
     "2026-12-27",
-    72
+    71
    ]
   ],
   "4413800": [
