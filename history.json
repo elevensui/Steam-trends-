@@ -12656,6 +12656,33 @@
    "released": null,
    "type": "game"
   },
+  "2506200": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Gamepad Recommended",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "&quot;Kane TV: The Game&quot; is a tribute game based around the characters of the Kane TV channel! Join Kane in his adventure through out many virtual worlds which resembles classic games from the 80's and the 90's!",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Kane TV: The Game",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "2507950": {
    "checked": "2026-11-07",
    "desc": "Play for free in operator-based extraction and full-scale combined arms warfare. Become elite Operators, customize an ever-expanding arsenal of weapons, and deploy into thrill-packed missions across multiple modes.",
@@ -26138,6 +26165,30 @@
    "released": "2026-11-26",
    "type": "game"
   },
+  "3613050": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "Co-op",
+    "Online Co-op",
+    "Full controller support",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Gravebound is a co-op PvE extraction shooter for solo players and Squads of up to 3, set in a wasteland overrun by murderous appliances. Scavenge parts, extract alive, and craft your loot into deadlier gear back at basecamp.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action"
+   ],
+   "name": "Gravebound",
+   "price": "£3.83",
+   "released": "2026-12-27",
+   "type": "game"
+  },
   "361420": {
    "adult": false,
    "categories": [
@@ -29054,6 +29105,29 @@
    "name": "Şehri Racon",
    "price": "£1.69",
    "released": "2026-12-10",
+   "type": "game"
+  },
+  "3791760": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A fox girl moves into a corner of your Windows desktop. Pet her, share a cookie and see what happens on the third treat. Grow closer to unlock new looks and a tiny fox friend. She can even remind you when it’s time for a break.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Your Fox Wife",
+   "price": "£0.80",
+   "released": "2026-12-27",
    "type": "game"
   },
   "3793190": {
@@ -77132,6 +77206,37 @@
    "released": null,
    "type": "game"
   },
+  "5023050": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Steam Workshop",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A free-to-play survival shooter on a low-poly island. Loot monuments, rob an armored train, build a base and raid everyone else's. Go solo or bring a team, and get your haul home before another player takes it.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Massively Multiplayer"
+   ],
+   "name": "SUMMIT",
+   "price": "",
+   "released": "2026-12-27",
+   "type": "game"
+  },
   "5023180": {
    "adult": false,
    "categories": [
@@ -95174,6 +95279,33 @@
    "released": "2026-11-19",
    "type": "game"
   },
+  "5222520": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Camera Comfort",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Make burritos fast, beat the clock, and throw your creations into the hole before the bomb goes off. Burrito Aftermath is a chaotic first-person arcade cooking game about speed, high scores, unlocks, with questionable concerns for work place safety",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Burrito Aftermath",
+   "price": "",
+   "released": "2026-12-27",
+   "type": "game"
+  },
   "5222820": {
    "adult": false,
    "categories": [
@@ -104942,6 +105074,31 @@
    "name": "Fin and Flora",
    "price": "£4.19",
    "released": "2026-12-19",
+   "type": "game"
+  },
+  "5337400": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "CAKE WATCH is not just a game, but a crowning jewel to grace your library. Take the harrowing journey to sit upon your throne (wooden chair) and watch the centre of the universe light anew (watch the birthday cake). You shall receive the ultimate reward for your efforts (little achievement).",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Cake Watch",
+   "price": "",
+   "released": "2026-12-27",
    "type": "game"
   },
   "5337410": {
@@ -149664,23 +149821,20 @@
     "Family Sharing",
     "Steam Timeline"
    ],
-   "checked": "2026-12-11",
-   "coming_soon": true,
-   "demo_ids": [
-    "5805640"
-   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
    "desc": "Pinball roguelite: Bail out a bankrupt pinball machine. It hates you for it. The drain is payday: your ball cashes in points times multi the moment it falls. Rebuild the table in the workshop, take on twelve bosses and clear the machine's debt. Don't expect a thank-you.",
    "free": false,
    "fullgame": "",
    "fullgame_name": "",
    "genres": [
     "Action",
-    "Indie",
-    "Early Access"
+    "Indie"
    ],
    "name": "Pinsolvent",
-   "price": "",
-   "released": null,
+   "price": "£4.69",
+   "released": "2026-12-27",
    "type": "game"
   },
   "5616110": {
@@ -153658,6 +153812,43 @@
    "name": "Over The Moon",
    "price": "£2.39",
    "released": "2026-12-15",
+   "type": "game"
+  },
+  "5647400": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "Co-op",
+    "LAN Co-op",
+    "Shared/Split Screen Co-op",
+    "Shared/Split Screen",
+    "Cross-Platform Multiplayer",
+    "Steam Achievements",
+    "Full controller support",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "An old game's Core is deleting everything imperfect, and little Glitch is first on its list. Is he really just a bug, or something more? Help him learn the truth, make friends and find the one who created him. Freeze mid-jump, copy, rewind time and leap through portals!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Glitch: Living Patch",
+   "price": "£4.86",
+   "released": "2026-12-27",
    "type": "game"
   },
   "5647490": {
@@ -163425,6 +163616,34 @@
    "released": null,
    "type": "game"
   },
+  "5793120": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2026-12-27",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "The UGC card game born from social media. Your social media account becomes a card! Collect your friends' cards, build a deck, and outwit your rivals in 5-minute battles of mind games.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Free To Play"
+   ],
+   "name": "Clone Duel",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5793540": {
    "adult": false,
    "categories": [
@@ -168024,7 +168243,7 @@
    ],
    [
     "2026-12-27",
-    2
+    0
    ]
   ],
   "1540920": [
@@ -168164,7 +168383,7 @@
    ],
    [
     "2026-12-27",
-    42
+    36
    ]
   ],
   "1813640": [
@@ -168376,7 +168595,7 @@
    ],
    [
     "2026-12-27",
-    9661
+    15361
    ]
   ],
   "2331930": [
@@ -168452,7 +168671,7 @@
    ],
    [
     "2026-12-27",
-    2
+    3
    ]
   ],
   "2471390": [
@@ -169421,6 +169640,12 @@
     3
    ]
   ],
+  "3613050": [
+   [
+    "2026-12-27",
+    14
+   ]
+  ],
   "3618770": [
    [
     "2026-12-12",
@@ -169641,6 +169866,12 @@
    [
     "2026-12-10",
     0
+   ]
+  ],
+  "3791760": [
+   [
+    "2026-12-27",
+    6
    ]
   ],
   "3797790": [
@@ -170288,7 +170519,7 @@
    ],
    [
     "2026-12-27",
-    36857
+    38324
    ]
   ],
   "4121780": [
@@ -170412,7 +170643,7 @@
    ],
    [
     "2026-12-27",
-    276
+    351
    ]
   ],
   "4150110": [
@@ -170476,7 +170707,7 @@
    ],
    [
     "2026-12-27",
-    15880
+    17886
    ]
   ],
   "4155330": [
@@ -170758,7 +170989,7 @@
    ],
    [
     "2026-12-27",
-    150437
+    321604
    ]
   ],
   "4269330": [
@@ -170918,7 +171149,7 @@
    ],
    [
     "2026-12-27",
-    127
+    229
    ]
   ],
   "4308270": [
@@ -171050,7 +171281,7 @@
    ],
    [
     "2026-12-27",
-    38521
+    43728
    ]
   ],
   "4350100": [
@@ -171182,7 +171413,7 @@
    ],
    [
     "2026-12-27",
-    845
+    890
    ]
   ],
   "4381530": [
@@ -171456,7 +171687,7 @@
    ],
    [
     "2026-12-27",
-    442
+    552
    ]
   ],
   "4427280": [
@@ -171866,7 +172097,7 @@
    ],
    [
     "2026-12-27",
-    5
+    9
    ]
   ],
   "4522450": [
@@ -171952,7 +172183,7 @@
    ],
    [
     "2026-12-27",
-    33646
+    69893
    ]
   ],
   "4530570": [
@@ -172628,7 +172859,7 @@
    ],
    [
     "2026-12-27",
-    76
+    125
    ]
   ],
   "4635690": [
@@ -172638,7 +172869,7 @@
    ],
    [
     "2026-12-27",
-    1
+    4
    ]
   ],
   "4636160": [
@@ -173560,7 +173791,7 @@
    ],
    [
     "2026-12-27",
-    1
+    3
    ]
   ],
   "4788060": [
@@ -173958,7 +174189,7 @@
    ],
    [
     "2026-12-27",
-    0
+    1
    ]
   ],
   "4856290": [
@@ -174378,7 +174609,7 @@
    ],
    [
     "2026-12-27",
-    5
+    7
    ]
   ],
   "4916020": [
@@ -174898,7 +175129,7 @@
    ],
    [
     "2026-12-27",
-    1
+    0
    ]
   ],
   "4985310": [
@@ -175012,7 +175243,7 @@
    ],
    [
     "2026-12-27",
-    101
+    170
    ]
   ],
   "4993790": [
@@ -175172,7 +175403,7 @@
    ],
    [
     "2026-12-27",
-    154
+    263
    ]
   ],
   "5008820": [
@@ -175251,6 +175482,12 @@
     8
    ]
   ],
+  "5023050": [
+   [
+    "2026-12-27",
+    13
+   ]
+  ],
   "5026310": [
    [
     "2026-12-23",
@@ -175310,7 +175547,7 @@
    ],
    [
     "2026-12-27",
-    3
+    9
    ]
   ],
   "5031770": [
@@ -175754,7 +175991,7 @@
    ],
    [
     "2026-12-27",
-    8
+    16
    ]
   ],
   "5070490": [
@@ -177707,6 +177944,12 @@
     11
    ]
   ],
+  "5222520": [
+   [
+    "2026-12-27",
+    1
+   ]
+  ],
   "5222670": [
    [
     "2026-12-15",
@@ -178059,6 +178302,10 @@
    [
     "2026-12-24",
     9191
+   ],
+   [
+    "2026-12-27",
+    14487
    ]
   ],
   "5246820": [
@@ -179301,6 +179548,12 @@
     0
    ]
   ],
+  "5337400": [
+   [
+    "2026-12-27",
+    2
+   ]
+  ],
   "5337690": [
    [
     "2026-12-16",
@@ -179666,7 +179919,7 @@
    ],
    [
     "2026-12-27",
-    15
+    31
    ]
   ],
   "5356280": [
@@ -181758,7 +182011,7 @@
    ],
    [
     "2026-12-27",
-    1
+    0
    ]
   ],
   "5499620": [
@@ -182496,7 +182749,7 @@
    ],
    [
     "2026-12-27",
-    4097
+    8442
    ]
   ],
   "5538640": [
@@ -183146,7 +183399,7 @@
    ],
    [
     "2026-12-27",
-    0
+    1
    ]
   ],
   "5573660": [
@@ -183644,7 +183897,7 @@
    ],
    [
     "2026-12-27",
-    630
+    1064
    ]
   ],
   "5586760": [
@@ -184292,7 +184545,7 @@
   "5607980": [
    [
     "2026-12-27",
-    2
+    0
    ]
   ],
   "5608190": [
@@ -184461,6 +184714,12 @@
    [
     "2026-12-06",
     0
+   ]
+  ],
+  "5615890": [
+   [
+    "2026-12-27",
+    1
    ]
   ],
   "5616110": [
@@ -184902,7 +185161,7 @@
    ],
    [
     "2026-12-27",
-    13
+    6
    ]
   ],
   "5644060": [
@@ -184930,6 +185189,12 @@
   "5646350": [
    [
     "2026-12-16",
+    0
+   ]
+  ],
+  "5647400": [
+   [
+    "2026-12-27",
     0
    ]
   ],
@@ -185140,7 +185405,7 @@
    ],
    [
     "2026-12-27",
-    118
+    105
    ]
   ],
   "5658250": [
@@ -185808,7 +186073,7 @@
    ],
    [
     "2026-12-27",
-    4
+    1
    ]
   ],
   "5734460": [
@@ -185838,7 +186103,7 @@
    ],
    [
     "2026-12-27",
-    74344
+    148328
    ]
   ],
   "5734950": [
@@ -185888,7 +186153,7 @@
    ],
    [
     "2026-12-27",
-    30
+    58
    ]
   ],
   "5756280": [
@@ -186266,7 +186531,7 @@
    ],
    [
     "2026-12-27",
-    3
+    6
    ]
   ],
   "5837500": [
@@ -188428,7 +188693,7 @@
    ],
    [
     "2026-12-27",
-    72
+    73
    ]
   ],
   "2272360": [
@@ -188660,7 +188925,7 @@
    ],
    [
     "2026-12-27",
-    31
+    32
    ]
   ],
   "2381520": [
@@ -189240,7 +189505,7 @@
    ],
    [
     "2026-12-27",
-    32
+    31
    ]
   ],
   "2719590": [
@@ -189684,7 +189949,7 @@
    ],
    [
     "2026-12-27",
-    45
+    46
    ]
   ],
   "2873440": [
@@ -191820,7 +192085,7 @@
    ],
    [
     "2026-12-27",
-    46
+    45
    ]
   ],
   "4293910": [
@@ -192044,7 +192309,7 @@
    ],
    [
     "2026-12-27",
-    73
+    72
    ]
   ],
   "4413800": [
