@@ -80016,6 +80016,41 @@
    "released": null,
    "type": "game"
   },
+  "4981450": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Camera Comfort",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "ZERO TRUST is a terminal-based hacking simulator and psychological horror game. Infiltrate a secretive corporation, decrypt classified intelligence, defend against cyberattacks and confront an AI whose intentions become increasingly unsettling. Trust nothing. Question everything.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "ZERO TRUST",
+   "price": "£6.56",
+   "released": "2027-01-02",
+   "type": "game"
+  },
   "4981700": {
    "adult": false,
    "categories": [
@@ -145879,6 +145914,27 @@
    "released": "2026-12-17",
    "type": "game"
   },
+  "5528050": {
+   "adult": false,
+   "categories": [],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Iris Studio is a free creative home for artists and small teams. Share projects from any folder or NAS, make portfolio sheets with Iris Portfolio, review video frame by frame in Iris Player, and read and mark up PDFs in Iris Reader.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Free To Play",
+    "Animation & Modeling",
+    "Design & Illustration",
+    "Game Development"
+   ],
+   "name": "Iris Studio",
+   "price": "",
+   "released": "2027-01-02",
+   "type": "game"
+  },
   "5528130": {
    "adult": false,
    "categories": [
@@ -171417,6 +171473,34 @@
    "skip": true,
    "type": "music"
   },
+  "5669020": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Steam Achievements",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Classic Japanese Riichi Mahjong with a calm, elegant look. Play 4-player or 3-player (Sanma) against CPU opponents or online with Steam friends. 42 yaku, red fives, open tanyao, East-only and half-game matches, plus tenpai and wait hints that help newcomers and veterans alike.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "MAHJONG",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5669040": {
    "adult": false,
    "categories": [
@@ -178278,6 +178362,28 @@
    "released": null,
    "type": "demo"
   },
+  "5763600": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Explore dark environments by flashlight, scavenge supplies, and fight infected enemies in Blackout, a first-person survival horror game. Push through a quarantine zone, underground tunnels, and abandoned laboratories as you search for a way forward.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "Blackout",
+   "price": "£8.19",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "5764000": {
    "adult": false,
    "categories": [],
@@ -184154,6 +184260,29 @@
    "released": null,
    "type": "game"
   },
+  "5805550": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "play tournament mode and try to be in the top 3 at the end of each month to win money or you can explore the void and find rifts to different worlds with bosses or puzzles for you to complete and unlock unique mini games or you can just relax an build your dream home and enjoy or try to be number 1",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "name": "Avocado Grapple",
+   "price": "£1.60",
+   "released": "2027-01-02",
+   "type": "game"
+  },
   "5805850": {
    "adult": false,
    "categories": [
@@ -184425,6 +184554,29 @@
    "price": "",
    "released": "2026-12-17",
    "type": "demo"
+  },
+  "5807970": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [
+    "5809230"
+   ],
+   "desc": "Summon random troops on a 7×7 board and merge them into Three Kingdoms officers. Keep Guan Yu in formation for a joint skill or forge a legend with his blade. Fight 120 historical battles or challenge an AI warlord for control of two gates and a gold mine.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Strategy"
+   ],
+   "name": "Three Kingdoms Defense",
+   "price": "£7.29",
+   "released": "2027-01-01",
+   "type": "game"
   },
   "5808100": {
    "adult": false,
@@ -185662,6 +185814,32 @@
    "released": null,
    "type": "game"
   },
+  "5819380": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Steam Cloud",
+    "Stats",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A crow stole your tractor keys and flew them to the top of a mountain. You have a shotgun. Aim, fire, and let the recoil blast you up a merciless vertical climb where every fall is long, loud and entirely your fault.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie"
+   ],
+   "name": "Shotgun Climber",
+   "price": "£0.53",
+   "released": "2027-01-02",
+   "type": "game"
+  },
   "582010": {
    "checked": "2026-11-07",
    "desc": "Welcome to a new world! In Monster Hunter: World, the latest installment in the series, you can enjoy the ultimate hunting experience, using everything at your disposal to hunt monsters in a new world teeming with surprises and excitement.",
@@ -186590,6 +186768,36 @@
    "skip": true,
    "type": "music"
   },
+  "5829680": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "LAN PvP",
+    "Steam Achievements",
+    "Camera Comfort",
+    "Color Alternatives",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Outbluff a rival, challenge a witness, and trace a debt you never took on. Play thirteen card, dice, and bidding games through 120 cases. Investigate solo or bring a friend into the two-player campaign over LAN.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Strategy"
+   ],
+   "name": "The Last Ledger",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5829750": {
    "adult": false,
    "categories": [
@@ -186683,6 +186891,34 @@
    "name": "Idle Fighter",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5830470": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Partial Controller Support",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A falling-block puzzle on a cube-shaped Earth. Meteors fall from eight skies at once, and you turn the sky and the ground to fill the square rings around the core and break them. It has 7 single-player modes and online ranked matches.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "The Earth Is a Cube",
+   "price": "£6.96",
+   "released": "2027-01-02",
    "type": "game"
   },
   "5830580": {
@@ -192946,7 +193182,7 @@
   "1605140": [
    [
     "2027-01-02",
-    1
+    0
    ]
   ],
   "1624040": [
@@ -193076,7 +193312,7 @@
    ],
    [
     "2027-01-02",
-    31
+    40
    ]
   ],
   "1813640": [
@@ -193185,10 +193421,6 @@
   ],
   "2272360": [
    [
-    "2026-12-19",
-    19788
-   ],
-   [
     "2026-12-20",
     22150
    ],
@@ -193239,6 +193471,10 @@
    [
     "2027-01-01",
     14580
+   ],
+   [
+    "2027-01-02",
+    10989
    ]
   ],
   "2404240": [
@@ -193318,7 +193554,7 @@
    ],
    [
     "2027-01-02",
-    4
+    3
    ]
   ],
   "2471390": [
@@ -194112,7 +194348,7 @@
    ],
    [
     "2027-01-02",
-    7
+    2
    ]
   ],
   "3534750": [
@@ -194378,7 +194614,7 @@
    ],
    [
     "2027-01-02",
-    3
+    8
    ]
   ],
   "3741090": [
@@ -194402,7 +194638,7 @@
    ],
    [
     "2027-01-02",
-    2
+    1
    ]
   ],
   "3758770": [
@@ -194412,7 +194648,7 @@
    ],
    [
     "2027-01-02",
-    20
+    26
    ]
   ],
   "3771980": [
@@ -195166,7 +195402,7 @@
    ],
    [
     "2027-01-02",
-    209
+    244
    ]
   ],
   "4150110": [
@@ -195230,7 +195466,7 @@
    ],
    [
     "2027-01-02",
-    11334
+    15114
    ]
   ],
   "4151220": [
@@ -195474,7 +195710,7 @@
    ],
    [
     "2027-01-02",
-    155393
+    254112
    ]
   ],
   "4264010": [
@@ -195610,7 +195846,7 @@
    ],
    [
     "2027-01-02",
-    140
+    185
    ]
   ],
   "4309990": [
@@ -195768,7 +196004,7 @@
    ],
    [
     "2027-01-02",
-    31
+    42
    ]
   ],
   "4353380": [
@@ -195930,7 +196166,7 @@
    ],
    [
     "2027-01-02",
-    608
+    746
    ]
   ],
   "4381530": [
@@ -196572,7 +196808,7 @@
    ],
    [
     "2027-01-02",
-    3
+    7
    ]
   ],
   "4522450": [
@@ -196648,7 +196884,7 @@
    ],
    [
     "2027-01-02",
-    28513
+    65784
    ]
   ],
   "4532630": [
@@ -197190,7 +197426,7 @@
    ],
    [
     "2027-01-02",
-    60
+    146
    ]
   ],
   "4635690": [
@@ -198092,7 +198328,7 @@
    ],
    [
     "2027-01-02",
-    1
+    4
    ]
   ],
   "4788060": [
@@ -199395,6 +199631,12 @@
     0
    ]
   ],
+  "4981450": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "4981700": [
    [
     "2027-01-01",
@@ -199506,7 +199748,7 @@
    ],
    [
     "2027-01-02",
-    80
+    207
    ]
   ],
   "4992620": [
@@ -199666,7 +199908,7 @@
    ],
    [
     "2027-01-02",
-    112
+    123
    ]
   ],
   "5008820": [
@@ -202160,7 +202402,7 @@
    ],
    [
     "2027-01-02",
-    489
+    458
    ]
   ],
   "5237230": [
@@ -203024,7 +203266,7 @@
    ],
    [
     "2027-01-02",
-    1437
+    1757
    ]
   ],
   "5311470": [
@@ -205798,7 +206040,7 @@
   "5519060": [
    [
     "2027-01-02",
-    429
+    676
    ]
   ],
   "5519160": [
@@ -205908,6 +206150,12 @@
   "5527970": [
    [
     "2026-12-17",
+    0
+   ]
+  ],
+  "5528050": [
+   [
+    "2027-01-02",
     0
    ]
   ],
@@ -206284,7 +206532,7 @@
    ],
    [
     "2027-01-02",
-    0
+    1
    ]
   ],
   "5549260": [
@@ -206534,7 +206782,7 @@
    ],
    [
     "2027-01-02",
-    47
+    182
    ]
   ],
   "5561930": [
@@ -207166,7 +207414,7 @@
    ],
    [
     "2027-01-02",
-    646
+    733
    ]
   ],
   "5586760": [
@@ -208814,7 +209062,7 @@
    ],
    [
     "2027-01-02",
-    109
+    111
    ]
   ],
   "5658250": [
@@ -209496,7 +209744,7 @@
    ],
    [
     "2027-01-02",
-    69
+    91
    ]
   ],
   "5689490": [
@@ -209578,7 +209826,7 @@
    ],
    [
     "2027-01-02",
-    2
+    4
    ]
   ],
   "5695010": [
@@ -209886,7 +210134,7 @@
    ],
    [
     "2027-01-02",
-    52108
+    200582
    ]
   ],
   "5734950": [
@@ -210000,6 +210248,12 @@
   "5762770": [
    [
     "2026-12-25",
+    0
+   ]
+  ],
+  "5763600": [
+   [
+    "2027-01-02",
     0
    ]
   ],
@@ -210585,6 +210839,12 @@
     0
    ]
   ],
+  "5805550": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5805640": [
    [
     "2026-12-11",
@@ -210625,6 +210885,12 @@
    [
     "2026-12-17",
     2
+   ]
+  ],
+  "5807970": [
+   [
+    "2027-01-02",
+    4
    ]
   ],
   "5808100": [
@@ -210694,7 +210960,7 @@
   "5816170": [
    [
     "2027-01-02",
-    1
+    0
    ]
   ],
   "5817030": [
@@ -210730,13 +210996,19 @@
    ],
    [
     "2027-01-02",
-    683
+    996
    ]
   ],
   "5819090": [
    [
     "2026-12-31",
     0
+   ]
+  ],
+  "5819380": [
+   [
+    "2027-01-02",
+    1
    ]
   ],
   "5820030": [
@@ -210856,6 +211128,12 @@
   "5830020": [
    [
     "2027-01-01",
+    2
+   ]
+  ],
+  "5830470": [
+   [
+    "2027-01-02",
     2
    ]
   ],
@@ -211078,7 +211356,7 @@
   "5858920": [
    [
     "2027-01-02",
-    5
+    3
    ]
   ],
   "5859130": [
@@ -211172,7 +211450,7 @@
    ],
    [
     "2027-01-02",
-    262
+    793
    ]
   ],
   "5875600": [
@@ -211884,7 +212162,7 @@
    ],
    [
     "2027-01-02",
-    68
+    67
    ]
   ],
   "1614330": [
@@ -212580,7 +212858,7 @@
    ],
    [
     "2027-01-02",
-    67
+    68
    ]
   ],
   "2050420": [
@@ -213044,7 +213322,7 @@
    ],
    [
     "2027-01-02",
-    41
+    42
    ]
   ],
   "2208810": [
@@ -213682,7 +213960,7 @@
    ],
    [
     "2027-01-02",
-    80
+    81
    ]
   ],
   "2582960": [
@@ -215880,7 +216158,7 @@
    ],
    [
     "2027-01-02",
-    81
+    80
    ]
   ],
   "3864580": [
@@ -216582,7 +216860,7 @@
    ],
    [
     "2027-01-02",
-    42
+    41
    ]
   ],
   "4293910": [
