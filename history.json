@@ -5650,6 +5650,35 @@
    "released": "2024-05-08",
    "type": "game"
   },
+  "1605140": {
+   "adult": false,
+   "categories": [
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Custom Volume Controls",
+    "Playable without Timed Input",
+    "Stereo Sound",
+    "Surround Sound",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A social deduction FPS for 2 to 16 players. You need ingenuity and teamwork to understand the other players' roles, plan your strategy, kill your opponents, hide who you are and resist until time runs out.",
+   "free": true,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Free To Play"
+   ],
+   "name": "Insane Town",
+   "price": "",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "1614330": {
    "adult": false,
    "categories": [
@@ -20642,6 +20671,29 @@
    "name": "Growth: Automate & Collect",
    "price": "£7.64",
    "released": "2026-11-11",
+   "type": "game"
+  },
+  "3121430": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Every conspiracy theory is true, and you can build with it. A psychedelic tower-defense roguelite: raise occult towers, grow the maze, and stack cards that call in Bigfoot, Nibiru and UFOs. Survive to depth 10, then find out how deep your mind goes.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Strategy"
+   ],
+   "name": "MK-ULTRA Psychic Defense",
+   "price": "£3.13",
+   "released": "2027-01-01",
    "type": "game"
   },
   "3122050": {
@@ -38159,6 +38211,37 @@
    "name": "Drako: Blood Heist",
    "price": "£3.56",
    "released": "2026-11-27",
+   "type": "game"
+  },
+  "4105500": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Steam Cloud",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [
+    "4366430"
+   ],
+   "desc": "Shoot your way through endless waves of government drones! Grab loot, level up, unlock pigeons and upgrades to create unique and crazy gun loadouts as you destroy mindless waves of government robots.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Agent Pigeon 7",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4107690": {
@@ -56280,6 +56363,37 @@
    "released": "2026-11-18",
    "type": "game"
   },
+  "4602110": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Stereo Sound",
+    "Surround Sound",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A third-person dark-fantasy action RPG in the world of Drakis. Create a Warden, Binder, or Scout, fight from level 1 to 30 across hand-built lands, and play alone or with others online.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "name": "Chains of Vithra",
+   "price": "£40.99",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "4602120": {
    "adult": false,
    "categories": [
@@ -68563,8 +68677,8 @@
     "Save Anytime",
     "Family Sharing"
    ],
-   "checked": "2026-12-22",
-   "coming_soon": true,
+   "checked": "2027-01-02",
+   "coming_soon": false,
    "demo_ids": [],
    "desc": "A choice-driven fantasy visual novel with multiple romance routes, stunning anime CGs, and an emotional time-travel mystery where every decision can change the future.",
    "free": false,
@@ -68574,8 +68688,8 @@
     "RPG"
    ],
    "name": "That Letter",
-   "price": "",
-   "released": null,
+   "price": "£1.50",
+   "released": "2027-01-01",
    "type": "game"
   },
   "4842910": {
@@ -72386,6 +72500,37 @@
    "name": "RiverStones",
    "price": "",
    "released": "2026-11-24",
+   "type": "game"
+  },
+  "4894750": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "DualSense Controller Support",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "Shred your company's paperwork to earn a $1,000,000 payout. Paper Shredder is an incremental game where a sheet-after-sheet grind scales into mass document destruction. Shred, sweep, upgrade, and cut down tower-high piles of confidential records to uncover what's buried beneath. Will you sign?",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Paper Shredder",
+   "price": "",
+   "released": null,
    "type": "game"
   },
   "4894870": {
@@ -79113,6 +79258,30 @@
    "released": "2026-11-18",
    "type": "game"
   },
+  "4972620": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [
+    "5103440"
+   ],
+   "desc": "In search of your wife, you must descend into the darkness of a vast cave system. But with every step deeper, your descent becomes a journey into your own personal hell. Xydorth is a dark first-person shooter with survival horror elements.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action"
+   ],
+   "name": "Xydorth",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "4972690": {
    "adult": false,
    "categories": [
@@ -85782,6 +85951,31 @@
    "name": "Snake Echos",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5043370": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Cook by day, run the counter by night. Make 89 dishes by hand in the back of a Tokyo convenience store, stock the shelves with them, then match and serve before customers lose patience. Four weeks, one shop, and a manager with a secret.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "name": "Konbini Shift",
+   "price": "£5.46",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5043380": {
@@ -124030,6 +124224,39 @@
    "released": null,
    "type": "game"
   },
+  "5409480": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Partial Controller Support",
+    "Steam Leaderboards",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "The sequel to 2019's &quot;Prison Ball: Full Blown!&quot; is here, this time in full 3D and a mountain of features and game modes to play either single player or online! The goal is always to break the bricks and out-score your opponents. Every character in the game has their own special power trick!",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Indie",
+    "Sports"
+   ],
+   "name": "Prison Ball 2: Hard Time!",
+   "price": "£7.37",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "5409750": {
    "adult": true,
    "categories": [
@@ -132183,6 +132410,32 @@
    "name": "Stock Den",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5459930": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Custom Volume Controls",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Learn a trade, earn your first wages, and save for a place of your own. DAYSOWN is a single-player life sim of hands-on jobs, village crafts, growing food, and making a living one day at a time.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+   ],
+   "name": "DAYSOWN",
+   "price": "£9.91",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5460000": {
@@ -161202,6 +161455,31 @@
    "skip": true,
    "type": "dlc"
   },
+  "5607920": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Francine – a single-player idle RPG in black-and-white line art. Pick zones, kit out your characters for auto-battle. Beat bosses to unlock zones and permanent offline resource gains. Return to the village to craft gear, upgrade skills and enhance badges. Premium purchase, no IAPs,",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "弗朗辛Francine",
+   "price": "£2.39",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "5607980": {
    "adult": true,
    "categories": [
@@ -164755,6 +165033,37 @@
    "name": "Hanger University: School of Explosive Arts",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5628260": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Cross-Platform Multiplayer",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "Mouse Only Option",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A chess game where your pieces travel through time. Send one into the future: it vanishes, then materializes turns later, destroying whatever stands on its destination, friend or foe. Your opponent sees where it left, never where it lands. Climb a 50-level campaign and play ranked online.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Strategy"
+   ],
+   "name": "Paradox Shift",
+   "price": "£6.96",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5628430": {
@@ -170562,6 +170871,34 @@
    "released": null,
    "type": "game"
   },
+  "5665360": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [
+    "5851780"
+   ],
+   "desc": "Kisaragi Station is a cinematic interactive horror mystery. Explore a station that should not exist, uncover clues, evade creatures through timed actions, and search for your missing online friend, Peach. Your choices shape your escape and the story's ending.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "name": "The legend of Kisaragi Station",
+   "price": "",
+   "released": null,
+   "type": "game"
+  },
   "5665380": {
    "adult": false,
    "categories": [
@@ -172929,6 +173266,27 @@
    "name": "My Strange Plant",
    "price": "£4.55",
    "released": "2026-12-20",
+   "type": "game"
+  },
+  "5678500": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "A gentle nature adventure for families. Spin the globe with Seoha and her two tiger cubs, spend a day with local friends in 13 countries and Antarctica, watch wildlife from a respectful distance, and bring what you learn home to the forest. No combat, no scores.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Adventure"
+   ],
+   "name": "Around the World with Seoha",
+   "price": "£4.19",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5678720": {
@@ -176252,6 +176610,28 @@
    "name": "Prison Market",
    "price": "£13.04",
    "released": "2026-12-26",
+   "type": "game"
+  },
+  "5714400": {
+   "adult": true,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Run a magical potion shop and meet 30 enchanting supernatural women. Brew powerful elixirs, upgrade your workshop, and fulfill their deepest wishes. Discover their stories and unlock sensual scenes in a fantasy world made for adults.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ],
+   "name": "Witch Potion Shop",
+   "price": "£16.23",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5714680": {
@@ -187104,6 +187484,31 @@
    "released": "2026-12-31",
    "type": "game"
   },
+  "5841580": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Custom Volume Controls",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "The quackiest 3D idle: turn one click into one billion coins surrounded by ducks with real physics. Click them, throw them, hatch eggs, outsmart the traitor and buy your Ascension. Your boss is watching.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "name": "Patodromo Quack To A Billion",
+   "price": "£7.43",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "5842260": {
    "adult": true,
    "categories": [
@@ -187525,6 +187930,30 @@
    "name": "Oil Age: Last Wars",
    "price": "",
    "released": "2026-12-31",
+   "type": "game"
+  },
+  "5845530": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Dungeon Agents is a single-player extraction RPG inspired by Chinese folklore. Explore haunted tombs, switch heroes mid-fight, and solve puzzles to uncover hidden treasure. Escape with your loot before time runs out.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "name": "Dungeon Agents",
+   "price": "£2.51",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5846630": {
@@ -188286,6 +188715,44 @@
    "released": null,
    "type": "demo"
   },
+  "5858920": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Co-op",
+    "Online Co-op",
+    "Steam Achievements",
+    "Adjustable Text Size",
+    "Color Alternatives",
+    "#category_contrast_controls",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Smash slot machines, scoop up the cash, and get out before time runs out. In CASINO SMASH, every run helps you pay off your debts, unlock ridiculous weapons, and build toward bigger chain reactions.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Simulation"
+   ],
+   "name": "CASINO SMASH",
+   "price": "£5.12",
+   "released": "2027-01-01",
+   "type": "game"
+  },
   "5859130": {
    "adult": false,
    "categories": [
@@ -188410,6 +188877,41 @@
    "name": "Don't Flip the Switch",
    "price": "",
    "released": null,
+   "type": "game"
+  },
+  "5862550": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Steam Achievements",
+    "Full controller support",
+    "Color Alternatives",
+    "Custom Volume Controls",
+    "Adjustable Difficulty",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "DualShock Controller Support",
+    "DualSense Controller Support",
+    "Stereo Sound",
+    "Surround Sound",
+    "Steam Cloud",
+    "Family Sharing"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "Atonement is a Scavenger Horror game. Navigate an endlessly looping forest, explore 9 unique landmarks, and recover the keys to your survival while avoiding the Harbinger of Divine Punishment, using whatever means at your disposal.",
+   "free": false,
+   "fullgame": "",
+   "fullgame_name": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "name": "ATONEMENT",
+   "price": "£3.77",
+   "released": "2027-01-01",
    "type": "game"
   },
   "5862810": {
@@ -190450,6 +190952,37 @@
    "released": null,
    "type": "demo"
   },
+  "5956460": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Downloadable Content",
+    "Custom Volume Controls",
+    "Keyboard Only Option",
+    "Mouse Only Option",
+    "#category_playable_at_your_own_pace",
+    "Playable without Timed Input",
+    "Save Anytime"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": false,
+   "demo_ids": [],
+   "desc": "This DLC introduces you to the Gnome race.  =)",
+   "free": false,
+   "fullgame": "5936530",
+   "fullgame_name": "Uninitialized",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Free To Play"
+   ],
+   "name": "INCORP: GNOME DLC",
+   "price": "£0.53",
+   "released": "2027-01-01",
+   "skip": true,
+   "type": "dlc"
+  },
   "5956470": {
    "adult": false,
    "categories": [
@@ -190675,6 +191208,29 @@
    "price": "£4.19",
    "released": "2000-11-01",
    "type": "game"
+  },
+  "6001370": {
+   "adult": false,
+   "categories": [
+    "Single-player",
+    "Game demo",
+    "Steam Achievements",
+    "Steam Cloud"
+   ],
+   "checked": "2027-01-02",
+   "coming_soon": true,
+   "demo_ids": [],
+   "desc": "",
+   "free": true,
+   "fullgame": "5695920",
+   "fullgame_name": "京门客栈",
+   "genres": [
+    "Simulation"
+   ],
+   "name": "京门客栈 试玩版",
+   "price": "",
+   "released": null,
+   "type": "demo"
   },
   "6029360": {
    "adult": false,
@@ -192387,6 +192943,12 @@
     0
    ]
   ],
+  "1605140": [
+   [
+    "2027-01-02",
+    1
+   ]
+  ],
   "1624040": [
    [
     "2027-01-01",
@@ -192514,7 +193076,7 @@
    ],
    [
     "2027-01-02",
-    32
+    31
    ]
   ],
   "1813640": [
@@ -192756,7 +193318,7 @@
    ],
    [
     "2027-01-02",
-    1
+    4
    ]
   ],
   "2471390": [
@@ -193129,6 +193691,12 @@
    [
     "2026-12-17",
     2
+   ]
+  ],
+  "3121430": [
+   [
+    "2027-01-02",
+    0
    ]
   ],
   "3127090": [
@@ -193544,7 +194112,7 @@
    ],
    [
     "2027-01-02",
-    3
+    7
    ]
   ],
   "3534750": [
@@ -193810,7 +194378,7 @@
    ],
    [
     "2027-01-02",
-    1
+    3
    ]
   ],
   "3741090": [
@@ -193834,7 +194402,7 @@
    ],
    [
     "2027-01-02",
-    1
+    2
    ]
   ],
   "3758770": [
@@ -193844,7 +194412,7 @@
    ],
    [
     "2027-01-02",
-    16
+    20
    ]
   ],
   "3771980": [
@@ -194598,7 +195166,7 @@
    ],
    [
     "2027-01-02",
-    228
+    209
    ]
   ],
   "4150110": [
@@ -194662,7 +195230,7 @@
    ],
    [
     "2027-01-02",
-    7550
+    11334
    ]
   ],
   "4151220": [
@@ -194740,7 +195308,7 @@
   "4163360": [
    [
     "2027-01-02",
-    59
+    31
    ]
   ],
   "4171880": [
@@ -194906,7 +195474,7 @@
    ],
    [
     "2027-01-02",
-    318329
+    155393
    ]
   ],
   "4264010": [
@@ -195042,7 +195610,7 @@
    ],
    [
     "2027-01-02",
-    240
+    140
    ]
   ],
   "4309990": [
@@ -195200,7 +195768,7 @@
    ],
    [
     "2027-01-02",
-    35
+    31
    ]
   ],
   "4353380": [
@@ -195245,6 +195813,12 @@
    [
     "2026-12-05",
     0
+   ]
+  ],
+  "4366430": [
+   [
+    "2027-01-02",
+    1
    ]
   ],
   "4366890": [
@@ -195356,7 +195930,7 @@
    ],
    [
     "2027-01-02",
-    386
+    608
    ]
   ],
   "4381530": [
@@ -195998,7 +196572,7 @@
    ],
    [
     "2027-01-02",
-    10
+    3
    ]
   ],
   "4522450": [
@@ -196074,7 +196648,7 @@
    ],
    [
     "2027-01-02",
-    48216
+    28513
    ]
   ],
   "4532630": [
@@ -196437,6 +197011,12 @@
     9
    ]
   ],
+  "4602110": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "4603790": [
    [
     "2026-12-25",
@@ -196610,7 +197190,7 @@
    ],
    [
     "2027-01-02",
-    83
+    60
    ]
   ],
   "4635690": [
@@ -197143,6 +197723,10 @@
    [
     "2026-12-30",
     0
+   ],
+   [
+    "2027-01-02",
+    0
    ]
   ],
   "4732430": [
@@ -197508,7 +198092,7 @@
    ],
    [
     "2027-01-02",
-    4
+    1
    ]
   ],
   "4788060": [
@@ -197800,6 +198384,12 @@
    ],
    [
     "2026-12-20",
+    0
+   ]
+  ],
+  "4841980": [
+   [
+    "2027-01-02",
     0
    ]
   ],
@@ -198708,7 +199298,7 @@
    ],
    [
     "2027-01-02",
-    1
+    4
    ]
   ],
   "4962950": [
@@ -198916,7 +199506,7 @@
    ],
    [
     "2027-01-02",
-    40
+    80
    ]
   ],
   "4992620": [
@@ -199076,7 +199666,7 @@
    ],
    [
     "2027-01-02",
-    204
+    112
    ]
   ],
   "5008820": [
@@ -199320,6 +199910,12 @@
   "5042640": [
    [
     "2026-12-18",
+    0
+   ]
+  ],
+  "5043370": [
+   [
+    "2027-01-02",
     0
    ]
   ],
@@ -199881,6 +200477,12 @@
    [
     "2026-12-11",
     51
+   ]
+  ],
+  "5103440": [
+   [
+    "2027-01-02",
+    0
    ]
   ],
   "5105660": [
@@ -201387,6 +201989,10 @@
    [
     "2026-12-29",
     1
+   ],
+   [
+    "2027-01-02",
+    0
    ]
   ],
   "5220810": [
@@ -201554,7 +202160,7 @@
    ],
    [
     "2027-01-02",
-    610
+    489
    ]
   ],
   "5237230": [
@@ -202418,7 +203024,7 @@
    ],
    [
     "2027-01-02",
-    1230
+    1437
    ]
   ],
   "5311470": [
@@ -203102,7 +203708,7 @@
    ],
    [
     "2027-01-02",
-    45
+    49
    ]
   ],
   "5356450": [
@@ -203823,6 +204429,12 @@
     0
    ]
   ],
+  "5409480": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5409960": [
    [
     "2026-12-13",
@@ -204373,6 +204985,12 @@
     1
    ]
   ],
+  "5459930": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5461770": [
    [
     "2026-12-06",
@@ -204860,7 +205478,7 @@
    ],
    [
     "2027-01-02",
-    7
+    5
    ]
   ],
   "5499300": [
@@ -205180,7 +205798,7 @@
   "5519060": [
    [
     "2027-01-02",
-    274
+    429
    ]
   ],
   "5519160": [
@@ -205916,7 +206534,7 @@
    ],
    [
     "2027-01-02",
-    38
+    47
    ]
   ],
   "5561930": [
@@ -206548,7 +207166,7 @@
    ],
    [
     "2027-01-02",
-    698
+    646
    ]
   ],
   "5586760": [
@@ -207133,6 +207751,12 @@
     5
    ]
   ],
+  "5607920": [
+   [
+    "2027-01-02",
+    1
+   ]
+  ],
   "5607980": [
    [
     "2026-12-27",
@@ -207604,6 +208228,12 @@
   "5626680": [
    [
     "2026-12-23",
+    0
+   ]
+  ],
+  "5628260": [
+   [
+    "2027-01-02",
     0
    ]
   ],
@@ -208184,7 +208814,7 @@
    ],
    [
     "2027-01-02",
-    78
+    109
    ]
   ],
   "5658250": [
@@ -208651,6 +209281,12 @@
     0
    ]
   ],
+  "5678500": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5678630": [
    [
     "2026-12-13",
@@ -208860,7 +209496,7 @@
    ],
    [
     "2027-01-02",
-    105
+    69
    ]
   ],
   "5689490": [
@@ -208942,7 +209578,7 @@
    ],
    [
     "2027-01-02",
-    10
+    2
    ]
   ],
   "5695010": [
@@ -209111,6 +209747,12 @@
     2
    ]
   ],
+  "5714400": [
+   [
+    "2027-01-02",
+    2
+   ]
+  ],
   "5715200": [
    [
     "2026-12-25",
@@ -209244,7 +209886,7 @@
    ],
    [
     "2027-01-02",
-    9585
+    52108
    ]
   ],
   "5734950": [
@@ -210052,7 +210694,7 @@
   "5816170": [
    [
     "2027-01-02",
-    0
+    1
    ]
   ],
   "5817030": [
@@ -210088,7 +210730,7 @@
    ],
    [
     "2027-01-02",
-    838
+    683
    ]
   ],
   "5819090": [
@@ -210305,6 +210947,12 @@
     1
    ]
   ],
+  "5841580": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5841690": [
    [
     "2026-12-30",
@@ -210347,6 +210995,12 @@
     2
    ]
   ],
+  "5845530": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5845650": [
    [
     "2026-12-28",
@@ -210387,6 +211041,12 @@
     0
    ]
   ],
+  "5851780": [
+   [
+    "2027-01-02",
+    0
+   ]
+  ],
   "5852460": [
    [
     "2026-12-31",
@@ -210415,6 +211075,12 @@
     0
    ]
   ],
+  "5858920": [
+   [
+    "2027-01-02",
+    5
+   ]
+  ],
   "5859130": [
    [
     "2027-01-01",
@@ -210429,6 +211095,12 @@
    [
     "2026-12-31",
     2
+   ]
+  ],
+  "5862550": [
+   [
+    "2027-01-02",
+    1
    ]
   ],
   "5863410": [
@@ -210500,7 +211172,7 @@
    ],
    [
     "2027-01-02",
-    113
+    262
    ]
   ],
   "5875600": [
@@ -210540,7 +211212,7 @@
    ],
    [
     "2027-01-02",
-    0
+    1
    ]
   ],
   "720830": [
@@ -212488,7 +213160,7 @@
    ],
    [
     "2027-01-02",
-    30
+    31
    ]
   ],
   "2235430": [
@@ -213358,7 +214030,7 @@
    ],
    [
     "2027-01-02",
-    31
+    30
    ]
   ],
   "2719590": [
@@ -213706,7 +214378,7 @@
    ],
    [
     "2027-01-02",
-    78
+    79
    ]
   ],
   "2855590": [
@@ -214454,7 +215126,7 @@
    ],
    [
     "2027-01-02",
-    97
+    96
    ]
   ],
   "3281420": [
@@ -216084,7 +216756,7 @@
    ],
    [
     "2027-01-02",
-    96
+    97
    ]
   ],
   "4377440": [
@@ -216200,7 +216872,7 @@
    ],
    [
     "2027-01-02",
-    79
+    78
    ]
   ],
   "4534960": [
